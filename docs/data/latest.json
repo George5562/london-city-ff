@@ -10,8 +10,8 @@
    "wins": 9,
    "losses": 2,
    "pf": 1636.18,
-   "projPerGame": 154.4,
-   "strength": 151.1,
+   "projPerGame": 154.5,
+   "strength": 151.2,
    "projWins": 12.35,
    "playoff": 1.0,
    "final": 0.7711,
@@ -31,7 +31,7 @@
     {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "pts": 18.9
+     "pts": 19.0
     },
     {
      "name": "C.J. Stroud",
@@ -78,7 +78,7 @@
    "projWins": 10.01,
    "playoff": 0.9339,
    "final": 0.5171,
-   "champ": 0.2138,
+   "champ": 0.2137,
    "topSeed": 0.0028,
    "lineup": [
     {
@@ -139,8 +139,8 @@
    "projPerGame": 120.9,
    "strength": 122.8,
    "projWins": 9.87,
-   "playoff": 0.9216,
-   "final": 0.3418,
+   "playoff": 0.9215,
+   "final": 0.3417,
    "champ": 0.1096,
    "topSeed": 0.0018,
    "lineup": [
@@ -199,12 +199,12 @@
    "wins": 7,
    "losses": 4,
    "pf": 1350.96,
-   "projPerGame": 124.7,
+   "projPerGame": 124.8,
    "strength": 123.6,
    "projWins": 9.27,
    "playoff": 0.6906,
-   "final": 0.2451,
-   "champ": 0.0803,
+   "final": 0.2452,
+   "champ": 0.0804,
    "topSeed": 0.0006,
    "lineup": [
     {
@@ -336,7 +336,7 @@
     {
      "name": "Patrick Mahomes",
      "pos": "QB",
-     "pts": 18.2
+     "pts": 18.3
     },
     {
      "name": "Mike Evans",
@@ -390,7 +390,7 @@
    "pf": 1123.48,
    "projPerGame": 108.8,
    "strength": 104.9,
-   "projWins": 3.5,
+   "projWins": 3.49,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -451,7 +451,7 @@
    "wins": 4,
    "losses": 7,
    "pf": 1185.16,
-   "projPerGame": 106.0,
+   "projPerGame": 106.1,
    "strength": 107.0,
    "projWins": 5.39,
    "playoff": 0.0,
@@ -480,14 +480,14 @@
      "pts": 10.6
     },
     {
-     "name": "Stefon Diggs",
-     "pos": "WR",
+     "name": "Omarion Hampton",
+     "pos": "RB",
      "pts": 9.6
     },
     {
-     "name": "Ollie Gordon II",
-     "pos": "RB",
-     "pts": 9.5
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "pts": 9.6
     },
     {
      "name": "Evan McPherson",
@@ -500,7 +500,7 @@
      "pts": 2.8
     },
     {
-     "name": "Omarion Hampton",
+     "name": "Ollie Gordon II",
      "pos": "FLEX",
      "pts": 9.5
     }
@@ -577,7 +577,7 @@
    "wins": 3,
    "losses": 8,
    "pf": 1030.88,
-   "projPerGame": 86.2,
+   "projPerGame": 86.3,
    "strength": 90.6,
    "projWins": 3.89,
    "playoff": 0.0,
@@ -646,7 +646,7 @@
   {
    "home": 3,
    "away": 1,
-   "homeWin": 0.9089,
+   "homeWin": 0.909,
    "homePts": 120.8,
    "awayPts": 61.7,
    "homeProj": 185.4,
@@ -655,7 +655,7 @@
   {
    "home": 12,
    "away": 9,
-   "homeWin": 0.0043,
+   "homeWin": 0.0042,
    "homePts": 14.2,
    "awayPts": 112.9,
    "homeProj": 83.6,
@@ -664,7 +664,7 @@
   {
    "home": 6,
    "away": 4,
-   "homeWin": 0.641,
+   "homeWin": 0.6411,
    "homePts": 25.5,
    "awayPts": 40.9,
    "homeProj": 120.0,
@@ -673,12 +673,12 @@
   {
    "home": 5,
    "away": 13,
-   "homeWin": 0.2905,
+   "homeWin": 0.2895,
    "homePts": 34.7,
    "awayPts": -4.0,
-   "homeProj": 100.8,
+   "homeProj": 100.7,
    "awayProj": 119.4
   }
  ],
- "generated": "2026-11-28T14:03+00:00"
+ "generated": "2026-11-28T21:40+00:00"
 }

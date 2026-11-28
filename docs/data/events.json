@@ -16434,5 +16434,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4685472-2026-11-28T21:30:00Z",
+  "kind": "I",
+  "at": "2026-11-28T21:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Tetairoa McMillan is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2138,
+    "after": 0.2137
+   }
+  ]
+ },
+ {
+  "id": "injury-4047646-2026-11-28T21:30:00Z",
+  "kind": "I",
+  "at": "2026-11-28T21:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: A.J. Brown is now listed as injury reserve.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0387,
+    "after": 0.0387
+   }
+  ]
  }
 ]
