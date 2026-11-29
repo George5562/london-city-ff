@@ -14,8 +14,8 @@
    "strength": 151.2,
    "projWins": 12.36,
    "playoff": 1.0,
-   "final": 0.7759,
-   "champ": 0.5575,
+   "final": 0.7764,
+   "champ": 0.558,
    "topSeed": 0.9915,
    "lineup": [
     {
@@ -76,9 +76,9 @@
    "projPerGame": 149.6,
    "strength": 133.4,
    "projWins": 10.01,
-   "playoff": 0.9331,
-   "final": 0.5169,
-   "champ": 0.2107,
+   "playoff": 0.9347,
+   "final": 0.5194,
+   "champ": 0.211,
    "topSeed": 0.0027,
    "lineup": [
     {
@@ -139,9 +139,9 @@
    "projPerGame": 121.0,
    "strength": 122.8,
    "projWins": 9.88,
-   "playoff": 0.9237,
-   "final": 0.3382,
-   "champ": 0.1044,
+   "playoff": 0.9262,
+   "final": 0.3392,
+   "champ": 0.1047,
    "topSeed": 0.0021,
    "lineup": [
     {
@@ -201,10 +201,10 @@
    "pf": 1350.96,
    "projPerGame": 124.8,
    "strength": 123.6,
-   "projWins": 9.28,
-   "playoff": 0.6933,
-   "final": 0.2479,
-   "champ": 0.0888,
+   "projWins": 9.21,
+   "playoff": 0.6765,
+   "final": 0.2418,
+   "champ": 0.0873,
    "topSeed": 0.0008,
    "lineup": [
     {
@@ -265,9 +265,9 @@
    "projPerGame": 121.4,
    "strength": 117.2,
    "projWins": 9.24,
-   "playoff": 0.4477,
-   "final": 0.1207,
-   "champ": 0.0382,
+   "playoff": 0.4601,
+   "final": 0.1226,
+   "champ": 0.0386,
    "topSeed": 0.0029,
    "lineup": [
     {
@@ -328,9 +328,9 @@
    "projPerGame": 121.5,
    "strength": 120.3,
    "projWins": 5.81,
-   "playoff": 0.0022,
-   "final": 0.0004,
-   "champ": 0.0003,
+   "playoff": 0.0026,
+   "final": 0.0006,
+   "champ": 0.0004,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -390,7 +390,7 @@
    "pf": 1123.48,
    "projPerGame": 108.8,
    "strength": 104.9,
-   "projWins": 3.49,
+   "projWins": 3.56,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -673,12 +673,12 @@
   {
    "home": 5,
    "away": 13,
-   "homeWin": 0.2853,
+   "homeWin": 0.3554,
    "homePts": 34.7,
    "awayPts": -4.0,
-   "homeProj": 100.7,
+   "homeProj": 107.1,
    "awayProj": 119.5
   }
  ],
- "generated": "2026-11-29T02:58+00:00"
+ "generated": "2026-11-29T11:47+00:00"
 }
