@@ -67765,6 +67765,105 @@
    },
    "at": "2026-11-28T21:30:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-11-29",
+   "label": "Week 12 \u00b7 02:30 UTC",
+   "week": 12,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.5575,
+     "playoff": 1.0,
+     "projWins": 12.36
+    },
+    "3": {
+     "champ": 0.2107,
+     "playoff": 0.9331,
+     "projWins": 10.01
+    },
+    "2": {
+     "champ": 0.1044,
+     "playoff": 0.9237,
+     "projWins": 9.88
+    },
+    "13": {
+     "champ": 0.0888,
+     "playoff": 0.6933,
+     "projWins": 9.28
+    },
+    "1": {
+     "champ": 0.0382,
+     "playoff": 0.4477,
+     "projWins": 9.24
+    },
+    "4": {
+     "champ": 0.0003,
+     "playoff": 0.0022,
+     "projWins": 5.81
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.49
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.39
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0001,
+     "projWins": 5.67
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.88
+    }
+   },
+   "at": "2026-11-29T02:30:00Z",
+   "changes": {
+    "13": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0084,
+     "text": "Malik Nabers\u2019s forecast moved from 16.4762 to 16.476 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Malik Nabers 16.47621531 -> 16.47597883",
+      "projection: Derrick Henry 14.49242296 -> 14.6212667",
+      "projection: Zay Flowers 14.64830156 -> 14.64917067",
+      "projection: Chuba Hubbard 17.02019369 -> 17.02145219",
+      "projection: Woody Marks 8.41085852 -> 8.41128481",
+      "injury: J.K. Dobbins SUSPENSION -> ACTIVE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "2": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0052,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "Malik Nabers\u2019s forecast moved from 16.4762 to 16.476 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0084,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    }
+   }
   }
  ]
 }

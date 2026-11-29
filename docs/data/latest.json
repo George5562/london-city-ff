@@ -12,11 +12,11 @@
    "pf": 1636.18,
    "projPerGame": 154.5,
    "strength": 151.2,
-   "projWins": 12.35,
+   "projWins": 12.36,
    "playoff": 1.0,
-   "final": 0.7711,
-   "champ": 0.5572,
-   "topSeed": 0.9916,
+   "final": 0.7759,
+   "champ": 0.5575,
+   "topSeed": 0.9915,
    "lineup": [
     {
      "name": "CeeDee Lamb",
@@ -76,10 +76,10 @@
    "projPerGame": 149.6,
    "strength": 133.4,
    "projWins": 10.01,
-   "playoff": 0.9339,
-   "final": 0.5171,
-   "champ": 0.2137,
-   "topSeed": 0.0028,
+   "playoff": 0.9331,
+   "final": 0.5169,
+   "champ": 0.2107,
+   "topSeed": 0.0027,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -136,13 +136,13 @@
    "wins": 7,
    "losses": 4,
    "pf": 1365.96,
-   "projPerGame": 120.9,
+   "projPerGame": 121.0,
    "strength": 122.8,
-   "projWins": 9.87,
-   "playoff": 0.9215,
-   "final": 0.3417,
-   "champ": 0.1096,
-   "topSeed": 0.0018,
+   "projWins": 9.88,
+   "playoff": 0.9237,
+   "final": 0.3382,
+   "champ": 0.1044,
+   "topSeed": 0.0021,
    "lineup": [
     {
      "name": "Jonah Coleman",
@@ -201,11 +201,11 @@
    "pf": 1350.96,
    "projPerGame": 124.8,
    "strength": 123.6,
-   "projWins": 9.27,
-   "playoff": 0.6906,
-   "final": 0.2452,
-   "champ": 0.0804,
-   "topSeed": 0.0006,
+   "projWins": 9.28,
+   "playoff": 0.6933,
+   "final": 0.2479,
+   "champ": 0.0888,
+   "topSeed": 0.0008,
    "lineup": [
     {
      "name": "Chuba Hubbard",
@@ -264,11 +264,11 @@
    "pf": 1254.98,
    "projPerGame": 121.4,
    "strength": 117.2,
-   "projWins": 9.25,
-   "playoff": 0.4518,
-   "final": 0.1242,
-   "champ": 0.0387,
-   "topSeed": 0.0032,
+   "projWins": 9.24,
+   "playoff": 0.4477,
+   "final": 0.1207,
+   "champ": 0.0382,
+   "topSeed": 0.0029,
    "lineup": [
     {
      "name": "Javonte Williams",
@@ -286,13 +286,13 @@
      "pts": 15.0
     },
     {
-     "name": "Carnell Tate",
-     "pos": "WR",
+     "name": "Sam LaPorta",
+     "pos": "TE",
      "pts": 12.0
     },
     {
-     "name": "Sam LaPorta",
-     "pos": "TE",
+     "name": "Carnell Tate",
+     "pos": "WR",
      "pts": 12.0
     },
     {
@@ -325,11 +325,11 @@
    "wins": 4,
    "losses": 7,
    "pf": 1313.48,
-   "projPerGame": 121.4,
+   "projPerGame": 121.5,
    "strength": 120.3,
-   "projWins": 5.8,
-   "playoff": 0.0019,
-   "final": 0.0006,
+   "projWins": 5.81,
+   "playoff": 0.0022,
+   "final": 0.0004,
    "champ": 0.0003,
    "topSeed": 0.0,
    "lineup": [
@@ -516,7 +516,7 @@
    "pf": 1253.2,
    "projPerGame": 108.0,
    "strength": 111.4,
-   "projWins": 5.66,
+   "projWins": 5.67,
    "playoff": 0.0001,
    "final": 0.0,
    "champ": 0.0,
@@ -579,7 +579,7 @@
    "pf": 1030.88,
    "projPerGame": 86.3,
    "strength": 90.6,
-   "projWins": 3.89,
+   "projWins": 3.88,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -637,7 +637,7 @@
   {
    "home": 2,
    "away": 11,
-   "homeWin": 0.9867,
+   "homeWin": 0.9855,
    "homePts": 58.0,
    "awayPts": 49.5,
    "homeProj": 136.4,
@@ -646,16 +646,16 @@
   {
    "home": 3,
    "away": 1,
-   "homeWin": 0.909,
+   "homeWin": 0.9132,
    "homePts": 120.8,
    "awayPts": 61.7,
-   "homeProj": 185.4,
-   "awayProj": 146.9
+   "homeProj": 185.5,
+   "awayProj": 146.8
   },
   {
    "home": 12,
    "away": 9,
-   "homeWin": 0.0042,
+   "homeWin": 0.0045,
    "homePts": 14.2,
    "awayPts": 112.9,
    "homeProj": 83.6,
@@ -664,7 +664,7 @@
   {
    "home": 6,
    "away": 4,
-   "homeWin": 0.6411,
+   "homeWin": 0.6373,
    "homePts": 25.5,
    "awayPts": 40.9,
    "homeProj": 120.0,
@@ -673,12 +673,12 @@
   {
    "home": 5,
    "away": 13,
-   "homeWin": 0.2895,
+   "homeWin": 0.2853,
    "homePts": 34.7,
    "awayPts": -4.0,
    "homeProj": 100.7,
-   "awayProj": 119.4
+   "awayProj": 119.5
   }
  ],
- "generated": "2026-11-28T21:40+00:00"
+ "generated": "2026-11-29T02:58+00:00"
 }

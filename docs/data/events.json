@@ -16468,5 +16468,22 @@
     "after": 0.0387
    }
   ]
+ },
+ {
+  "id": "injury-4241985-2026-11-29T02:30:00Z",
+  "kind": "I",
+  "at": "2026-11-29T02:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: J.K. Dobbins is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0387,
+    "after": 0.0382
+   }
+  ]
  }
 ]
