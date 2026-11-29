@@ -67945,6 +67945,191 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-11-29",
+   "label": "Week 12 \u00b7 20:00 UTC",
+   "week": 12,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.5176,
+     "playoff": 1.0,
+     "projWins": 12.33
+    },
+    "3": {
+     "champ": 0.2091,
+     "playoff": 0.9376,
+     "projWins": 10.01
+    },
+    "13": {
+     "champ": 0.1355,
+     "playoff": 0.795,
+     "projWins": 9.63
+    },
+    "2": {
+     "champ": 0.1021,
+     "playoff": 0.906,
+     "projWins": 9.83
+    },
+    "1": {
+     "champ": 0.0357,
+     "playoff": 0.3614,
+     "projWins": 9.17
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.35
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.25
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.79
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.69
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.96
+    }
+   },
+   "at": "2026-11-29T20:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0404,
+     "text": "Amon-Ra St. Brown\u2019s forecast moved from 17.7745 to 17.893 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Amon-Ra St. Brown 17.77446765 -> 17.89304672",
+      "projection: CeeDee Lamb 20.33532933 -> 20.34521446",
+      "projection: Chris Olave 14.48424311 -> 13.82296092",
+      "actual: Chris Olave None -> 4.9",
+      "injury: Tee Higgins QUESTIONABLE -> OUT",
+      "projection: Tee Higgins 15.83842903 -> 0.0",
+      "actual: Tee Higgins None -> 0.0",
+      "projection: D'Andre Swift 14.03436916 -> 14.15304935"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0482,
+     "text": "Bijan Robinson\u2019s forecast moved from 17.7937 to 17.7841 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Bijan Robinson 17.79372646 -> 17.7841083",
+      "actual: Bijan Robinson None -> 24.2",
+      "projection: Joe Burrow 24.2980471 -> 22.37901664",
+      "actual: Joe Burrow None -> 14.56",
+      "projection: Malik Nabers 16.47597883 -> 16.44050565",
+      "actual: Malik Nabers None -> 9.5",
+      "projection: Derrick Henry 14.6212667 -> 14.61198684",
+      "actual: Derrick Henry None -> 7.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Amon-Ra St. Brown\u2019s forecast moved from 17.7745 to 17.893 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0404,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast moved from 17.7937 to 17.7841 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0482,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast moved from 17.7937 to 17.7841 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.1185,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast moved from 17.7937 to 17.7841 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.42,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0202,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0987,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.46,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.31,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.4,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

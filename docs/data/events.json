@@ -16485,5 +16485,39 @@
     "after": 0.0382
    }
   ]
+ },
+ {
+  "id": "injury-4239993-2026-11-29T20:00:00Z",
+  "kind": "I",
+  "at": "2026-11-29T20:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tee Higgins is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.558,
+    "after": 0.5176
+   }
+  ]
+ },
+ {
+  "id": "injury-16737-2026-11-29T20:00:00Z",
+  "kind": "I",
+  "at": "2026-11-29T20:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0004,
+    "after": 0.0
+   }
+  ]
  }
 ]
