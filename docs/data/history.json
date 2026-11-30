@@ -68130,6 +68130,209 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "label": "Week 12 \u00b7 02:00 UTC",
+   "week": 12,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.5308,
+     "playoff": 1.0,
+     "projWins": 12.35
+    },
+    "3": {
+     "champ": 0.1772,
+     "playoff": 0.9307,
+     "projWins": 9.99
+    },
+    "13": {
+     "champ": 0.1378,
+     "playoff": 0.8175,
+     "projWins": 9.73
+    },
+    "2": {
+     "champ": 0.1212,
+     "playoff": 0.9062,
+     "projWins": 9.78
+    },
+    "1": {
+     "champ": 0.033,
+     "playoff": 0.3454,
+     "projWins": 9.16
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.29
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.12
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0001,
+     "projWins": 5.83
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.63
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.11
+    }
+   },
+   "at": "2026-11-30T02:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0132,
+     "text": "Chris Olave now has 19.9 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "injury: Joe Burrow ACTIVE -> QUESTIONABLE",
+      "actual: Chris Olave 4.9 -> 19.9",
+      "actual: Jayden Daniels None -> 7.1",
+      "injury: Cam Skattebo ACTIVE -> QUESTIONABLE",
+      "actual: Cam Little 9.0 -> 15.0",
+      "actual: Tyler Warren 8.3 -> 12.3",
+      "actual: C.J. Stroud 13.48 -> 24.54",
+      "actual: Jakobi Meyers 8.8 -> 12.0"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0319,
+     "text": "Ashton Jeanty now has 2.1 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "injury: Brock Bowers QUESTIONABLE -> OUT",
+      "actual: Ashton Jeanty None -> 2.1",
+      "actual: Tony Pollard 8.8 -> 14.2",
+      "actual: Harold Fannin Jr. None -> 3.5",
+      "actual: Ka'imi Fairbairn 8.0 -> 17.0",
+      "actual: Ladd McConkey None -> 5.8",
+      "actual: Seahawks D/ST None -> 3.0",
+      "actual: Aaron Jones Sr. 6.3 -> 14.0"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0191,
+     "text": "Jaxon Smith-Njigba now has 26.8 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Jaxon Smith-Njigba None -> 26.8",
+      "injury: Brock Bowers QUESTIONABLE -> OUT",
+      "actual: Brock Bowers None -> 0.0",
+      "actual: Garrett Wilson 5.2 -> 11.4",
+      "injury: Cam Skattebo ACTIVE -> QUESTIONABLE",
+      "actual: Will Reichard 2.0 -> 4.0",
+      "actual: Vikings D/ST 12.0 -> 17.0",
+      "actual: Chig Okonkwo None -> 6.8"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Chris Olave now has 19.9 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0132,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Ashton Jeanty now has 2.1 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0319,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Ashton Jeanty now has 2.1 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0069,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0225,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.1,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba now has 26.8 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0191,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.016,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.13,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.15,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
