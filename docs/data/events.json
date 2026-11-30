@@ -16621,5 +16621,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-3126486-2026-11-30T12:00:00Z",
+  "kind": "I",
+  "at": "2026-11-30T12:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Deebo Samuel Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]

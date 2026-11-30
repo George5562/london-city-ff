@@ -68333,6 +68333,162 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-11-30",
+   "label": "Week 12 \u00b7 12:00 UTC",
+   "week": 12,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.5171,
+     "playoff": 1.0,
+     "projWins": 12.34
+    },
+    "3": {
+     "champ": 0.1993,
+     "playoff": 0.9373,
+     "projWins": 10.02
+    },
+    "13": {
+     "champ": 0.13,
+     "playoff": 0.7985,
+     "projWins": 9.69
+    },
+    "2": {
+     "champ": 0.1168,
+     "playoff": 0.902,
+     "projWins": 9.79
+    },
+    "1": {
+     "champ": 0.0369,
+     "playoff": 0.3622,
+     "projWins": 9.19
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.29
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.12
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.8
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.59
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.15
+    }
+   },
+   "at": "2026-11-30T12:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0137,
+     "text": "The Browns D/ST moved from 12.0 to 9.0 fantasy points after a scoring update, changing their recorded fantasy total; the update\u2019s effect on the matchup outlook is unclear.",
+     "facts": [
+      "actual: Browns D/ST 12.0 -> 9.0"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0221,
+     "text": "Ashton Jeanty and Harold Fannin Jr. scored 13.8 and 10.",
+     "facts": [
+      "actual: Ashton Jeanty 2.1 -> 13.8",
+      "actual: Harold Fannin Jr. 3.5 -> 10.9",
+      "injury: Deshaun Watson ACTIVE -> DOUBTFUL",
+      "injury: Ian Thomas ACTIVE -> QUESTIONABLE",
+      "injury: Malachi Corley ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0078,
+     "text": "Matt Gay scored 13 fantasy points for the scoreboard update, shifting the matchup outlook and playoff race for his fantasy team.",
+     "facts": [
+      "actual: Matt Gay 0.0 -> 13.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "The Browns D/ST moved from 12.0 to 9.0 fantasy points after a scoring update, changing their recorded fantasy total; the update\u2019s effect on the matchup outlook is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.0137,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Ashton Jeanty and Harold Fannin Jr. scored 13.8 and 10.",
+      "confidence": "recorded explanation",
+      "delta": 0.0221,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Ashton Jeanty and Harold Fannin Jr. scored 13.8 and 10.",
+      "confidence": "recorded explanation",
+      "delta": 0.0066,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Matt Gay scored 13 fantasy points for the scoreboard update, shifting the matchup outlook and playoff race for his fantasy team.",
+      "confidence": "recorded explanation",
+      "delta": -0.0078,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Matt Gay scored 13 fantasy points for the scoreboard update, shifting the matchup outlook and playoff race for his fantasy team.",
+      "confidence": "recorded explanation",
+      "delta": -0.019,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0168,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
