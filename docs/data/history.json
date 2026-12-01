@@ -68600,6 +68600,263 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-01",
+   "label": "Week 13 \u00b7 20:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3897,
+     "playoff": 1.0,
+     "projWins": 12.29
+    },
+    "3": {
+     "champ": 0.2864,
+     "playoff": 0.9374,
+     "projWins": 10.03
+    },
+    "13": {
+     "champ": 0.1604,
+     "playoff": 0.8794,
+     "projWins": 9.93
+    },
+    "2": {
+     "champ": 0.1323,
+     "playoff": 0.8711,
+     "projWins": 9.67
+    },
+    "1": {
+     "champ": 0.0312,
+     "playoff": 0.3121,
+     "projWins": 9.09
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.04
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 2.99
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.97
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.71
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.28
+    }
+   },
+   "at": "2026-12-01T20:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.1224,
+     "text": "Amon-Ra St. Brown\u2019s forecast moved from 17.893 to 18.7105 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Amon-Ra St. Brown 17.89304672 -> 18.71047755",
+      "actual: Amon-Ra St. Brown 21.6 -> None",
+      "projection: CeeDee Lamb 20.34521446 -> 20.31046213",
+      "actual: CeeDee Lamb 20.4 -> None",
+      "projection: Kenneth Walker III 0.0 -> 18.37721468",
+      "actual: Kenneth Walker III 0.0 -> None",
+      "projection: Chris Olave 13.82296092 -> 14.01472711",
+      "actual: Chris Olave 19.9 -> None"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0817,
+     "text": "Jahmyr Gibbs\u2019s forecast moved from 26.1766 to 28.4195 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Jahmyr Gibbs 26.1766196 -> 28.41951364",
+      "actual: Jahmyr Gibbs 48.2 -> None",
+      "projection: Ashton Jeanty 15.6606929 -> 0.0",
+      "actual: Ashton Jeanty 13.8 -> None",
+      "projection: Tetairoa McMillan 13.38499292 -> 13.71659027",
+      "actual: Tetairoa McMillan 7.7 -> None",
+      "projection: DeVonta Smith 14.28322695 -> 16.74801743",
+      "actual: DeVonta Smith 43.0 -> None"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0334,
+     "text": "Bijan Robinson\u2019s forecast rose to 20.9 points while Joe Burrow\u2019s and Malik Nabers\u2019 dipped; Derrick Henry\u2019s fell to zero. The supported impact is a higher expected contribution from Bijan, with no clear lineup implication.",
+     "facts": [
+      "projection: Bijan Robinson 17.7841083 -> 20.89700984",
+      "actual: Bijan Robinson 26.3 -> None",
+      "projection: Joe Burrow 22.37901664 -> 20.45466394",
+      "actual: Joe Burrow 19.14 -> None",
+      "projection: Malik Nabers 16.44050565 -> 16.09665759",
+      "actual: Malik Nabers 11.7 -> None",
+      "projection: Derrick Henry 14.61198684 -> 0.0",
+      "actual: Derrick Henry 9.6 -> None"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0101,
+     "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.104 to 24.7951 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Jaxon Smith-Njigba 21.1039708 -> 24.79512162",
+      "actual: Jaxon Smith-Njigba 26.8 -> None",
+      "actual: Brock Bowers 0.0 -> None",
+      "projection: Bucky Irving 20.96513968 -> 23.02054575",
+      "actual: Bucky Irving 17.3 -> None",
+      "projection: Garrett Wilson 14.26525509 -> 0.0",
+      "actual: Garrett Wilson 11.4 -> None",
+      "projection: Luther Burden III 13.04840831 -> 12.35761192"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Amon-Ra St. Brown\u2019s forecast moved from 17.893 to 18.7105 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.1224,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 26.1766 to 28.4195 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0817,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast rose to 20.9 points while Joe Burrow\u2019s and Malik Nabers\u2019 dipped; Derrick Henry\u2019s fell to zero. The supported impact is a higher expected contribution from Bijan, with no clear lineup implication.",
+      "confidence": "recorded explanation",
+      "delta": 0.0334,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast rose to 20.9 points while Joe Burrow\u2019s and Malik Nabers\u2019 dipped; Derrick Henry\u2019s fell to zero. The supported impact is a higher expected contribution from Bijan, with no clear lineup implication.",
+      "confidence": "recorded explanation",
+      "delta": 0.0662,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast rose to 20.9 points while Joe Burrow\u2019s and Malik Nabers\u2019 dipped; Derrick Henry\u2019s fell to zero. The supported impact is a higher expected contribution from Bijan, with no clear lineup implication.",
+      "confidence": "recorded explanation",
+      "delta": 0.21,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.104 to 24.7951 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0101,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.104 to 24.7951 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0277,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.104 to 24.7951 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.14,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0398,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.2,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.14,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.16,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.17,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

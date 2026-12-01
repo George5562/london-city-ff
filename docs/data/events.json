@@ -16723,5 +16723,214 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4239993-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tee Higgins is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.5121,
+    "after": 0.3897
+   }
+  ]
+ },
+ {
+  "id": "injury-4361741-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Brock Purdy is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0339,
+    "after": 0.0312
+   }
+  ]
+ },
+ {
+  "id": "injury-4432620-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Parker Washington is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0339,
+    "after": 0.0312
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.5121,
+    "after": 0.3897
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4429205-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Jordan Addison is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4371733-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Kenny Gainwell is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3929645-2026-12-01T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Juwan Johnson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.127,
+    "after": 0.1604
+   }
+  ]
+ },
+ {
+  "id": "trade-1a3481f2-c383-4493-97b8-8bba1610daae",
+  "kind": "T",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Added Seahawks D/ST; dropped Commanders D/ST.",
+  "moves": [
+   {
+    "player": "Seahawks D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Commanders D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-7f2ed37e-eb53-4e8b-a3d6-98e0b78a31ac",
+  "kind": "T",
+  "at": "2026-12-01T20:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Added Jalen Coker (WR); dropped Aaron Rodgers (QB).",
+  "moves": [
+   {
+    "player": "Jalen Coker",
+    "position": "WR",
+    "action": "add"
+   },
+   {
+    "player": "Aaron Rodgers",
+    "position": "QB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
