@@ -68857,6 +68857,115 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-02",
+   "label": "Week 13 \u00b7 16:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3832,
+     "playoff": 1.0,
+     "projWins": 12.3
+    },
+    "3": {
+     "champ": 0.3006,
+     "playoff": 0.9427,
+     "projWins": 10.07
+    },
+    "13": {
+     "champ": 0.155,
+     "playoff": 0.8801,
+     "projWins": 9.91
+    },
+    "2": {
+     "champ": 0.1294,
+     "playoff": 0.875,
+     "projWins": 9.66
+    },
+    "1": {
+     "champ": 0.0319,
+     "playoff": 0.3021,
+     "projWins": 9.09
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.04
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 2.99
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.97
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.71
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.27
+    }
+   },
+   "at": "2026-12-02T16:30:00Z",
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0065,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0142,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0053,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0054,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.01,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

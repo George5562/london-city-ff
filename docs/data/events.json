@@ -16932,5 +16932,79 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "trade-9ce7aff2-b375-43fe-9f3a-7132c5519b7d",
+  "kind": "T",
+  "at": "2026-12-02T16:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Added Josh Cameron (WR).",
+  "moves": [
+   {
+    "player": "Josh Cameron",
+    "position": "WR",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0312,
+    "after": 0.0319
+   }
+  ]
+ },
+ {
+  "id": "trade-49d5ee12-f1f0-4489-8bef-ed8040917f12",
+  "kind": "T",
+  "at": "2026-12-02T16:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Dropped Drake Maye.",
+  "moves": [
+   {
+    "player": "Drake Maye",
+    "position": "QB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-ef052438-a6e7-425e-b85d-70070e71f940",
+  "kind": "T",
+  "at": "2026-12-02T16:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Added Kirk Cousins (QB); dropped Bo Nix (QB).",
+  "moves": [
+   {
+    "player": "Kirk Cousins",
+    "position": "QB",
+    "action": "add"
+   },
+   {
+    "player": "Bo Nix",
+    "position": "QB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2864,
+    "after": 0.3006
+   }
+  ]
  }
 ]
