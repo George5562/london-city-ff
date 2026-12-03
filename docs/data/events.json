@@ -17006,5 +17006,311 @@
     "after": 0.3006
    }
   ]
+ },
+ {
+  "id": "injury-4595348-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Malik Nabers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.155,
+    "after": 0.1573
+   }
+  ]
+ },
+ {
+  "id": "injury-4430737-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Kyren Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4701936-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Matthew Golden is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-16737-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5083076-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Harold Fannin Jr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3006,
+    "after": 0.3088
+   }
+  ]
+ },
+ {
+  "id": "injury-4431611-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Caleb Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1294,
+    "after": 0.1314
+   }
+  ]
+ },
+ {
+  "id": "injury-4711533-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4871023-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Carnell Tate is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0319,
+    "after": 0.0352
+   }
+  ]
+ },
+ {
+  "id": "injury-4035538-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: David Montgomery is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3916433-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Jakobi Meyers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3832,
+    "after": 0.3673
+   }
+  ]
+ },
+ {
+  "id": "injury-4870653-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: KC Concepcion is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4371733-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Kenny Gainwell is now listed as injury reserve.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5081432-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Antonio Williams is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4678008-2026-12-03T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Jonathon Brooks is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-d5878ddd-947f-401a-a1ed-98dda9b28aad",
+  "kind": "T",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "Added Buccaneers D/ST; dropped Jaguars D/ST.",
+  "moves": [
+   {
+    "player": "Buccaneers D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Jaguars D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3832,
+    "after": 0.3673
+   }
+  ]
+ },
+ {
+  "id": "trade-867af0a8-44fc-415c-965b-052c408f5d4e",
+  "kind": "T",
+  "at": "2026-12-03T18:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "Dropped WR Chris Godwin Jr.",
+  "moves": [
+   {
+    "player": "Chris Godwin Jr.",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3832,
+    "after": 0.3673
+   }
+  ]
  }
 ]

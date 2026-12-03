@@ -68966,6 +68966,125 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-03",
+   "label": "Week 13 \u00b7 18:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3673,
+     "playoff": 1.0,
+     "projWins": 12.28
+    },
+    "3": {
+     "champ": 0.3088,
+     "playoff": 0.9434,
+     "projWins": 10.06
+    },
+    "13": {
+     "champ": 0.1573,
+     "playoff": 0.8779,
+     "projWins": 9.91
+    },
+    "2": {
+     "champ": 0.1314,
+     "playoff": 0.8758,
+     "projWins": 9.66
+    },
+    "1": {
+     "champ": 0.0352,
+     "playoff": 0.303,
+     "projWins": 9.09
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.05
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.0
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.96
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.7
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.28
+    }
+   },
+   "at": "2026-12-03T18:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "roster_move",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0159,
+     "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.7105 to 18.6994 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "roster_move: Amon-Ra St. Brown 9 -> 9",
+      "projection: Amon-Ra St. Brown 18.71047755 -> 18.69937798",
+      "roster_move: CeeDee Lamb 9 -> 9",
+      "roster_move: Kenneth Walker III 9 -> 9",
+      "projection: Kenneth Walker III 18.37721468 -> 18.37391736",
+      "injury: Malik Nabers ACTIVE -> QUESTIONABLE",
+      "projection: Tee Higgins 13.83664246 -> 0.0",
+      "injury: Matthew Golden ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0082,
+     "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4195 to 28.4065 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Jahmyr Gibbs 28.41951364 -> 28.40653402",
+      "injury: Kyren Williams QUESTIONABLE -> ACTIVE",
+      "projection: DeVonta Smith 16.74801743 -> 16.74835051",
+      "injury: Harold Fannin Jr. ACTIVE -> QUESTIONABLE",
+      "projection: Harold Fannin Jr. 10.17420281 -> 10.79904837",
+      "injury: Caleb Williams QUESTIONABLE -> ACTIVE",
+      "injury: Carnell Tate ACTIVE -> QUESTIONABLE",
+      "projection: Steelers D/ST 5.87468367 -> 5.85625325"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "roster_move",
+      "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.7105 to 18.6994 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0159,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4195 to 28.4065 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0082,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    }
+   }
   }
  ]
 }
