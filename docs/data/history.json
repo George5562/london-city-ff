@@ -69278,6 +69278,153 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-04",
+   "label": "Week 13 \u00b7 18:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3845,
+     "playoff": 1.0,
+     "projWins": 12.18
+    },
+    "3": {
+     "champ": 0.2899,
+     "playoff": 0.9333,
+     "projWins": 10.07
+    },
+    "13": {
+     "champ": 0.1679,
+     "playoff": 0.8448,
+     "projWins": 9.81
+    },
+    "2": {
+     "champ": 0.1196,
+     "playoff": 0.848,
+     "projWins": 9.65
+    },
+    "1": {
+     "champ": 0.0381,
+     "playoff": 0.3739,
+     "projWins": 9.3
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.25
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.23
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.75
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.49
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.29
+    }
+   },
+   "at": "2026-12-04T18:30:00Z",
+   "changes": {
+    "13": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0083,
+     "text": "Bijan Robinson\u2019s forecast moved from 20.8969 to 21.218 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Bijan Robinson 20.89691098 -> 21.21798972",
+      "projection: Joe Burrow 20.45481938 -> 20.45482608",
+      "projection: Malik Nabers 16.07890854 -> 0.0",
+      "projection: Drake London 15.12017886 -> 14.85793392",
+      "projection: Blake Corum 15.33399414 -> 15.33517125",
+      "projection: Khalil Shakir 10.38606372 -> 10.40157545",
+      "projection: Woody Marks 7.06528735 -> 7.52090222",
+      "injury: Darren Waller QUESTIONABLE -> ACTIVE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "3": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0055,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "Bijan Robinson\u2019s forecast moved from 20.8969 to 21.218 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0083,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "external_opportunity",
+      "text": "Bijan Robinson\u2019s forecast moved from 20.8969 to 21.218 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0241,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "external_opportunity",
+      "text": "Bijan Robinson\u2019s forecast moved from 20.8969 to 21.218 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.13,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0103,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0084,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.15,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
