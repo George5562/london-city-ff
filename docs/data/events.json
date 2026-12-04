@@ -17312,5 +17312,203 @@
     "after": 0.3673
    }
   ]
+ },
+ {
+  "id": "injury-4379399-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: James Cook III is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3915511-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1573,
+    "after": 0.1762
+   }
+  ]
+ },
+ {
+  "id": "injury-4711533-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047650-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DK Metcalf is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3088,
+    "after": 0.2861
+   }
+  ]
+ },
+ {
+  "id": "injury-12483-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Matthew Stafford is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3088,
+    "after": 0.2861
+   }
+  ]
+ },
+ {
+  "id": "injury-4685512-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Jadarian Price is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4035687-2026-12-04T09:30:00Z",
+  "kind": "I",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Michael Pittman Jr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1573,
+    "after": 0.1762
+   }
+  ]
+ },
+ {
+  "id": "trade-bc6e6a19-46dc-4b6d-8cc4-625b73821690",
+  "kind": "T",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Added AJ Barner; Dropped Mason Taylor.",
+  "moves": [
+   {
+    "player": "AJ Barner",
+    "position": "TE",
+    "action": "add"
+   },
+   {
+    "player": "Mason Taylor",
+    "position": "TE",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1573,
+    "after": 0.1762
+   }
+  ]
+ },
+ {
+  "id": "trade-c0ea873e-4bc3-4df1-add3-f51ca8ea10ae",
+  "kind": "T",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Added Packers D/ST; Dropped Bears D/ST.",
+  "moves": [
+   {
+    "player": "Packers D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Bears D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1573,
+    "after": 0.1762
+   }
+  ]
+ },
+ {
+  "id": "trade-1b9e6196-c637-442f-ae00-2f72790b477c",
+  "kind": "T",
+  "at": "2026-12-04T09:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Dropped Spencer Shrader.",
+  "moves": [
+   {
+    "player": "Spencer Shrader",
+    "position": "K",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
