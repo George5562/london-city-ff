@@ -69425,6 +69425,87 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-05",
+   "label": "Week 13 \u00b7 01:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.381,
+     "playoff": 1.0,
+     "projWins": 12.16
+    },
+    "3": {
+     "champ": 0.2932,
+     "playoff": 0.936,
+     "projWins": 10.09
+    },
+    "13": {
+     "champ": 0.1699,
+     "playoff": 0.8427,
+     "projWins": 9.79
+    },
+    "2": {
+     "champ": 0.1216,
+     "playoff": 0.8489,
+     "projWins": 9.63
+    },
+    "1": {
+     "champ": 0.0342,
+     "playoff": 0.3724,
+     "projWins": 9.3
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.28
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.28
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.74
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.3
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.42
+    }
+   },
+   "at": "2026-12-05T01:30:00Z",
+   "explanations": {
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.19,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.13,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

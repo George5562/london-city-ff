@@ -17510,5 +17510,243 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4379399-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: James Cook III is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3915511-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1679,
+    "after": 0.1699
+   }
+  ]
+ },
+ {
+  "id": "injury-4432620-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Parker Washington is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0381,
+    "after": 0.0342
+   }
+  ]
+ },
+ {
+  "id": "injury-3929630-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Saquon Barkley is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4696981-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Cam Skattebo is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047650-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DK Metcalf is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2899,
+    "after": 0.2932
+   }
+  ]
+ },
+ {
+  "id": "injury-3126486-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Deebo Samuel Sr. is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4035538-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: David Montgomery is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3916433-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Jakobi Meyers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3845,
+    "after": 0.381
+   }
+  ]
+ },
+ {
+  "id": "injury-4870653-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: KC Concepcion is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4430539-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Brenton Strange is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3929645-2026-12-05T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T01:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Juwan Johnson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1679,
+    "after": 0.1699
+   }
+  ]
  }
 ]
