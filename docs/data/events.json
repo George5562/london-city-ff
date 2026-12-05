@@ -17748,5 +17748,175 @@
     "after": 0.1699
    }
   ]
+ },
+ {
+  "id": "injury-5083076-2026-12-05T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Harold Fannin Jr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2932,
+    "after": 0.2949
+   }
+  ]
+ },
+ {
+  "id": "trade-ab2b2b45-53dc-4820-9c0f-affc1fc58493",
+  "kind": "T",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Added Devin Singletary; Dropped Dylan Sampson.",
+  "moves": [
+   {
+    "player": "Devin Singletary",
+    "position": "RB",
+    "action": "add"
+   },
+   {
+    "player": "Dylan Sampson",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-7c217dc3-06bb-4241-bb58-6cba7be53256",
+  "kind": "T",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added Chris Rodriguez Jr. (RB); dropped Makai Lemon (WR).",
+  "moves": [
+   {
+    "player": "Chris Rodriguez Jr.",
+    "position": "RB",
+    "action": "add"
+   },
+   {
+    "player": "Makai Lemon",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-666f2f5f-7e41-4371-9bcc-8ca25553eb73",
+  "kind": "T",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added K Jake Bates.",
+  "moves": [
+   {
+    "player": "Jake Bates",
+    "position": "K",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-003f73fe-a62d-4f04-8529-57adff5d9ea1",
+  "kind": "T",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Dropped Alec Pierce.",
+  "moves": [
+   {
+    "player": "Alec Pierce",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-d774edb3-f136-4760-981e-b2ea999d6bde",
+  "kind": "T",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Dropped Jonathon Brooks.",
+  "moves": [
+   {
+    "player": "Jonathon Brooks",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-b7aa670c-6a40-4588-9e59-ae5bb4b465da",
+  "kind": "T",
+  "at": "2026-12-05T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added WR Malachi Fields; dropped TE Dalton Schultz.",
+  "moves": [
+   {
+    "player": "Malachi Fields",
+    "position": "WR",
+    "action": "add"
+   },
+   {
+    "player": "Dalton Schultz",
+    "position": "TE",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
