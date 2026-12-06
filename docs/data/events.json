@@ -17918,5 +17918,84 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4361741-2026-12-06T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T00:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Brock Purdy is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0294,
+    "after": 0.0333
+   }
+  ]
+ },
+ {
+  "id": "injury-4685512-2026-12-06T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T00:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Jadarian Price is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4568490-2026-12-06T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T00:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: RJ Harvey is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0294,
+    "after": 0.0333
+   }
+  ]
+ },
+ {
+  "id": "trade-881bb0ed-da19-41cb-8714-2e9a0b8ca3d2",
+  "kind": "T",
+  "at": "2026-12-06T00:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Added Eagles D/ST; dropped Giants D/ST.",
+  "moves": [
+   {
+    "player": "Eagles D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Giants D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1236,
+    "after": 0.1254
+   }
+  ]
  }
 ]

@@ -10,13 +10,13 @@
    "wins": 10,
    "losses": 2,
    "pf": 1778.08,
-   "projPerGame": 132.4,
-   "strength": 141.9,
-   "projWins": 12.15,
+   "projPerGame": 132.2,
+   "strength": 141.8,
+   "projWins": 12.14,
    "playoff": 1.0,
-   "final": 0.6557,
-   "champ": 0.379,
-   "topSeed": 0.9831,
+   "final": 0.6481,
+   "champ": 0.3762,
+   "topSeed": 0.9816,
    "lineup": [
     {
      "name": "D'Andre Swift",
@@ -41,12 +41,12 @@
     {
      "name": "Kenneth Walker III",
      "pos": "RB",
-     "pts": 15.2
+     "pts": 15.1
     },
     {
      "name": "Travis Kelce",
      "pos": "TE",
-     "pts": 10.6
+     "pts": 10.5
     },
     {
      "name": "Tyler Bass",
@@ -73,13 +73,13 @@
    "wins": 8,
    "losses": 4,
    "pf": 1527.26,
-   "projPerGame": 156.5,
-   "strength": 139.0,
-   "projWins": 10.08,
-   "playoff": 0.9495,
-   "final": 0.5518,
-   "champ": 0.2949,
-   "topSeed": 0.0084,
+   "projPerGame": 156.3,
+   "strength": 138.9,
+   "projWins": 10.02,
+   "playoff": 0.9434,
+   "final": 0.5513,
+   "champ": 0.2917,
+   "topSeed": 0.008,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -94,7 +94,7 @@
     {
      "name": "Rome Odunze",
      "pos": "WR",
-     "pts": 17.2
+     "pts": 17.1
     },
     {
      "name": "Steelers D/ST",
@@ -136,13 +136,13 @@
    "wins": 8,
    "losses": 4,
    "pf": 1502.7,
-   "projPerGame": 139.8,
-   "strength": 131.0,
-   "projWins": 9.79,
-   "playoff": 0.8611,
-   "final": 0.3772,
-   "champ": 0.173,
-   "topSeed": 0.0043,
+   "projPerGame": 139.5,
+   "strength": 130.9,
+   "projWins": 9.74,
+   "playoff": 0.8507,
+   "final": 0.377,
+   "champ": 0.1734,
+   "topSeed": 0.0042,
    "lineup": [
     {
      "name": "Chuba Hubbard",
@@ -167,7 +167,7 @@
     {
      "name": "Cam Little",
      "pos": "K",
-     "pts": 12.0
+     "pts": 11.9
     },
     {
      "name": "Malik Nabers",
@@ -199,13 +199,13 @@
    "wins": 8,
    "losses": 4,
    "pf": 1515.66,
-   "projPerGame": 123.6,
+   "projPerGame": 123.4,
    "strength": 125.2,
-   "projWins": 9.63,
-   "playoff": 0.8803,
-   "final": 0.3252,
-   "champ": 0.1236,
-   "topSeed": 0.0029,
+   "projWins": 9.7,
+   "playoff": 0.8909,
+   "final": 0.3298,
+   "champ": 0.1254,
+   "topSeed": 0.004,
    "lineup": [
     {
      "name": "Bucky Irving",
@@ -220,7 +220,7 @@
     {
      "name": "Caleb Williams",
      "pos": "QB",
-     "pts": 18.7
+     "pts": 18.5
     },
     {
      "name": "Jonah Coleman",
@@ -233,14 +233,14 @@
      "pts": 10.3
     },
     {
-     "name": "Luther Burden III",
-     "pos": "WR",
-     "pts": 9.0
-    },
-    {
      "name": "Chris Boswell",
      "pos": "K",
      "pts": 9.0
+    },
+    {
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "pts": 8.9
     },
     {
      "name": "Chig Okonkwo",
@@ -262,13 +262,13 @@
    "wins": 8,
    "losses": 4,
    "pf": 1391.8,
-   "projPerGame": 119.1,
+   "projPerGame": 119.0,
    "strength": 117.2,
-   "projWins": 9.07,
-   "playoff": 0.309,
-   "final": 0.0901,
-   "champ": 0.0294,
-   "topSeed": 0.0013,
+   "projWins": 9.08,
+   "playoff": 0.3151,
+   "final": 0.0939,
+   "champ": 0.0333,
+   "topSeed": 0.0023,
    "lineup": [
     {
      "name": "Javonte Williams",
@@ -278,7 +278,7 @@
     {
      "name": "Trevor Lawrence",
      "pos": "QB",
-     "pts": 16.0
+     "pts": 15.9
     },
     {
      "name": "Carnell Tate",
@@ -313,7 +313,7 @@
     {
      "name": "Quinshon Judkins",
      "pos": "FLEX",
-     "pts": 9.4
+     "pts": 9.3
     }
    ]
   },
@@ -325,9 +325,9 @@
    "wins": 4,
    "losses": 8,
    "pf": 1385.34,
-   "projPerGame": 101.7,
+   "projPerGame": 101.6,
    "strength": 109.9,
-   "projWins": 5.22,
+   "projWins": 5.27,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -356,12 +356,12 @@
     {
      "name": "George Kittle",
      "pos": "TE",
-     "pts": 12.4
+     "pts": 12.3
     },
     {
      "name": "Zach Charbonnet",
      "pos": "RB",
-     "pts": 10.3
+     "pts": 10.4
     },
     {
      "name": "Will Reichard",
@@ -388,9 +388,9 @@
    "wins": 2,
    "losses": 10,
    "pf": 1213.5,
-   "projPerGame": 104.1,
+   "projPerGame": 104.0,
    "strength": 102.3,
-   "projWins": 3.23,
+   "projWins": 3.22,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -451,11 +451,11 @@
    "wins": 5,
    "losses": 7,
    "pf": 1320.4,
-   "projPerGame": 109.3,
+   "projPerGame": 109.1,
    "strength": 109.7,
    "projWins": 5.98,
-   "playoff": 0.0001,
-   "final": 0.0001,
+   "playoff": 0.0,
+   "final": 0.0,
    "champ": 0.0,
    "topSeed": 0.0,
    "lineup": [
@@ -477,12 +477,12 @@
     {
      "name": "Trey McBride",
      "pos": "TE",
-     "pts": 14.2
+     "pts": 14.1
     },
     {
      "name": "Stefon Diggs",
      "pos": "WR",
-     "pts": 11.6
+     "pts": 11.5
     },
     {
      "name": "Jaylen Waddle",
@@ -514,9 +514,9 @@
    "wins": 4,
    "losses": 8,
    "pf": 1340.54,
-   "projPerGame": 101.9,
-   "strength": 107.8,
-   "projWins": 5.74,
+   "projPerGame": 101.8,
+   "strength": 107.7,
+   "projWins": 5.75,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -530,7 +530,7 @@
     {
      "name": "Malachi Fields",
      "pos": "WR",
-     "pts": 15.4
+     "pts": 15.3
     },
     {
      "name": "Chris Rodriguez Jr.",
@@ -540,7 +540,7 @@
     {
      "name": "George Pickens",
      "pos": "WR",
-     "pts": 11.2
+     "pts": 11.1
     },
     {
      "name": "Josh Allen",
@@ -577,8 +577,8 @@
    "wins": 3,
    "losses": 9,
    "pf": 1163.5,
-   "projPerGame": 112.2,
-   "strength": 103.1,
+   "projPerGame": 111.8,
+   "strength": 102.9,
    "projWins": 4.11,
    "playoff": 0.0,
    "final": 0.0,
@@ -637,48 +637,48 @@
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.6503,
+   "homeWin": 0.5914,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeProj": 128.8,
-   "awayProj": 115.1
+   "homeProj": 128.1,
+   "awayProj": 120.5
   },
   {
    "home": 11,
    "away": 12,
-   "homeWin": 0.6732,
+   "homeWin": 0.6731,
    "homePts": 0.0,
    "awayPts": 0.0,
    "homeProj": 121.0,
-   "awayProj": 104.2
+   "awayProj": 104.1
   },
   {
    "home": 1,
    "away": 6,
-   "homeWin": 0.5725,
+   "homeWin": 0.5739,
    "homePts": 0.0,
    "awayPts": 0.0,
    "homeProj": 112.3,
-   "awayProj": 105.9
+   "awayProj": 105.8
   },
   {
    "home": 9,
    "away": 5,
-   "homeWin": 0.6764,
+   "homeWin": 0.6721,
    "homePts": 25.4,
    "awayPts": 9.2,
-   "homeProj": 132.6,
+   "homeProj": 132.2,
    "awayProj": 116.3
   },
   {
    "home": 4,
    "away": 13,
-   "homeWin": 0.4469,
+   "homeWin": 0.4913,
    "homePts": 15.7,
    "awayPts": 0.0,
-   "homeProj": 108.5,
-   "awayProj": 113.2
+   "homeProj": 110.8,
+   "awayProj": 111.7
   }
  ],
- "generated": "2026-12-05T18:54+00:00"
+ "generated": "2026-12-06T00:53+00:00"
 }
