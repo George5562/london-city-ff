@@ -69866,6 +69866,179 @@
    },
    "at": "2026-12-06T08:30:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-06",
+   "label": "Week 13 \u00b7 17:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3758,
+     "playoff": 1.0,
+     "projWins": 12.15
+    },
+    "3": {
+     "champ": 0.2858,
+     "playoff": 0.935,
+     "projWins": 10.0
+    },
+    "13": {
+     "champ": 0.1823,
+     "playoff": 0.8759,
+     "projWins": 9.89
+    },
+    "2": {
+     "champ": 0.124,
+     "playoff": 0.8836,
+     "projWins": 9.72
+    },
+    "1": {
+     "champ": 0.032,
+     "playoff": 0.3055,
+     "projWins": 9.09
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.11
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.21
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.98
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.76
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.1
+    }
+   },
+   "at": "2026-12-06T17:30:00Z",
+   "changes": {
+    "3": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0059,
+     "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4221 to 28.4222 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Jahmyr Gibbs 28.42214669 -> 28.42219393",
+      "projection: Harold Fannin Jr. 10.29818883 -> 9.68409115",
+      "projection: Ka'imi Fairbairn 9.73333966 -> 8.06102217",
+      "projection: Rome Odunze 11.27024824 -> 11.27034451",
+      "injury: Carnell Tate QUESTIONABLE -> ACTIVE",
+      "projection: Steelers D/ST 5.72841909 -> 5.88265505",
+      "projection: DK Metcalf 10.34300057 -> 9.79357421",
+      "projection: Kyle Pitts Sr. 8.51103372 -> 8.49403135"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0089,
+     "text": "Bijan Robinson\u2019s forecast moved from 21.3077 to 20.982 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Bijan Robinson 21.30765553 -> 20.98198789",
+      "injury: Joe Burrow QUESTIONABLE -> ACTIVE",
+      "projection: Joe Burrow 19.13907987 -> 19.13908133",
+      "injury: Malik Nabers QUESTIONABLE -> ACTIVE",
+      "projection: Malik Nabers 0.0 -> 15.49598286",
+      "projection: Drake London 15.21271733 -> 15.47084711",
+      "injury: Tee Higgins QUESTIONABLE -> OUT",
+      "injury: Christian Watson QUESTIONABLE -> ACTIVE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "3": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4221 to 28.4222 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0059,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "external_opportunity",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4221 to 28.4222 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0084,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Bijan Robinson\u2019s forecast moved from 21.3077 to 20.982 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0089,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "roster_availability",
+      "text": "Bijan Robinson\u2019s forecast moved from 21.3077 to 20.982 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0252,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "roster_availability",
+      "text": "Bijan Robinson\u2019s forecast moved from 21.3077 to 20.982 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.15,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0073,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0096,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.16,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

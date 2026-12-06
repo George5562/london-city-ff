@@ -17997,5 +17997,175 @@
     "after": 0.1254
    }
   ]
+ },
+ {
+  "id": "injury-3915511-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1734,
+    "after": 0.1823
+   }
+  ]
+ },
+ {
+  "id": "injury-4595348-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Malik Nabers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1734,
+    "after": 0.1823
+   }
+  ]
+ },
+ {
+  "id": "injury-4239993-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tee Higgins is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3762,
+    "after": 0.3758
+   }
+  ]
+ },
+ {
+  "id": "injury-4248528-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4701936-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Matthew Golden is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-16737-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3762,
+    "after": 0.3758
+   }
+  ]
+ },
+ {
+  "id": "injury-4871023-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Carnell Tate is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0333,
+    "after": 0.032
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4429023-2026-12-06T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-06T17:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: MarShawn Lloyd is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
