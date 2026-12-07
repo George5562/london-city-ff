@@ -70272,6 +70272,165 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-07",
+   "label": "Week 13 \u00b7 07:30 UTC",
+   "week": 13,
+   "backfilled": false,
+   "teams": {
+    "3": {
+     "champ": 0.3813,
+     "playoff": 0.9917,
+     "projWins": 10.48
+    },
+    "9": {
+     "champ": 0.315,
+     "playoff": 1.0,
+     "projWins": 11.38
+    },
+    "13": {
+     "champ": 0.1296,
+     "playoff": 0.6917,
+     "projWins": 9.25
+    },
+    "2": {
+     "champ": 0.1162,
+     "playoff": 0.7909,
+     "projWins": 9.32
+    },
+    "1": {
+     "champ": 0.058,
+     "playoff": 0.5257,
+     "projWins": 9.61
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.71
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.97
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.5
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.66
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.11
+    }
+   },
+   "at": "2026-12-07T07:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0122,
+     "text": "C.J. Stroud scored, reaching 11.82 fantasy points for The Alchemists; Jordan Mason rose to 11.5 for Gridiron Gurus. These updates inform the matchup outlook and playoff race.",
+     "facts": [
+      "actual: C.J. Stroud None -> 11.82",
+      "actual: Jordan Mason 11.1 -> 11.5"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.008,
+     "text": "Chuba Hubbard now has 13.2 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Chuba Hubbard 8.0 -> 13.2",
+      "actual: Will Reichard 14.0 -> 13.0",
+      "injury: Rico Dowdle ACTIVE -> QUESTIONABLE",
+      "actual: Woody Marks None -> 7.9",
+      "actual: Michael Pittman Jr. None -> 4.9",
+      "actual: Andy Borregales 13.0 -> 17.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "C.J. Stroud scored, reaching 11.82 fantasy points for The Alchemists; Jordan Mason rose to 11.5 for Gridiron Gurus. These updates inform the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0122,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Chuba Hubbard now has 13.2 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.008,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Chuba Hubbard now has 13.2 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0216,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0155,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0054,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.27,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.25,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

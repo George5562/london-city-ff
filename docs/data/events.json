@@ -18286,5 +18286,22 @@
     "after": 0.1216
    }
   ]
+ },
+ {
+  "id": "injury-4038815-2026-12-07T07:30:00Z",
+  "kind": "I",
+  "at": "2026-12-07T07:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Rico Dowdle is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
