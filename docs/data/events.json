@@ -18167,5 +18167,124 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2858,
+    "after": 0.3788
+   }
+  ]
+ },
+ {
+  "id": "injury-4241478-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2858,
+    "after": 0.3788
+   }
+  ]
+ },
+ {
+  "id": "injury-4426348-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Jayden Daniels is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3758,
+    "after": 0.3272
+   }
+  ]
+ },
+ {
+  "id": "injury-4431611-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Caleb Williams is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.124,
+    "after": 0.1147
+   }
+  ]
+ },
+ {
+  "id": "injury-4429205-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Jordan Addison is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4568490-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: RJ Harvey is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.032,
+    "after": 0.0576
+   }
+  ]
+ },
+ {
+  "id": "injury-4035687-2026-12-07T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-07T00:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Michael Pittman Jr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1823,
+    "after": 0.1216
+   }
+  ]
  }
 ]
