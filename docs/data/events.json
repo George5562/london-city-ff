@@ -18354,5 +18354,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4429205-2026-12-08T07:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T07:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Jordan Addison is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
