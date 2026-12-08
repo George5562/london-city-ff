@@ -70656,6 +70656,279 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "label": "Week 14 \u00b7 19:30 UTC",
+   "week": 14,
+   "backfilled": false,
+   "teams": {
+    "3": {
+     "champ": 0.3317,
+     "playoff": 0.9907,
+     "projWins": 10.41
+    },
+    "9": {
+     "champ": 0.3255,
+     "playoff": 1.0,
+     "projWins": 11.26
+    },
+    "13": {
+     "champ": 0.1272,
+     "playoff": 0.6337,
+     "projWins": 8.99
+    },
+    "2": {
+     "champ": 0.1194,
+     "playoff": 0.7368,
+     "projWins": 9.21
+    },
+    "1": {
+     "champ": 0.0963,
+     "playoff": 0.639,
+     "projWins": 9.73
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.08
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.06
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.58
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.9
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.77
+    }
+   },
+   "at": "2026-12-08T19:30:00Z",
+   "changes": {
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0416,
+     "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4222 to 29.8688 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Jahmyr Gibbs 28.42219393 -> 29.86882286",
+      "actual: Jahmyr Gibbs 23.5 -> None",
+      "injury: Brock Bowers OUT -> QUESTIONABLE",
+      "projection: Ashton Jeanty 0.0 -> 16.4516523",
+      "projection: Tetairoa McMillan 13.71710313 -> 14.77205017",
+      "actual: Tetairoa McMillan 22.4 -> None",
+      "projection: DeVonta Smith 16.74657305 -> 17.86559478",
+      "actual: DeVonta Smith 16.0 -> None"
+     ],
+     "showTooltip": true
+    },
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0057,
+     "text": "CeeDee Lamb\u2019s forecast moved from 20.4041 to 0 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: CeeDee Lamb 20.40409381 -> 0.0",
+      "actual: CeeDee Lamb 20.9 -> None",
+      "projection: Kenneth Walker III 18.37389138 -> 21.98459242",
+      "actual: Kenneth Walker III 19.0 -> None",
+      "projection: Amon-Ra St. Brown 18.71539844 -> 20.24735078",
+      "actual: Amon-Ra St. Brown 12.1 -> None",
+      "projection: Chris Olave 14.00964964 -> 14.00908951",
+      "actual: Chris Olave 1.9 -> None"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0096,
+     "text": "Bijan Robinson\u2019s forecast moved from 20.9948 to 17.9619 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Bijan Robinson 20.99482988 -> 17.96186274",
+      "actual: Bijan Robinson 15.2 -> None",
+      "projection: Joe Burrow 19.13908133 -> 18.56627633",
+      "actual: Joe Burrow 10.24 -> None",
+      "projection: Drake London 15.50021463 -> 13.42911488",
+      "actual: Drake London 22.8 -> None",
+      "projection: Malik Nabers 15.49598286 -> 13.80098856",
+      "actual: Malik Nabers 4.7 -> None"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0167,
+     "text": "Jaxon Smith-Njigba\u2019s forecast fell from 24.9 to 19.8 fantasy points, while Brock Bowers shifted from out to questionable and gained a projection. The effects on your fantasy team\u2019s lineup odds are unclear.",
+     "facts": [
+      "projection: Jaxon Smith-Njigba 24.87076059 -> 19.81338778",
+      "actual: Jaxon Smith-Njigba 5.2 -> None",
+      "injury: Brock Bowers OUT -> QUESTIONABLE",
+      "projection: Brock Bowers 0.0 -> 15.71174524",
+      "projection: Bucky Irving 22.29198795 -> 20.21915496",
+      "actual: Bucky Irving 20.8 -> None",
+      "projection: Garrett Wilson 0.0 -> 13.011683",
+      "projection: Luther Burden III 11.68908992 -> 12.58549449"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0402,
+     "text": "Javonte Williams\u2019s projection fell to zero, reducing his expected fantasy contribution for their team. Tee Higgins was upgraded to questionable, but the link to the score update is unclear.",
+     "facts": [
+      "roster_move: Javonte Williams 1 -> 1",
+      "projection: Javonte Williams 14.93945094 -> 0.0",
+      "actual: Javonte Williams 7.6 -> None",
+      "injury: Tee Higgins OUT -> QUESTIONABLE",
+      "projection: Brock Purdy 20.43178028 -> 20.00437347",
+      "actual: Brock Purdy 29.32 -> None",
+      "projection: Chase Brown 13.30098958 -> 12.35659702",
+      "actual: Chase Brown 10.3 -> None"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 28.4222 to 29.8688 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0416,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "CeeDee Lamb\u2019s forecast moved from 20.4041 to 0 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0057,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast moved from 20.9948 to 17.9619 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0096,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast moved from 20.9948 to 17.9619 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0787,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s forecast moved from 20.9948 to 17.9619 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.15,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast fell from 24.9 to 19.8 fantasy points, while Brock Bowers shifted from out to questionable and gained a projection. The effects on your fantasy team\u2019s lineup odds are unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.0167,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast fell from 24.9 to 19.8 fantasy points, while Brock Bowers shifted from out to questionable and gained a projection. The effects on your fantasy team\u2019s lineup odds are unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.0214,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Javonte Williams\u2019s projection fell to zero, reducing his expected fantasy contribution for their team. Tee Higgins was upgraded to questionable, but the link to the score update is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.0402,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Javonte Williams\u2019s projection fell to zero, reducing his expected fantasy contribution for their team. Tee Higgins was upgraded to questionable, but the link to the score update is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.1035,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Javonte Williams\u2019s projection fell to zero, reducing his expected fantasy contribution for their team. Tee Higgins was upgraded to questionable, but the link to the score update is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.14,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.17,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.11,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.1,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

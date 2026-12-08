@@ -658,5 +658,60 @@
   "winner": "AWAY",
   "at": "2026-12-01T20:49+00:00",
   "historical": false
+ },
+ {
+  "id": "13-3-2",
+  "week": 13,
+  "home": 3,
+  "away": 2,
+  "homePts": 147.28,
+  "awayPts": 99.96,
+  "winner": "HOME",
+  "at": "2026-12-08T19:44+00:00",
+  "historical": false
+ },
+ {
+  "id": "13-11-12",
+  "week": 13,
+  "home": 11,
+  "away": 12,
+  "homePts": 108.68,
+  "awayPts": 122.66,
+  "winner": "AWAY",
+  "at": "2026-12-08T19:44+00:00",
+  "historical": false
+ },
+ {
+  "id": "13-1-6",
+  "week": 13,
+  "home": 1,
+  "away": 6,
+  "homePts": 114.52,
+  "awayPts": 66.32,
+  "winner": "HOME",
+  "at": "2026-12-08T19:44+00:00",
+  "historical": false
+ },
+ {
+  "id": "13-9-5",
+  "week": 13,
+  "home": 9,
+  "away": 5,
+  "homePts": 82.2,
+  "awayPts": 126.52,
+  "winner": "AWAY",
+  "at": "2026-12-08T19:44+00:00",
+  "historical": false
+ },
+ {
+  "id": "13-4-13",
+  "week": 13,
+  "home": 4,
+  "away": 13,
+  "homePts": 132.9,
+  "awayPts": 115.74,
+  "winner": "HOME",
+  "at": "2026-12-08T19:44+00:00",
+  "historical": false
  }
 ]

@@ -18371,5 +18371,192 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4432665-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Brock Bowers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1027,
+    "after": 0.1194
+   }
+  ]
+ },
+ {
+  "id": "injury-4239993-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tee Higgins is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3312,
+    "after": 0.3255
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4696981-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Cam Skattebo is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3126486-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Deebo Samuel Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4430539-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Brenton Strange is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4723820-2026-12-08T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Omar Cooper Jr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1027,
+    "after": 0.1194
+   }
+  ]
+ },
+ {
+  "id": "trade-52b8b453-b280-48a5-9446-99053ea8d9ac",
+  "kind": "T",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Dropped Parker Washington.",
+  "moves": [
+   {
+    "player": "Parker Washington",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0561,
+    "after": 0.0963
+   }
+  ]
+ },
+ {
+  "id": "trade-9ec92dc6-43e5-46b8-99c9-17ab1d013a0c",
+  "kind": "T",
+  "at": "2026-12-08T19:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Added Bears D/ST; dropped 49ers D/ST.",
+  "moves": [
+   {
+    "player": "Bears D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "49ers D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0561,
+    "after": 0.0963
+   }
+  ]
  }
 ]
