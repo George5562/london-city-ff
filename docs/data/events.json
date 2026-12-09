@@ -18609,5 +18609,107 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4701936-2026-12-09T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Matthew Golden is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5083076-2026-12-09T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T18:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Harold Fannin Jr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3322,
+    "after": 0.3324
+   }
+  ]
+ },
+ {
+  "id": "injury-4685702-2026-12-09T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T18:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Quinshon Judkins is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0964,
+    "after": 0.0958
+   }
+  ]
+ },
+ {
+  "id": "injury-4035538-2026-12-09T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T18:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: David Montgomery is now listed as injury reserve.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-09T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T18:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4685512-2026-12-09T18:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T18:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Jadarian Price is now listed as injury reserve.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
