@@ -13,10 +13,10 @@
    "projPerGame": 140.4,
    "strength": 133.2,
    "projWins": 10.41,
-   "playoff": 0.9907,
-   "final": 0.5992,
-   "champ": 0.3317,
-   "topSeed": 0.0657,
+   "playoff": 0.9909,
+   "final": 0.5988,
+   "champ": 0.3322,
+   "topSeed": 0.0666,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -77,9 +77,9 @@
    "strength": 132.8,
    "projWins": 11.26,
    "playoff": 1.0,
-   "final": 0.6135,
-   "champ": 0.3255,
-   "topSeed": 0.9045,
+   "final": 0.6116,
+   "champ": 0.3239,
+   "topSeed": 0.9015,
    "lineup": [
     {
      "name": "Kenneth Walker III",
@@ -139,9 +139,9 @@
    "projPerGame": 124.9,
    "strength": 124.7,
    "projWins": 8.99,
-   "playoff": 0.6337,
-   "final": 0.2673,
-   "champ": 0.1272,
+   "playoff": 0.6342,
+   "final": 0.2765,
+   "champ": 0.13,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -202,9 +202,9 @@
    "projPerGame": 113.5,
    "strength": 120.2,
    "projWins": 9.21,
-   "playoff": 0.7368,
-   "final": 0.2832,
-   "champ": 0.1194,
+   "playoff": 0.7339,
+   "final": 0.2767,
+   "champ": 0.1176,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -265,10 +265,10 @@
    "projPerGame": 124.9,
    "strength": 119.3,
    "projWins": 9.73,
-   "playoff": 0.639,
-   "final": 0.2368,
-   "champ": 0.0963,
-   "topSeed": 0.0298,
+   "playoff": 0.641,
+   "final": 0.2364,
+   "champ": 0.0964,
+   "topSeed": 0.0319,
    "lineup": [
     {
      "name": "Brock Purdy",
@@ -327,7 +327,7 @@
    "pf": 1518.24,
    "projPerGame": 144.9,
    "strength": 127.5,
-   "projWins": 6.08,
+   "projWins": 6.09,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -569,7 +569,7 @@
    "pf": 1286.16,
    "projPerGame": 115.7,
    "strength": 105.3,
-   "projWins": 4.77,
+   "projWins": 4.78,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -627,28 +627,28 @@
   {
    "home": 2,
    "away": 12,
-   "homeWin": 0.6396
+   "homeWin": 0.6335
   },
   {
    "home": 6,
    "away": 3,
-   "homeWin": 0.1567
+   "homeWin": 0.1555
   },
   {
    "home": 5,
    "away": 11,
-   "homeWin": 0.4706
+   "homeWin": 0.4673
   },
   {
    "home": 13,
    "away": 1,
-   "homeWin": 0.5602
+   "homeWin": 0.5591
   },
   {
    "home": 4,
    "away": 9,
-   "homeWin": 0.4526
+   "homeWin": 0.4516
   }
  ],
- "generated": "2026-12-08T19:44+00:00"
+ "generated": "2026-12-09T04:41+00:00"
 }

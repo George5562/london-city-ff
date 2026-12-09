@@ -18558,5 +18558,56 @@
     "after": 0.0963
    }
   ]
+ },
+ {
+  "id": "injury-4241389-2026-12-09T04:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T04:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: CeeDee Lamb is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3255,
+    "after": 0.3239
+   }
+  ]
+ },
+ {
+  "id": "injury-4361579-2026-12-09T04:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T04:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Javonte Williams is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0963,
+    "after": 0.0964
+   }
+  ]
+ },
+ {
+  "id": "injury-4429205-2026-12-09T04:30:00Z",
+  "kind": "I",
+  "at": "2026-12-09T04:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Jordan Addison is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
