@@ -18711,5 +18711,249 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-3915511-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1302,
+    "after": 0.1333
+   }
+  ]
+ },
+ {
+  "id": "injury-4595348-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Malik Nabers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1302,
+    "after": 0.1333
+   }
+  ]
+ },
+ {
+  "id": "injury-4241478-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3324,
+    "after": 0.3282
+   }
+  ]
+ },
+ {
+  "id": "injury-4259545-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: D'Andre Swift is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3242,
+    "after": 0.3211
+   }
+  ]
+ },
+ {
+  "id": "injury-4248528-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-16737-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3242,
+    "after": 0.3211
+   }
+  ]
+ },
+ {
+  "id": "injury-4431611-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Caleb Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1174,
+    "after": 0.12
+   }
+  ]
+ },
+ {
+  "id": "injury-4360248-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Kyle Pitts Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3324,
+    "after": 0.3282
+   }
+  ]
+ },
+ {
+  "id": "injury-4870653-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: KC Concepcion is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-12483-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Matthew Stafford is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3324,
+    "after": 0.3282
+   }
+  ]
+ },
+ {
+  "id": "injury-4723820-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Omar Cooper Jr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1174,
+    "after": 0.12
+   }
+  ]
+ },
+ {
+  "id": "injury-3116406-2026-12-10T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Tyreek Hill is now listed as suspension.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-e681b279-9172-4c38-9e5b-96178dc33b59",
+  "kind": "T",
+  "at": "2026-12-10T08:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "Dropped Jordan Mason.",
+  "moves": [
+   {
+    "player": "Jordan Mason",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3242,
+    "after": 0.3211
+   }
+  ]
  }
 ]
