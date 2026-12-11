@@ -19326,5 +19326,39 @@
     "after": 0.1407
    }
   ]
+ },
+ {
+  "id": "injury-4711533-2026-12-11T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T17:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-11T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T17:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
