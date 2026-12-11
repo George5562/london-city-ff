@@ -18955,5 +18955,376 @@
     "after": 0.3211
    }
   ]
+ },
+ {
+  "id": "injury-3915511-2026-12-11T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1333,
+    "after": 0.1407
+   }
+  ]
+ },
+ {
+  "id": "injury-4239993-2026-12-11T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tee Higgins is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3211,
+    "after": 0.3209
+   }
+  ]
+ },
+ {
+  "id": "injury-4426348-2026-12-11T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Jayden Daniels is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3211,
+    "after": 0.3209
+   }
+  ]
+ },
+ {
+  "id": "injury-3916433-2026-12-11T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Jakobi Meyers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3211,
+    "after": 0.3209
+   }
+  ]
+ },
+ {
+  "id": "injury-4430539-2026-12-11T01:30:00Z",
+  "kind": "I",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Brenton Strange is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-65739970-6157-4bd8-a626-c0108f4530a8",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Dropped Evan McPherson.",
+  "moves": [
+   {
+    "player": "Evan McPherson",
+    "position": "K",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-ec09a5fb-aaf1-4df3-bbcb-aad8421350bd",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Dropped Tyreek Hill.",
+  "moves": [
+   {
+    "player": "Tyreek Hill",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-f640dfe5-7ac9-4c30-a2fb-e4c61c4345d1",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Dropped RB Kenny Gainwell.",
+  "moves": [
+   {
+    "player": "Kenny Gainwell",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-920201d7-f300-4b56-a977-b48932f13786",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Added QB Fernando Mendoza.",
+  "moves": [
+   {
+    "player": "Fernando Mendoza",
+    "position": "QB",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-edbbe51e-13ef-410e-877f-19c966b0cd4d",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Dropped Chig Okonkwo.",
+  "moves": [
+   {
+    "player": "Chig Okonkwo",
+    "position": "TE",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.12,
+    "after": 0.1464
+   }
+  ]
+ },
+ {
+  "id": "trade-8243483b-4d20-424c-825a-ee1a55b9a04d",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Dropped Devin Singletary.",
+  "moves": [
+   {
+    "player": "Devin Singletary",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-5bc406a8-b59f-4074-8489-169c03986e61",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Added Josh Downs (WR).",
+  "moves": [
+   {
+    "player": "Josh Downs",
+    "position": "WR",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-23406e50-8cb3-4d1b-b72b-4b6f18ea2b3b",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Dropped Trevor Lawrence.",
+  "moves": [
+   {
+    "player": "Trevor Lawrence",
+    "position": "QB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0973,
+    "after": 0.0796
+   }
+  ]
+ },
+ {
+  "id": "trade-5872c707-c9a1-4c0f-a6db-592adf16ea5f",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "Added TE Greg Dulcich.",
+  "moves": [
+   {
+    "player": "Greg Dulcich",
+    "position": "TE",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-0cc6015c-e894-44a4-9198-23ddd9477d0b",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Dropped Michael Pittman Jr.",
+  "moves": [
+   {
+    "player": "Michael Pittman Jr.",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1333,
+    "after": 0.1407
+   }
+  ]
+ },
+ {
+  "id": "trade-801917c3-cdd8-4a09-ae27-3f9d8819b88f",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added RB Jordan Mason; dropped RB Chris Rodriguez Jr.",
+  "moves": [
+   {
+    "player": "Jordan Mason",
+    "position": "RB",
+    "action": "add"
+   },
+   {
+    "player": "Chris Rodriguez Jr.",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-2932344f-6a88-40bc-ae26-a6d7c5f4ea79",
+  "kind": "T",
+  "at": "2026-12-11T01:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Added Browns D/ST; dropped Packers D/ST.",
+  "moves": [
+   {
+    "player": "Browns D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Packers D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1333,
+    "after": 0.1407
+   }
+  ]
  }
 ]

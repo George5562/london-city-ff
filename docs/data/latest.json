@@ -3,69 +3,6 @@
  "regularSeasonWeeks": 15,
  "teams": [
   {
-   "id": 3,
-   "name": "Goats",
-   "abbrev": "GOAT",
-   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/24f1a320-ace5-11f1-bf19-93d59dd8c7ce",
-   "wins": 9,
-   "losses": 4,
-   "pf": 1674.54,
-   "projPerGame": 141.0,
-   "strength": 133.5,
-   "projWins": 10.42,
-   "playoff": 0.9905,
-   "final": 0.5978,
-   "champ": 0.3282,
-   "topSeed": 0.0648,
-   "lineup": [
-    {
-     "name": "Jahmyr Gibbs",
-     "pos": "RB",
-     "pts": 23.9
-    },
-    {
-     "name": "Rome Odunze",
-     "pos": "WR",
-     "pts": 20.9
-    },
-    {
-     "name": "Kirk Cousins",
-     "pos": "QB",
-     "pts": 18.1
-    },
-    {
-     "name": "Tetairoa McMillan",
-     "pos": "WR",
-     "pts": 18.0
-    },
-    {
-     "name": "Tony Pollard",
-     "pos": "RB",
-     "pts": 14.3
-    },
-    {
-     "name": "Harold Fannin Jr.",
-     "pos": "TE",
-     "pts": 10.5
-    },
-    {
-     "name": "Steelers D/ST",
-     "pos": "D/ST",
-     "pts": 7.5
-    },
-    {
-     "name": "Ka'imi Fairbairn",
-     "pos": "K",
-     "pts": 6.2
-    },
-    {
-     "name": "DeVonta Smith",
-     "pos": "FLEX",
-     "pts": 16.0
-    }
-   ]
-  },
-  {
    "id": 9,
    "name": "GiantPunt",
    "abbrev": "TM9",
@@ -73,23 +10,23 @@
    "wins": 10,
    "losses": 3,
    "pf": 1860.28,
-   "projPerGame": 114.2,
-   "strength": 132.1,
-   "projWins": 11.28,
+   "projPerGame": 113.6,
+   "strength": 131.9,
+   "projWins": 11.41,
    "playoff": 1.0,
-   "final": 0.6014,
-   "champ": 0.3211,
-   "topSeed": 0.9073,
+   "final": 0.5979,
+   "champ": 0.3209,
+   "topSeed": 0.9417,
    "lineup": [
     {
      "name": "Kenneth Walker III",
      "pos": "RB",
-     "pts": 20.3
+     "pts": 20.2
     },
     {
      "name": "C.J. Stroud",
      "pos": "QB",
-     "pts": 14.9
+     "pts": 14.8
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -99,7 +36,7 @@
     {
      "name": "Jakobi Meyers",
      "pos": "WR",
-     "pts": 13.6
+     "pts": 13.5
     },
     {
      "name": "Josh Jacobs",
@@ -114,7 +51,7 @@
     {
      "name": "Travis Kelce",
      "pos": "TE",
-     "pts": 8.4
+     "pts": 8.3
     },
     {
      "name": "Tyler Bass",
@@ -129,65 +66,65 @@
    ]
   },
   {
-   "id": 13,
-   "name": "Salisbury Screamers",
-   "abbrev": "SS",
-   "logo": "https://g.espncdn.com/lm-static/logo-packs/core/TeamMascots-RobbHarskamp/Team_Mascots-10.svg",
-   "wins": 8,
-   "losses": 5,
-   "pf": 1618.44,
-   "projPerGame": 125.6,
-   "strength": 124.9,
-   "projWins": 8.99,
-   "playoff": 0.6363,
-   "final": 0.2772,
-   "champ": 0.1333,
-   "topSeed": 0.0,
+   "id": 3,
+   "name": "Goats",
+   "abbrev": "GOAT",
+   "logo": "https://mystique-api.fantasy.espn.com/apis/v1/domains/lm/images/24f1a320-ace5-11f1-bf19-93d59dd8c7ce",
+   "wins": 9,
+   "losses": 4,
+   "pf": 1674.54,
+   "projPerGame": 136.9,
+   "strength": 131.9,
+   "projWins": 10.34,
+   "playoff": 0.9809,
+   "final": 0.5716,
+   "champ": 0.3124,
+   "topSeed": 0.0387,
    "lineup": [
     {
-     "name": "Drake London",
-     "pos": "WR",
-     "pts": 18.3
-    },
-    {
-     "name": "Bijan Robinson",
+     "name": "Jahmyr Gibbs",
      "pos": "RB",
-     "pts": 16.7
+     "pts": 23.4
     },
     {
-     "name": "Chuba Hubbard",
-     "pos": "RB",
-     "pts": 16.2
-    },
-    {
-     "name": "Khalil Shakir",
+     "name": "Rome Odunze",
      "pos": "WR",
-     "pts": 15.0
+     "pts": 20.8
     },
     {
-     "name": "Joe Burrow",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "pts": 17.9
+    },
+    {
+     "name": "Kirk Cousins",
      "pos": "QB",
-     "pts": 14.9
+     "pts": 15.2
     },
     {
-     "name": "AJ Barner",
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "pts": 14.2
+    },
+    {
+     "name": "Harold Fannin Jr.",
      "pos": "TE",
-     "pts": 12.3
+     "pts": 10.4
     },
     {
-     "name": "Packers D/ST",
+     "name": "Steelers D/ST",
      "pos": "D/ST",
-     "pts": 7.2
+     "pts": 7.5
     },
     {
-     "name": "Cam Little",
+     "name": "Ka'imi Fairbairn",
      "pos": "K",
-     "pts": 6.5
+     "pts": 6.2
     },
     {
-     "name": "Blake Corum",
+     "name": "DeVonta Smith",
      "pos": "FLEX",
-     "pts": 14.6
+     "pts": 15.9
     }
    ]
   },
@@ -199,33 +136,33 @@
    "wins": 8,
    "losses": 5,
    "pf": 1615.62,
-   "projPerGame": 114.1,
-   "strength": 120.4,
-   "projWins": 9.22,
-   "playoff": 0.7416,
-   "final": 0.2825,
-   "champ": 0.12,
+   "projPerGame": 116.1,
+   "strength": 121.2,
+   "projWins": 9.54,
+   "playoff": 0.8655,
+   "final": 0.3441,
+   "champ": 0.1464,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Bucky Irving",
      "pos": "RB",
-     "pts": 19.9
+     "pts": 19.8
     },
     {
      "name": "Caleb Williams",
      "pos": "QB",
-     "pts": 18.8
+     "pts": 18.7
     },
     {
      "name": "Jonah Coleman",
      "pos": "RB",
-     "pts": 15.9
+     "pts": 15.8
     },
     {
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "pts": 11.6
+     "pts": 11.5
     },
     {
      "name": "Jason Myers",
@@ -240,17 +177,80 @@
     {
      "name": "Brock Bowers",
      "pos": "TE",
-     "pts": 9.1
+     "pts": 9.0
     },
     {
-     "name": "Eagles D/ST",
+     "name": "Vikings D/ST",
      "pos": "D/ST",
-     "pts": 5.8
+     "pts": 8.7
     },
     {
      "name": "Garrett Wilson",
      "pos": "FLEX",
-     "pts": 8.1
+     "pts": 8.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Salisbury Screamers",
+   "abbrev": "SS",
+   "logo": "https://g.espncdn.com/lm-static/logo-packs/core/TeamMascots-RobbHarskamp/Team_Mascots-10.svg",
+   "wins": 8,
+   "losses": 5,
+   "pf": 1618.44,
+   "projPerGame": 126.2,
+   "strength": 125.1,
+   "projWins": 9.1,
+   "playoff": 0.6414,
+   "final": 0.29,
+   "champ": 0.1407,
+   "topSeed": 0.0,
+   "lineup": [
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "pts": 18.2
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "pts": 16.6
+    },
+    {
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "pts": 16.1
+    },
+    {
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "pts": 14.9
+    },
+    {
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "pts": 14.8
+    },
+    {
+     "name": "AJ Barner",
+     "pos": "TE",
+     "pts": 12.2
+    },
+    {
+     "name": "Browns D/ST",
+     "pos": "D/ST",
+     "pts": 8.6
+    },
+    {
+     "name": "Cam Little",
+     "pos": "K",
+     "pts": 6.4
+    },
+    {
+     "name": "Blake Corum",
+     "pos": "FLEX",
+     "pts": 14.5
     }
    ]
   },
@@ -262,33 +262,33 @@
    "wins": 9,
    "losses": 4,
    "pf": 1506.32,
-   "projPerGame": 125.4,
-   "strength": 119.5,
-   "projWins": 9.7,
-   "playoff": 0.6317,
-   "final": 0.2411,
-   "champ": 0.0973,
-   "topSeed": 0.0279,
+   "projPerGame": 123.7,
+   "strength": 118.8,
+   "projWins": 9.63,
+   "playoff": 0.5122,
+   "final": 0.1965,
+   "champ": 0.0796,
+   "topSeed": 0.0195,
    "lineup": [
     {
      "name": "Brock Purdy",
      "pos": "QB",
-     "pts": 25.2
+     "pts": 25.1
     },
     {
      "name": "Carnell Tate",
      "pos": "WR",
-     "pts": 22.5
+     "pts": 22.4
     },
     {
      "name": "RJ Harvey",
      "pos": "RB",
-     "pts": 14.0
+     "pts": 13.9
     },
     {
      "name": "Chase Brown",
      "pos": "RB",
-     "pts": 11.5
+     "pts": 11.4
     },
     {
      "name": "Bears D/ST",
@@ -308,12 +308,12 @@
     {
      "name": "Sam LaPorta",
      "pos": "TE",
-     "pts": 7.3
+     "pts": 7.2
     },
     {
      "name": "Quinshon Judkins",
      "pos": "FLEX",
-     "pts": 11.3
+     "pts": 11.2
     }
    ]
   },
@@ -325,9 +325,9 @@
    "wins": 5,
    "losses": 8,
    "pf": 1518.24,
-   "projPerGame": 145.6,
-   "strength": 127.8,
-   "projWins": 6.11,
+   "projPerGame": 142.6,
+   "strength": 126.6,
+   "projWins": 5.94,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -336,47 +336,47 @@
     {
      "name": "Ja'Marr Chase",
      "pos": "WR",
-     "pts": 24.7
+     "pts": 24.6
     },
     {
      "name": "Zach Charbonnet",
      "pos": "RB",
-     "pts": 20.7
+     "pts": 20.6
     },
     {
      "name": "Christian Watson",
      "pos": "WR",
-     "pts": 17.1
+     "pts": 17.0
     },
     {
      "name": "Saquon Barkley",
      "pos": "RB",
-     "pts": 17.1
+     "pts": 17.0
     },
     {
      "name": "Patrick Mahomes",
      "pos": "QB",
-     "pts": 15.4
+     "pts": 15.3
     },
     {
      "name": "George Kittle",
      "pos": "TE",
-     "pts": 13.9
+     "pts": 13.8
     },
     {
      "name": "Will Reichard",
      "pos": "K",
-     "pts": 11.3
+     "pts": 9.0
     },
     {
      "name": "Texans D/ST",
      "pos": "D/ST",
-     "pts": 4.7
+     "pts": 4.6
     },
     {
      "name": "Keenan Allen",
      "pos": "FLEX",
-     "pts": 15.7
+     "pts": 15.6
     }
    ]
   },
@@ -388,9 +388,9 @@
    "wins": 3,
    "losses": 10,
    "pf": 1340.02,
-   "projPerGame": 117.5,
-   "strength": 108.6,
-   "projWins": 4.08,
+   "projPerGame": 112.5,
+   "strength": 106.7,
+   "projWins": 3.93,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -399,27 +399,27 @@
     {
      "name": "Justin Jefferson",
      "pos": "WR",
-     "pts": 29.9
+     "pts": 25.4
     },
     {
      "name": "Christian McCaffrey",
      "pos": "RB",
-     "pts": 22.0
+     "pts": 21.9
     },
     {
      "name": "Jared Goff",
      "pos": "QB",
-     "pts": 15.6
+     "pts": 15.5
     },
     {
      "name": "Isaiah Likely",
      "pos": "TE",
-     "pts": 15.2
+     "pts": 15.1
     },
     {
      "name": "Rashee Rice",
      "pos": "WR",
-     "pts": 9.6
+     "pts": 9.5
     },
     {
      "name": "Kyle Monangai",
@@ -446,18 +446,23 @@
    "wins": 5,
    "losses": 8,
    "pf": 1386.72,
-   "projPerGame": 72.5,
-   "strength": 93.6,
-   "projWins": 5.58,
+   "projPerGame": 88.4,
+   "strength": 99.7,
+   "projWins": 5.57,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
    "topSeed": 0.0,
    "lineup": [
     {
+     "name": "Josh Downs",
+     "pos": "WR",
+     "pts": 13.6
+    },
+    {
      "name": "Trey Smack",
      "pos": "K",
-     "pts": 13.4
+     "pts": 13.3
     },
     {
      "name": "Caleb Douglas",
@@ -470,14 +475,19 @@
      "pts": 9.8
     },
     {
-     "name": "Jaylen Waddle",
-     "pos": "WR",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
      "pts": 9.8
     },
     {
-     "name": "Ollie Gordon II",
+     "name": "Breece Hall",
      "pos": "RB",
-     "pts": 9.0
+     "pts": 7.9
+    },
+    {
+     "name": "Greg Dulcich",
+     "pos": "TE",
+     "pts": 5.3
     },
     {
      "name": "Bengals D/ST",
@@ -485,14 +495,9 @@
      "pts": 4.0
     },
     {
-     "name": "Dallas Goedert",
-     "pos": "TE",
-     "pts": 3.3
-    },
-    {
-     "name": "Stefon Diggs",
+     "name": "Jaylen Waddle",
      "pos": "FLEX",
-     "pts": 8.0
+     "pts": 9.7
     }
    ]
   },
@@ -504,9 +509,9 @@
    "wins": 4,
    "losses": 9,
    "pf": 1449.22,
-   "projPerGame": 106.3,
-   "strength": 109.5,
-   "projWins": 4.86,
+   "projPerGame": 110.7,
+   "strength": 111.2,
+   "projWins": 5.03,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -515,17 +520,17 @@
     {
      "name": "Matthew Golden",
      "pos": "WR",
-     "pts": 20.9
+     "pts": 20.8
     },
     {
      "name": "Josh Allen",
      "pos": "QB",
-     "pts": 20.1
+     "pts": 20.0
     },
     {
      "name": "James Cook III",
      "pos": "RB",
-     "pts": 15.3
+     "pts": 15.2
     },
     {
      "name": "Dalton Kincaid",
@@ -538,19 +543,19 @@
      "pts": 9.4
     },
     {
+     "name": "Jordan Mason",
+     "pos": "RB",
+     "pts": 8.9
+    },
+    {
      "name": "Broncos D/ST",
      "pos": "D/ST",
-     "pts": 8.4
+     "pts": 8.3
     },
     {
      "name": "Jake Bates",
      "pos": "K",
-     "pts": 8.1
-    },
-    {
-     "name": "Chris Rodriguez Jr.",
-     "pos": "RB",
-     "pts": 4.0
+     "pts": 8.0
     },
     {
      "name": "Malachi Fields",
@@ -567,9 +572,9 @@
    "wins": 4,
    "losses": 9,
    "pf": 1286.16,
-   "projPerGame": 116.3,
-   "strength": 105.5,
-   "projWins": 4.77,
+   "projPerGame": 112.2,
+   "strength": 104.0,
+   "projWins": 4.52,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -578,22 +583,22 @@
     {
      "name": "Jordan Love",
      "pos": "QB",
-     "pts": 19.8
-    },
-    {
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "pts": 15.6
+     "pts": 19.7
     },
     {
      "name": "KC Concepcion",
      "pos": "WR",
-     "pts": 14.1
+     "pts": 14.0
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "pts": 13.2
     },
     {
      "name": "Jaylen Warren",
      "pos": "RB",
-     "pts": 12.7
+     "pts": 12.6
     },
     {
      "name": "Cameron Dicker",
@@ -601,14 +606,14 @@
      "pts": 11.9
     },
     {
-     "name": "T.J. Hockenson",
-     "pos": "TE",
-     "pts": 10.7
-    },
-    {
      "name": "Seahawks D/ST",
      "pos": "D/ST",
      "pts": 10.1
+    },
+    {
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "pts": 9.8
     },
     {
      "name": "Denzel Boston",
@@ -627,28 +632,48 @@
   {
    "home": 2,
    "away": 12,
-   "homeWin": 0.6389
+   "homeWin": 0.8941,
+   "homePts": 10.0,
+   "awayPts": 5.0,
+   "homeProj": 130.4,
+   "awayProj": 86.8
   },
   {
    "home": 6,
    "away": 3,
-   "homeWin": 0.1587
+   "homeWin": 0.2119,
+   "homePts": 0.0,
+   "awayPts": 1.8,
+   "homeProj": 91.9,
+   "awayProj": 121.3
   },
   {
    "home": 5,
    "away": 11,
-   "homeWin": 0.4842
+   "homeWin": 0.3469,
+   "homePts": 4.0,
+   "awayPts": 1.6,
+   "homeProj": 90.3,
+   "awayProj": 103.7
   },
   {
    "home": 13,
    "away": 1,
-   "homeWin": 0.5665
+   "homeWin": 0.647,
+   "homePts": 0.0,
+   "awayPts": 0.0,
+   "homeProj": 130.0,
+   "awayProj": 115.9
   },
   {
    "home": 4,
    "away": 9,
-   "homeWin": 0.4513
+   "homeWin": 0.3154,
+   "homePts": 0.0,
+   "awayPts": 0.0,
+   "homeProj": 116.0,
+   "awayProj": 133.2
   }
  ],
- "generated": "2026-12-10T08:11+00:00"
+ "generated": "2026-12-11T01:55+00:00"
 }
