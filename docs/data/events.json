@@ -19360,5 +19360,215 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4595348-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Malik Nabers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1394,
+    "after": 0.1595
+   }
+  ]
+ },
+ {
+  "id": "injury-4241478-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3187,
+    "after": 0.3101
+   }
+  ]
+ },
+ {
+  "id": "injury-4701936-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Matthew Golden is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4248528-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4430737-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Kyren Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5083076-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Harold Fannin Jr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3187,
+    "after": 0.3101
+   }
+  ]
+ },
+ {
+  "id": "injury-4685702-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Quinshon Judkins is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0799,
+    "after": 0.0667
+   }
+  ]
+ },
+ {
+  "id": "injury-4696981-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Cam Skattebo is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4870653-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: KC Concepcion is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-12T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-26326f68-1ece-40a4-b6f4-4d150f762919",
+  "kind": "T",
+  "at": "2026-12-12T09:00:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Added Jason Sanders.",
+  "moves": [
+   {
+    "player": "Jason Sanders",
+    "position": "K",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
