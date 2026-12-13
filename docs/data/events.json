@@ -19570,5 +19570,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-3916433-2026-12-13T01:00:00Z",
+  "kind": "I",
+  "at": "2026-12-13T01:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Jakobi Meyers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.318,
+    "after": 0.3195
+   }
+  ]
  }
 ]
