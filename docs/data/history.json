@@ -71711,6 +71711,228 @@
    },
    "at": "2026-12-13T01:00:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-13",
+   "label": "Week 14 \u00b7 14:30 UTC",
+   "week": 14,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3212,
+     "playoff": 1.0,
+     "projWins": 11.21
+    },
+    "3": {
+     "champ": 0.2907,
+     "playoff": 0.9462,
+     "projWins": 10.01
+    },
+    "13": {
+     "champ": 0.1625,
+     "playoff": 0.7427,
+     "projWins": 9.22
+    },
+    "2": {
+     "champ": 0.1555,
+     "playoff": 0.861,
+     "projWins": 9.48
+    },
+    "1": {
+     "champ": 0.0702,
+     "playoff": 0.4501,
+     "projWins": 9.51
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.13
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.2
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.89
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.75
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.6
+    }
+   },
+   "at": "2026-12-13T14:30:00Z",
+   "changes": {
+    "3": {
+     "cause": "projection_rerating",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0229,
+     "text": "Jahmyr Gibbs\u2019s forecast moved from 26.3853 to 0 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Jahmyr Gibbs 26.38525481 -> 0.0",
+      "projection: Rome Odunze 12.85618475 -> 13.07041127"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "projection_rerating",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0066,
+     "text": "Brock Bowers\u2019s forecast moved from 15.7149 to 15.7149 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Brock Bowers 15.71492942 -> 15.71492285",
+      "projection: Luther Burden III 12.58480975 -> 12.77385822",
+      "projection: Caleb Williams 18.78240914 -> 18.88156181"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "projection_rerating",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0068,
+     "text": "Sam LaPorta\u2019s forecast moved from 11.1399 to 12.3924 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Sam LaPorta 11.1399401 -> 12.39239679",
+      "projection: Jameson Williams 13.80999696 -> 14.57772606"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.13,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "projection_rerating",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 26.3853 to 0 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0229,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "projection_rerating",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 26.3853 to 0 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0325,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "projection_rerating",
+      "text": "Jahmyr Gibbs\u2019s forecast moved from 26.3853 to 0 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.28,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0078,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "projection_rerating",
+      "text": "Brock Bowers\u2019s forecast moved from 15.7149 to 15.7149 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0066,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "projection_rerating",
+      "text": "Brock Bowers\u2019s forecast moved from 15.7149 to 15.7149 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0082,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "projection_rerating",
+      "text": "Sam LaPorta\u2019s forecast moved from 11.1399 to 12.3924 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0068,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "projection_rerating",
+      "text": "Sam LaPorta\u2019s forecast moved from 11.1399 to 12.3924 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0207,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.14,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.1,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.27,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.1,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
