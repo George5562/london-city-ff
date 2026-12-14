@@ -19587,5 +19587,226 @@
     "after": 0.3195
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2907,
+    "after": 0.2185
+   }
+  ]
+ },
+ {
+  "id": "injury-4432665-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Brock Bowers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1555,
+    "after": 0.1547
+   }
+  ]
+ },
+ {
+  "id": "injury-4259545-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: D'Andre Swift is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3212,
+    "after": 0.3503
+   }
+  ]
+ },
+ {
+  "id": "injury-3139477-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Patrick Mahomes is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-16737-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3212,
+    "after": 0.3503
+   }
+  ]
+ },
+ {
+  "id": "injury-4572680-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Tucker Kraft is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4711533-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3126486-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Deebo Samuel Sr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4360248-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Kyle Pitts Sr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2907,
+    "after": 0.2185
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4869645-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Caleb Douglas is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4429023-2026-12-14T05:30:00Z",
+  "kind": "I",
+  "at": "2026-12-14T05:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: MarShawn Lloyd is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
