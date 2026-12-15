@@ -19859,5 +19859,141 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2181,
+    "after": 0.1311
+   }
+  ]
+ },
+ {
+  "id": "injury-4259545-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: D'Andre Swift is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3492,
+    "after": 0.4106
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4685702-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Quinshon Judkins is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0881,
+    "after": 0.0415
+   }
+  ]
+ },
+ {
+  "id": "injury-4711533-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4038815-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Rico Dowdle is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5081432-2026-12-15T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-15T16:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Antonio Williams is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
