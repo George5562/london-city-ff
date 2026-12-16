@@ -72636,6 +72636,96 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-16",
+   "label": "Week 15 \u00b7 18:30 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.4143,
+     "playoff": 1.0,
+     "projWins": 11.7
+    },
+    "13": {
+     "champ": 0.2298,
+     "playoff": 0.9022,
+     "projWins": 9.59
+    },
+    "2": {
+     "champ": 0.1866,
+     "playoff": 0.9338,
+     "projWins": 9.72
+    },
+    "3": {
+     "champ": 0.1258,
+     "playoff": 0.8622,
+     "projWins": 9.41
+    },
+    "1": {
+     "champ": 0.0435,
+     "playoff": 0.3018,
+     "projWins": 9.3
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.4
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.55
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.28
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.6
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.45
+    }
+   },
+   "at": "2026-12-16T18:30:00Z",
+   "changes": {
+    "2": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0069,
+     "text": "Bucky Irving was downgraded to questionable, while Chris Godwin Jr. was upgraded to active. The availability changes coincided with modest projection shifts for Jaxon Smith-Njigba, Eagles D/ST, and others; the fantasy impact is uncertain.",
+     "facts": [
+      "projection: Jaxon Smith-Njigba 21.04142449 -> 21.07347461",
+      "injury: Bucky Irving ACTIVE -> QUESTIONABLE",
+      "projection: Bucky Irving 21.71216778 -> 0.0",
+      "projection: Jonah Coleman 18.250988 -> 18.25104326",
+      "projection: Jason Myers 8.75038013 -> 8.75037749",
+      "projection: Eagles D/ST 4.90045918 -> 4.60978034",
+      "injury: Chris Godwin Jr. QUESTIONABLE -> ACTIVE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "2": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Bucky Irving was downgraded to questionable, while Chris Godwin Jr. was upgraded to active. The availability changes coincided with modest projection shifts for Jaxon Smith-Njigba, Eagles D/ST, and others; the fantasy impact is uncertain.",
+      "confidence": "recorded explanation",
+      "delta": -0.0069,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    }
+   }
   }
  ]
 }
