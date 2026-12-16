@@ -19995,5 +19995,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4259545-2026-12-16T07:30:00Z",
+  "kind": "I",
+  "at": "2026-12-16T07:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: D'Andre Swift is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.4106,
+    "after": 0.4116
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-16T07:30:00Z",
+  "kind": "I",
+  "at": "2026-12-16T07:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
