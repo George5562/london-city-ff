@@ -72726,6 +72726,107 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-17",
+   "label": "Week 15 \u00b7 00:30 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3874,
+     "playoff": 1.0,
+     "projWins": 11.69
+    },
+    "13": {
+     "champ": 0.2391,
+     "playoff": 0.8995,
+     "projWins": 9.59
+    },
+    "2": {
+     "champ": 0.1914,
+     "playoff": 0.9306,
+     "projWins": 9.72
+    },
+    "3": {
+     "champ": 0.1379,
+     "playoff": 0.8573,
+     "projWins": 9.41
+    },
+    "1": {
+     "champ": 0.0443,
+     "playoff": 0.3125,
+     "projWins": 9.31
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.4
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.55
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.28
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.6
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.45
+    }
+   },
+   "at": "2026-12-17T00:30:00Z",
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0269,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0093,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0121,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0107,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

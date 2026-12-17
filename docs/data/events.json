@@ -20063,5 +20063,351 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4241389-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: CeeDee Lamb is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.4143,
+    "after": 0.3874
+   }
+  ]
+ },
+ {
+  "id": "injury-4432665-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Brock Bowers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1866,
+    "after": 0.1914
+   }
+  ]
+ },
+ {
+  "id": "injury-4361579-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Javonte Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0435,
+    "after": 0.0443
+   }
+  ]
+ },
+ {
+  "id": "injury-4429615-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Zay Flowers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2298,
+    "after": 0.2391
+   }
+  ]
+ },
+ {
+  "id": "injury-4430737-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Kyren Williams is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3916148-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Tony Pollard is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1258,
+    "after": 0.1379
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5083076-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Harold Fannin Jr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1258,
+    "after": 0.1379
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.4143,
+    "after": 0.3874
+   }
+  ]
+ },
+ {
+  "id": "injury-4036133-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: T.J. Hockenson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4360248-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Kyle Pitts Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1258,
+    "after": 0.1379
+   }
+  ]
+ },
+ {
+  "id": "injury-4572680-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Tucker Kraft is now listed as injury reserve.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-17372-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Chris Boswell is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1866,
+    "after": 0.1914
+   }
+  ]
+ },
+ {
+  "id": "injury-4697815-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Rachaad White is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4597500-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Adonai Mitchell is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4367209-2026-12-17T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Greg Dulcich is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-f44e5677-2c23-41d6-977e-f6d891590e4d",
+  "kind": "T",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Dropped Eagles D/ST.",
+  "moves": [
+   {
+    "player": "Eagles D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1866,
+    "after": 0.1914
+   }
+  ]
+ },
+ {
+  "id": "trade-239c78bb-bca3-445c-b55e-2b2b43fc2a8e",
+  "kind": "T",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Added RB Sean Tucker.",
+  "moves": [
+   {
+    "player": "Sean Tucker",
+    "position": "RB",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1866,
+    "after": 0.1914
+   }
+  ]
+ },
+ {
+  "id": "trade-369835b4-f327-4a5a-994d-eb9f87c8564e",
+  "kind": "T",
+  "at": "2026-12-17T00:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "Added Parker Washington; Dropped Jakobi Meyers.",
+  "moves": [
+   {
+    "player": "Parker Washington",
+    "position": "WR",
+    "action": "add"
+   },
+   {
+    "player": "Jakobi Meyers",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.4143,
+    "after": 0.3874
+   }
+  ]
  }
 ]
