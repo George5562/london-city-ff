@@ -14,14 +14,14 @@
    "strength": 138.4,
    "projWins": 11.69,
    "playoff": 1.0,
-   "final": 0.6461,
-   "champ": 0.3875,
+   "final": 0.6459,
+   "champ": 0.3872,
    "topSeed": 1.0,
    "lineup": [
     {
      "name": "Chris Olave",
      "pos": "WR",
-     "pts": 20.7
+     "pts": 20.8
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -31,7 +31,7 @@
     {
      "name": "Travis Kelce",
      "pos": "TE",
-     "pts": 16.8
+     "pts": 16.9
     },
     {
      "name": "Josh Jacobs",
@@ -73,10 +73,10 @@
    "wins": 9,
    "losses": 5,
    "pf": 1763.52,
-   "projPerGame": 142.8,
+   "projPerGame": 142.9,
    "strength": 132.1,
    "projWins": 9.59,
-   "playoff": 0.8996,
+   "playoff": 0.8994,
    "final": 0.4716,
    "champ": 0.2391,
    "topSeed": 0.0,
@@ -124,7 +124,7 @@
     {
      "name": "Zay Flowers",
      "pos": "FLEX",
-     "pts": 15.5
+     "pts": 15.6
     }
    ]
   },
@@ -136,10 +136,10 @@
    "wins": 9,
    "losses": 5,
    "pf": 1750.5,
-   "projPerGame": 130.2,
+   "projPerGame": 130.3,
    "strength": 126.9,
    "projWins": 9.72,
-   "playoff": 0.9304,
+   "playoff": 0.9303,
    "final": 0.4256,
    "champ": 0.1912,
    "topSeed": 0.0,
@@ -199,18 +199,18 @@
    "wins": 9,
    "losses": 5,
    "pf": 1769.98,
-   "projPerGame": 116.4,
-   "strength": 122.8,
+   "projPerGame": 116.6,
+   "strength": 122.9,
    "projWins": 9.41,
    "playoff": 0.8575,
    "final": 0.3475,
-   "champ": 0.1379,
+   "champ": 0.1381,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Tony Pollard",
      "pos": "RB",
-     "pts": 20.4
+     "pts": 20.5
     },
     {
      "name": "Tetairoa McMillan",
@@ -225,7 +225,7 @@
     {
      "name": "Harold Fannin Jr.",
      "pos": "TE",
-     "pts": 13.3
+     "pts": 13.4
     },
     {
      "name": "Ashton Jeanty",
@@ -250,7 +250,7 @@
     {
      "name": "DK Metcalf",
      "pos": "FLEX",
-     "pts": 10.9
+     "pts": 11.0
     }
    ]
   },
@@ -265,15 +265,15 @@
    "projPerGame": 122.3,
    "strength": 119.3,
    "projWins": 9.31,
-   "playoff": 0.3125,
-   "final": 0.1093,
-   "champ": 0.0444,
+   "playoff": 0.3127,
+   "final": 0.1095,
+   "champ": 0.0445,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Jameson Williams",
      "pos": "WR",
-     "pts": 21.8
+     "pts": 21.9
     },
     {
      "name": "Brock Purdy",
@@ -325,7 +325,7 @@
    "wins": 5,
    "losses": 9,
    "pf": 1611.76,
-   "projPerGame": 103.5,
+   "projPerGame": 103.6,
    "strength": 110.9,
    "projWins": 5.4,
    "playoff": 0.0,
@@ -388,8 +388,8 @@
    "wins": 3,
    "losses": 11,
    "pf": 1463.36,
-   "projPerGame": 125.4,
-   "strength": 112.1,
+   "projPerGame": 125.5,
+   "strength": 112.2,
    "projWins": 3.55,
    "playoff": 0.0,
    "final": 0.0,
@@ -451,7 +451,7 @@
    "wins": 6,
    "losses": 8,
    "pf": 1491.76,
-   "projPerGame": 98.7,
+   "projPerGame": 98.6,
    "strength": 103.7,
    "projWins": 6.28,
    "playoff": 0.0,
@@ -462,7 +462,7 @@
     {
      "name": "Jonathan Taylor",
      "pos": "RB",
-     "pts": 19.1
+     "pts": 19.0
     },
     {
      "name": "Fernando Mendoza",
@@ -514,8 +514,8 @@
    "wins": 5,
    "losses": 9,
    "pf": 1601.46,
-   "projPerGame": 128.5,
-   "strength": 119.5,
+   "projPerGame": 128.6,
+   "strength": 119.6,
    "projWins": 5.6,
    "playoff": 0.0,
    "final": 0.0,
@@ -535,7 +535,7 @@
     {
      "name": "Matthew Golden",
      "pos": "WR",
-     "pts": 20.2
+     "pts": 20.3
     },
     {
      "name": "DJ Moore",
@@ -577,7 +577,7 @@
    "wins": 4,
    "losses": 10,
    "pf": 1412.94,
-   "projPerGame": 115.3,
+   "projPerGame": 115.5,
    "strength": 106.2,
    "projWins": 4.45,
    "playoff": 0.0,
@@ -593,12 +593,12 @@
     {
      "name": "Jalen Coker",
      "pos": "WR",
-     "pts": 13.8
+     "pts": 13.9
     },
     {
      "name": "KC Concepcion",
      "pos": "WR",
-     "pts": 13.6
+     "pts": 13.8
     },
     {
      "name": "Travis Etienne Jr.",
@@ -618,7 +618,7 @@
     {
      "name": "T.J. Hockenson",
      "pos": "TE",
-     "pts": 9.6
+     "pts": 9.7
     },
     {
      "name": "Cameron Dicker",
@@ -637,28 +637,28 @@
   {
    "home": 6,
    "away": 2,
-   "homeWin": 0.276
+   "homeWin": 0.2762
   },
   {
    "home": 12,
    "away": 5,
-   "homeWin": 0.4489
+   "homeWin": 0.4496
   },
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.4113
+   "homeWin": 0.4119
   },
   {
    "home": 11,
    "away": 4,
-   "homeWin": 0.5995
+   "homeWin": 0.5996
   },
   {
    "home": 1,
    "away": 9,
-   "homeWin": 0.3121
+   "homeWin": 0.3124
   }
  ],
- "generated": "2026-12-17T19:15+00:00"
+ "generated": "2026-12-17T23:00+00:00"
 }

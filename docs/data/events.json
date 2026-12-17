@@ -20426,5 +20426,192 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-3915511-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2391,
+    "after": 0.2391
+   }
+  ]
+ },
+ {
+  "id": "injury-4248528-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4432620-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Parker Washington is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3875,
+    "after": 0.3872
+   }
+  ]
+ },
+ {
+  "id": "injury-3916148-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Tony Pollard is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1379,
+    "after": 0.1381
+   }
+  ]
+ },
+ {
+  "id": "injury-3139477-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Patrick Mahomes is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4426385-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Zach Charbonnet is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4569173-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Rhamondre Stevenson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4869645-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Caleb Douglas is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4697815-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Rachaad White is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4597500-2026-12-17T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T23:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Adonai Mitchell is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
