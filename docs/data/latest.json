@@ -10,12 +10,12 @@
    "wins": 11,
    "losses": 3,
    "pf": 1998.54,
-   "projPerGame": 130.6,
-   "strength": 138.3,
+   "projPerGame": 130.7,
+   "strength": 138.4,
    "projWins": 11.69,
    "playoff": 1.0,
    "final": 0.6461,
-   "champ": 0.3874,
+   "champ": 0.3875,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -26,7 +26,7 @@
     {
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
-     "pts": 20.5
+     "pts": 20.6
     },
     {
      "name": "Travis Kelce",
@@ -76,8 +76,8 @@
    "projPerGame": 142.8,
    "strength": 132.1,
    "projWins": 9.59,
-   "playoff": 0.8995,
-   "final": 0.4715,
+   "playoff": 0.8996,
+   "final": 0.4716,
    "champ": 0.2391,
    "topSeed": 0.0,
    "lineup": [
@@ -109,7 +109,7 @@
     {
      "name": "Juwan Johnson",
      "pos": "TE",
-     "pts": 9.6
+     "pts": 9.7
     },
     {
      "name": "Cam Little",
@@ -139,9 +139,9 @@
    "projPerGame": 130.2,
    "strength": 126.9,
    "projWins": 9.72,
-   "playoff": 0.9306,
-   "final": 0.4257,
-   "champ": 0.1914,
+   "playoff": 0.9304,
+   "final": 0.4256,
+   "champ": 0.1912,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -202,8 +202,8 @@
    "projPerGame": 116.4,
    "strength": 122.8,
    "projWins": 9.41,
-   "playoff": 0.8573,
-   "final": 0.3474,
+   "playoff": 0.8575,
+   "final": 0.3475,
    "champ": 0.1379,
    "topSeed": 0.0,
    "lineup": [
@@ -262,12 +262,12 @@
    "wins": 9,
    "losses": 5,
    "pf": 1646.8,
-   "projPerGame": 122.2,
+   "projPerGame": 122.3,
    "strength": 119.3,
    "projWins": 9.31,
    "playoff": 0.3125,
    "final": 0.1093,
-   "champ": 0.0443,
+   "champ": 0.0444,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -451,8 +451,8 @@
    "wins": 6,
    "losses": 8,
    "pf": 1491.76,
-   "projPerGame": 98.5,
-   "strength": 103.6,
+   "projPerGame": 98.7,
+   "strength": 103.7,
    "projWins": 6.28,
    "playoff": 0.0,
    "final": 0.0,
@@ -462,17 +462,17 @@
     {
      "name": "Jonathan Taylor",
      "pos": "RB",
-     "pts": 19.0
+     "pts": 19.1
     },
     {
      "name": "Fernando Mendoza",
      "pos": "QB",
-     "pts": 11.8
+     "pts": 11.9
     },
     {
      "name": "Omarion Hampton",
      "pos": "RB",
-     "pts": 11.2
+     "pts": 11.3
     },
     {
      "name": "Caleb Douglas",
@@ -530,7 +530,7 @@
     {
      "name": "James Cook III",
      "pos": "RB",
-     "pts": 21.0
+     "pts": 21.1
     },
     {
      "name": "Matthew Golden",
@@ -578,7 +578,7 @@
    "losses": 10,
    "pf": 1412.94,
    "projPerGame": 115.3,
-   "strength": 106.1,
+   "strength": 106.2,
    "projWins": 4.45,
    "playoff": 0.0,
    "final": 0.0,
@@ -637,7 +637,7 @@
   {
    "home": 6,
    "away": 2,
-   "homeWin": 0.2754
+   "homeWin": 0.276
   },
   {
    "home": 12,
@@ -660,5 +660,5 @@
    "homeWin": 0.3121
   }
  ],
- "generated": "2026-12-17T14:14+00:00"
+ "generated": "2026-12-17T19:15+00:00"
 }

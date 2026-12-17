@@ -20409,5 +20409,22 @@
     "after": 0.3874
    }
   ]
+ },
+ {
+  "id": "injury-4248528-2026-12-17T19:00:00Z",
+  "kind": "I",
+  "at": "2026-12-17T19:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
