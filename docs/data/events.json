@@ -20726,5 +20726,73 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-3915511-2026-12-18T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T19:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.255,
+    "after": 0.2595
+   }
+  ]
+ },
+ {
+  "id": "injury-4596448-2026-12-18T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T19:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Bucky Irving is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1928,
+    "after": 0.1784
+   }
+  ]
+ },
+ {
+  "id": "injury-4685702-2026-12-18T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T19:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Quinshon Judkins is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0248,
+    "after": 0.0251
+   }
+  ]
+ },
+ {
+  "id": "injury-4360248-2026-12-18T19:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T19:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Kyle Pitts Sr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1464,
+    "after": 0.1502
+   }
+  ]
  }
 ]

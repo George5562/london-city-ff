@@ -73435,6 +73435,125 @@
    },
    "at": "2026-12-18T14:30:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-18",
+   "label": "Week 15 \u00b7 19:30 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3869,
+     "playoff": 1.0,
+     "projWins": 11.85
+    },
+    "13": {
+     "champ": 0.2595,
+     "playoff": 0.9516,
+     "projWins": 9.54
+    },
+    "2": {
+     "champ": 0.1784,
+     "playoff": 0.9558,
+     "projWins": 9.64
+    },
+    "3": {
+     "champ": 0.1502,
+     "playoff": 0.945,
+     "projWins": 9.46
+    },
+    "1": {
+     "champ": 0.0251,
+     "playoff": 0.1475,
+     "projWins": 9.15
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.65
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.68
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.36
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.35
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.32
+    }
+   },
+   "at": "2026-12-18T19:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.006,
+     "text": "Parker Washington\u2019s projection fell from 14.74",
+     "facts": [
+      "injury: Joe Burrow QUESTIONABLE -> ACTIVE",
+      "injury: Bucky Irving QUESTIONABLE -> OUT",
+      "projection: Parker Washington 14.73749281 -> 13.45275606",
+      "projection: Josh Jacobs 17.7128192 -> 17.71288339",
+      "injury: Trevor Lawrence QUESTIONABLE -> OUT",
+      "projection: C.J. Stroud 15.3242023 -> 15.24363404",
+      "injury: Alvin Kamara QUESTIONABLE -> ACTIVE",
+      "injury: Charlie Smyth QUESTIONABLE -> ACTIVE"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0144,
+     "text": "Brock Bowers\u2019s forecast moved from 13.421 to 13.421 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Brock Bowers 13.42103492 -> 13.42103538",
+      "injury: Bucky Irving QUESTIONABLE -> OUT",
+      "projection: Vikings D/ST 5.07619439 -> 4.93175332",
+      "projection: Chris Boswell 9.9406909 -> 9.94068905",
+      "injury: Alvin Kamara QUESTIONABLE -> ACTIVE",
+      "injury: Myles Price QUESTIONABLE -> ACTIVE",
+      "injury: Charlie Smyth QUESTIONABLE -> ACTIVE",
+      "injury: Feleipe Franks QUESTIONABLE -> OUT"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "Parker Washington\u2019s projection fell from 14.74",
+      "confidence": "recorded explanation",
+      "delta": 0.006,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Brock Bowers\u2019s forecast moved from 13.421 to 13.421 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0144,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    }
+   }
   }
  ]
 }
