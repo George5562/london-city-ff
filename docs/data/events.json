@@ -20698,5 +20698,33 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "trade-f8f8fadf-bc88-452e-8bde-599f37cf43ab",
+  "kind": "T",
+  "at": "2026-12-18T14:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added Raheim Sanders; dropped David Montgomery.",
+  "moves": [
+   {
+    "player": "Raheim Sanders",
+    "position": "RB",
+    "action": "add"
+   },
+   {
+    "player": "David Montgomery",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
