@@ -20794,5 +20794,124 @@
     "after": 0.1502
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1502,
+    "after": 0.1502
+   }
+  ]
+ },
+ {
+  "id": "injury-4432665-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Brock Bowers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1784,
+    "after": 0.1784
+   }
+  ]
+ },
+ {
+  "id": "injury-4429615-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Zay Flowers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2595,
+    "after": 0.2595
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-5083076-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Harold Fannin Jr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.1502,
+    "after": 0.1502
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3869,
+    "after": 0.3869
+   }
+  ]
+ },
+ {
+  "id": "injury-4367209-2026-12-18T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-18T23:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Greg Dulcich is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
