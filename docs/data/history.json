@@ -73222,6 +73222,159 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-18",
+   "label": "Week 15 \u00b7 08:00 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3809,
+     "playoff": 1.0,
+     "projWins": 11.85
+    },
+    "13": {
+     "champ": 0.2555,
+     "playoff": 0.9524,
+     "projWins": 9.55
+    },
+    "2": {
+     "champ": 0.1929,
+     "playoff": 0.9565,
+     "projWins": 9.64
+    },
+    "3": {
+     "champ": 0.1459,
+     "playoff": 0.9435,
+     "projWins": 9.45
+    },
+    "1": {
+     "champ": 0.0248,
+     "playoff": 0.1475,
+     "projWins": 9.15
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.67
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.68
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.36
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.33
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.32
+    }
+   },
+   "at": "2026-12-18T08:00:00Z",
+   "changes": {
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0068,
+     "text": "Brock Purdy now has 22.58 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Brock Purdy 15.88 -> 22.58",
+      "injury: Mike Evans ACTIVE -> QUESTIONABLE",
+      "injury: Deebo Samuel Sr. ACTIVE -> QUESTIONABLE",
+      "actual: Cameron Dicker 1.0 -> 0.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "13": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0057,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.012,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "2": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0113,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0151,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Purdy now has 22.58 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0068,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Brock Purdy now has 22.58 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0383,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.11,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.11,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

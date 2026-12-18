@@ -20664,5 +20664,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-16737-2026-12-18T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-18T08:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3126486-2026-12-18T08:00:00Z",
+  "kind": "I",
+  "at": "2026-12-18T08:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Deebo Samuel Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
