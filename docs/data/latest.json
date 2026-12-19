@@ -327,7 +327,7 @@
    "pf": 1611.76,
    "projPerGame": 108.8,
    "strength": 112.8,
-   "projWins": 5.65,
+   "projWins": 5.7,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -516,7 +516,7 @@
    "pf": 1601.46,
    "projPerGame": 132.8,
    "strength": 121.1,
-   "projWins": 5.35,
+   "projWins": 5.3,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -664,11 +664,11 @@
   {
    "home": 11,
    "away": 4,
-   "homeWin": 0.3519,
+   "homeWin": 0.297,
    "homePts": 9.5,
    "awayPts": 29.4,
    "homeProj": 117.3,
-   "awayProj": 130.2
+   "awayProj": 136.2
   },
   {
    "home": 1,
@@ -680,5 +680,5 @@
    "awayProj": 141.2
   }
  ],
- "generated": "2026-12-19T14:33+00:00"
+ "generated": "2026-12-19T18:44+00:00"
 }
