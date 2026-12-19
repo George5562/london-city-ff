@@ -14,8 +14,8 @@
    "strength": 137.5,
    "projWins": 11.85,
    "playoff": 1.0,
-   "final": 0.6395,
-   "champ": 0.3869,
+   "final": 0.6379,
+   "champ": 0.3862,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -77,8 +77,8 @@
    "strength": 131.2,
    "projWins": 9.54,
    "playoff": 0.9516,
-   "final": 0.5103,
-   "champ": 0.2595,
+   "final": 0.5056,
+   "champ": 0.2626,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -138,10 +138,10 @@
    "pf": 1750.5,
    "projPerGame": 123.6,
    "strength": 124.5,
-   "projWins": 9.64,
-   "playoff": 0.9558,
-   "final": 0.4154,
-   "champ": 0.1784,
+   "projWins": 9.65,
+   "playoff": 0.9536,
+   "final": 0.4177,
+   "champ": 0.1762,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -202,9 +202,9 @@
    "projPerGame": 113.5,
    "strength": 121.7,
    "projWins": 9.46,
-   "playoff": 0.945,
-   "final": 0.3763,
-   "champ": 0.1502,
+   "playoff": 0.9438,
+   "final": 0.3787,
+   "champ": 0.1489,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -265,9 +265,9 @@
    "projPerGame": 125.8,
    "strength": 120.6,
    "projWins": 9.15,
-   "playoff": 0.1475,
-   "final": 0.0585,
-   "champ": 0.0251,
+   "playoff": 0.1511,
+   "final": 0.0602,
+   "champ": 0.0261,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -390,7 +390,7 @@
    "pf": 1463.36,
    "projPerGame": 132.3,
    "strength": 114.6,
-   "projWins": 3.68,
+   "projWins": 3.67,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -453,7 +453,7 @@
    "pf": 1491.76,
    "projPerGame": 98.3,
    "strength": 103.5,
-   "projWins": 6.36,
+   "projWins": 6.35,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -579,7 +579,7 @@
    "pf": 1412.94,
    "projPerGame": 112.3,
    "strength": 105.0,
-   "projWins": 4.32,
+   "projWins": 4.33,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -637,7 +637,7 @@
   {
    "home": 6,
    "away": 2,
-   "homeWin": 0.3622,
+   "homeWin": 0.3489,
    "homePts": 0.0,
    "awayPts": 0.0,
    "homeProj": 110.5,
@@ -646,7 +646,7 @@
   {
    "home": 12,
    "away": 5,
-   "homeWin": 0.3212,
+   "homeWin": 0.3259,
    "homePts": 0.0,
    "awayPts": 28.2,
    "homeProj": 109.4,
@@ -655,7 +655,7 @@
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.4591,
+   "homeWin": 0.4599,
    "homePts": 0.0,
    "awayPts": 0.0,
    "homeProj": 133.0,
@@ -664,7 +664,7 @@
   {
    "home": 11,
    "away": 4,
-   "homeWin": 0.3548,
+   "homeWin": 0.352,
    "homePts": 9.5,
    "awayPts": 29.4,
    "homeProj": 117.3,
@@ -673,12 +673,12 @@
   {
    "home": 1,
    "away": 9,
-   "homeWin": 0.1475,
+   "homeWin": 0.151,
    "homePts": 22.6,
    "awayPts": 0.0,
    "homeProj": 105.5,
    "awayProj": 141.1
   }
  ],
- "generated": "2026-12-18T23:33+00:00"
+ "generated": "2026-12-19T02:34+00:00"
 }
