@@ -10,12 +10,12 @@
    "wins": 11,
    "losses": 3,
    "pf": 1998.54,
-   "projPerGame": 128.4,
+   "projPerGame": 128.3,
    "strength": 137.5,
    "projWins": 11.85,
    "playoff": 1.0,
-   "final": 0.6373,
-   "champ": 0.3861,
+   "final": 0.6382,
+   "champ": 0.3867,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -31,7 +31,7 @@
     {
      "name": "Travis Kelce",
      "pos": "TE",
-     "pts": 16.6
+     "pts": 16.5
     },
     {
      "name": "Josh Jacobs",
@@ -73,12 +73,12 @@
    "wins": 9,
    "losses": 5,
    "pf": 1763.52,
-   "projPerGame": 140.3,
-   "strength": 131.2,
-   "projWins": 9.53,
-   "playoff": 0.9504,
-   "final": 0.5032,
-   "champ": 0.261,
+   "projPerGame": 140.0,
+   "strength": 131.1,
+   "projWins": 9.54,
+   "playoff": 0.9511,
+   "final": 0.5033,
+   "champ": 0.2611,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -89,12 +89,7 @@
     {
      "name": "Drake London",
      "pos": "WR",
-     "pts": 20.0
-    },
-    {
-     "name": "Bijan Robinson",
-     "pos": "RB",
-     "pts": 15.6
+     "pts": 19.9
     },
     {
      "name": "Khalil Shakir",
@@ -104,6 +99,11 @@
     {
      "name": "Joe Burrow",
      "pos": "QB",
+     "pts": 15.4
+    },
+    {
+     "name": "Bijan Robinson",
+     "pos": "RB",
      "pts": 15.4
     },
     {
@@ -136,11 +136,11 @@
    "wins": 9,
    "losses": 5,
    "pf": 1750.5,
-   "projPerGame": 123.7,
+   "projPerGame": 123.6,
    "strength": 124.5,
    "projWins": 9.65,
-   "playoff": 0.9541,
-   "final": 0.4187,
+   "playoff": 0.9542,
+   "final": 0.419,
    "champ": 0.1771,
    "topSeed": 0.0,
    "lineup": [
@@ -199,12 +199,12 @@
    "wins": 9,
    "losses": 5,
    "pf": 1769.98,
-   "projPerGame": 113.5,
+   "projPerGame": 113.4,
    "strength": 121.7,
-   "projWins": 9.47,
-   "playoff": 0.9451,
-   "final": 0.381,
-   "champ": 0.1498,
+   "projWins": 9.46,
+   "playoff": 0.9436,
+   "final": 0.3794,
+   "champ": 0.1489,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -225,7 +225,7 @@
     {
      "name": "Harold Fannin Jr.",
      "pos": "TE",
-     "pts": 13.2
+     "pts": 13.1
     },
     {
      "name": "Ashton Jeanty",
@@ -265,8 +265,8 @@
    "projPerGame": 125.8,
    "strength": 120.6,
    "projWins": 9.15,
-   "playoff": 0.1504,
-   "final": 0.0597,
+   "playoff": 0.1511,
+   "final": 0.0601,
    "champ": 0.0261,
    "topSeed": 0.0,
    "lineup": [
@@ -371,7 +371,7 @@
     {
      "name": "Texans D/ST",
      "pos": "D/ST",
-     "pts": 5.0
+     "pts": 4.9
     },
     {
      "name": "Mike Evans",
@@ -390,7 +390,7 @@
    "pf": 1463.36,
    "projPerGame": 132.3,
    "strength": 114.6,
-   "projWins": 3.72,
+   "projWins": 3.74,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -451,7 +451,7 @@
    "wins": 6,
    "losses": 8,
    "pf": 1491.76,
-   "projPerGame": 98.3,
+   "projPerGame": 98.2,
    "strength": 103.5,
    "projWins": 6.35,
    "playoff": 0.0,
@@ -545,7 +545,7 @@
     {
      "name": "Raheim Sanders",
      "pos": "RB",
-     "pts": 13.5
+     "pts": 13.4
     },
     {
      "name": "Jake Bates",
@@ -577,9 +577,9 @@
    "wins": 4,
    "losses": 10,
    "pf": 1412.94,
-   "projPerGame": 112.3,
-   "strength": 105.1,
-   "projWins": 4.28,
+   "projPerGame": 111.8,
+   "strength": 104.9,
+   "projWins": 4.26,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -598,7 +598,7 @@
     {
      "name": "KC Concepcion",
      "pos": "WR",
-     "pts": 13.5
+     "pts": 13.4
     },
     {
      "name": "Travis Etienne Jr.",
@@ -628,7 +628,7 @@
     {
      "name": "Rhamondre Stevenson",
      "pos": "FLEX",
-     "pts": 9.8
+     "pts": 9.4
     }
    ]
   }
@@ -646,39 +646,39 @@
   {
    "home": 12,
    "away": 5,
-   "homeWin": 0.2777,
+   "homeWin": 0.2594,
    "homePts": 0.0,
    "awayPts": 28.2,
-   "homeProj": 109.4,
+   "homeProj": 107.5,
    "awayProj": 130.6
   },
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.4704,
+   "homeWin": 0.4607,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeProj": 134.0,
-   "awayProj": 137.3
+   "homeProj": 132.5,
+   "awayProj": 136.7
   },
   {
    "home": 11,
    "away": 4,
-   "homeWin": 0.297,
+   "homeWin": 0.2959,
    "homePts": 9.5,
    "awayPts": 29.4,
-   "homeProj": 117.3,
+   "homeProj": 117.2,
    "awayProj": 136.2
   },
   {
    "home": 1,
    "away": 9,
-   "homeWin": 0.1503,
+   "homeWin": 0.151,
    "homePts": 22.6,
    "awayPts": 0.0,
    "homeProj": 105.5,
-   "awayProj": 141.2
+   "awayProj": 141.1
   }
  ],
- "generated": "2026-12-19T18:44+00:00"
+ "generated": "2026-12-19T21:59+00:00"
 }

@@ -20913,5 +20913,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4426385-2026-12-19T21:30:00Z",
+  "kind": "I",
+  "at": "2026-12-19T21:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Zach Charbonnet is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4569173-2026-12-19T21:30:00Z",
+  "kind": "I",
+  "at": "2026-12-19T21:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Rhamondre Stevenson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
