@@ -10,12 +10,12 @@
    "wins": 11,
    "losses": 3,
    "pf": 1998.54,
-   "projPerGame": 128.3,
+   "projPerGame": 128.4,
    "strength": 137.5,
    "projWins": 11.85,
    "playoff": 1.0,
-   "final": 0.6379,
-   "champ": 0.3862,
+   "final": 0.6373,
+   "champ": 0.3861,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -31,7 +31,7 @@
     {
      "name": "Travis Kelce",
      "pos": "TE",
-     "pts": 16.5
+     "pts": 16.6
     },
     {
      "name": "Josh Jacobs",
@@ -75,10 +75,10 @@
    "pf": 1763.52,
    "projPerGame": 140.3,
    "strength": 131.2,
-   "projWins": 9.54,
-   "playoff": 0.9516,
-   "final": 0.5056,
-   "champ": 0.2626,
+   "projWins": 9.53,
+   "playoff": 0.9504,
+   "final": 0.5032,
+   "champ": 0.261,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -136,12 +136,12 @@
    "wins": 9,
    "losses": 5,
    "pf": 1750.5,
-   "projPerGame": 123.6,
+   "projPerGame": 123.7,
    "strength": 124.5,
    "projWins": 9.65,
-   "playoff": 0.9536,
-   "final": 0.4177,
-   "champ": 0.1762,
+   "playoff": 0.9541,
+   "final": 0.4187,
+   "champ": 0.1771,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -201,10 +201,10 @@
    "pf": 1769.98,
    "projPerGame": 113.5,
    "strength": 121.7,
-   "projWins": 9.46,
-   "playoff": 0.9438,
-   "final": 0.3787,
-   "champ": 0.1489,
+   "projWins": 9.47,
+   "playoff": 0.9451,
+   "final": 0.381,
+   "champ": 0.1498,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -230,7 +230,7 @@
     {
      "name": "Ashton Jeanty",
      "pos": "RB",
-     "pts": 12.6
+     "pts": 12.7
     },
     {
      "name": "Ka'imi Fairbairn",
@@ -265,8 +265,8 @@
    "projPerGame": 125.8,
    "strength": 120.6,
    "projWins": 9.15,
-   "playoff": 0.1511,
-   "final": 0.0602,
+   "playoff": 0.1504,
+   "final": 0.0597,
    "champ": 0.0261,
    "topSeed": 0.0,
    "lineup": [
@@ -371,7 +371,7 @@
     {
      "name": "Texans D/ST",
      "pos": "D/ST",
-     "pts": 4.9
+     "pts": 5.0
     },
     {
      "name": "Mike Evans",
@@ -390,7 +390,7 @@
    "pf": 1463.36,
    "projPerGame": 132.3,
    "strength": 114.6,
-   "projWins": 3.67,
+   "projWins": 3.72,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -578,8 +578,8 @@
    "losses": 10,
    "pf": 1412.94,
    "projPerGame": 112.3,
-   "strength": 105.0,
-   "projWins": 4.33,
+   "strength": 105.1,
+   "projWins": 4.28,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -637,34 +637,34 @@
   {
    "home": 6,
    "away": 2,
-   "homeWin": 0.3489,
+   "homeWin": 0.347,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeProj": 110.5,
-   "awayProj": 124.4
+   "homeProj": 110.4,
+   "awayProj": 124.5
   },
   {
    "home": 12,
    "away": 5,
-   "homeWin": 0.3259,
+   "homeWin": 0.2777,
    "homePts": 0.0,
    "awayPts": 28.2,
    "homeProj": 109.4,
-   "awayProj": 125.7
+   "awayProj": 130.6
   },
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.4599,
+   "homeWin": 0.4704,
    "homePts": 0.0,
    "awayPts": 0.0,
-   "homeProj": 133.0,
+   "homeProj": 134.0,
    "awayProj": 137.3
   },
   {
    "home": 11,
    "away": 4,
-   "homeWin": 0.352,
+   "homeWin": 0.3519,
    "homePts": 9.5,
    "awayPts": 29.4,
    "homeProj": 117.3,
@@ -673,12 +673,12 @@
   {
    "home": 1,
    "away": 9,
-   "homeWin": 0.151,
+   "homeWin": 0.1503,
    "homePts": 22.6,
    "awayPts": 0.0,
    "homeProj": 105.5,
-   "awayProj": 141.1
+   "awayProj": 141.2
   }
  ],
- "generated": "2026-12-19T08:30+00:00"
+ "generated": "2026-12-19T14:33+00:00"
 }
