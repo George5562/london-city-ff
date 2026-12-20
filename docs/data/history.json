@@ -74358,6 +74358,66 @@
    },
    "at": "2026-12-20T12:00:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-20",
+   "label": "Week 15 \u00b7 17:00 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3623,
+     "playoff": 1.0,
+     "projWins": 11.68
+    },
+    "13": {
+     "champ": 0.2422,
+     "playoff": 0.8882,
+     "projWins": 9.48
+    },
+    "2": {
+     "champ": 0.206,
+     "playoff": 0.8973,
+     "projWins": 9.62
+    },
+    "3": {
+     "champ": 0.1388,
+     "playoff": 0.8965,
+     "projWins": 9.52
+    },
+    "1": {
+     "champ": 0.0508,
+     "playoff": 0.3179,
+     "projWins": 9.32
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.61
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.76
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.38
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.39
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.24
+    }
+   },
+   "at": "2026-12-20T17:00:00Z",
+   "explanations": {}
   }
  ]
 }

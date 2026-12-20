@@ -14,8 +14,8 @@
    "strength": 136.8,
    "projWins": 11.68,
    "playoff": 1.0,
-   "final": 0.6136,
-   "champ": 0.3619,
+   "final": 0.6139,
+   "champ": 0.3623,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -75,10 +75,10 @@
    "pf": 1763.52,
    "projPerGame": 141.1,
    "strength": 131.5,
-   "projWins": 9.49,
-   "playoff": 0.8887,
-   "final": 0.4741,
-   "champ": 0.2419,
+   "projWins": 9.48,
+   "playoff": 0.8882,
+   "final": 0.474,
+   "champ": 0.2422,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -94,7 +94,7 @@
     {
      "name": "Drake London",
      "pos": "WR",
-     "pts": 19.0
+     "pts": 19.1
     },
     {
      "name": "Joe Burrow",
@@ -136,18 +136,18 @@
    "wins": 9,
    "losses": 5,
    "pf": 1750.5,
-   "projPerGame": 133.9,
-   "strength": 128.3,
+   "projPerGame": 133.6,
+   "strength": 128.2,
    "projWins": 9.62,
-   "playoff": 0.8978,
-   "final": 0.4333,
-   "champ": 0.2074,
+   "playoff": 0.8973,
+   "final": 0.4318,
+   "champ": 0.206,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "pts": 29.9
+     "pts": 30.0
     },
     {
      "name": "Caleb Williams",
@@ -199,12 +199,12 @@
    "wins": 9,
    "losses": 5,
    "pf": 1769.98,
-   "projPerGame": 112.6,
+   "projPerGame": 112.7,
    "strength": 121.4,
-   "projWins": 9.51,
-   "playoff": 0.8968,
-   "final": 0.3569,
-   "champ": 0.1383,
+   "projWins": 9.52,
+   "playoff": 0.8965,
+   "final": 0.3575,
+   "champ": 0.1388,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -262,12 +262,12 @@
    "wins": 9,
    "losses": 5,
    "pf": 1646.8,
-   "projPerGame": 123.8,
+   "projPerGame": 123.9,
    "strength": 119.9,
    "projWins": 9.32,
-   "playoff": 0.3168,
-   "final": 0.1222,
-   "champ": 0.0505,
+   "playoff": 0.3179,
+   "final": 0.1229,
+   "champ": 0.0508,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -326,7 +326,7 @@
    "losses": 9,
    "pf": 1611.76,
    "projPerGame": 105.8,
-   "strength": 111.7,
+   "strength": 111.8,
    "projWins": 5.61,
    "playoff": 0.0,
    "final": 0.0,
@@ -451,8 +451,8 @@
    "wins": 6,
    "losses": 8,
    "pf": 1491.76,
-   "projPerGame": 93.9,
-   "strength": 102.0,
+   "projPerGame": 93.8,
+   "strength": 101.9,
    "projWins": 6.38,
    "playoff": 0.0,
    "final": 0.0,
@@ -514,7 +514,7 @@
    "wins": 5,
    "losses": 9,
    "pf": 1601.46,
-   "projPerGame": 143.8,
+   "projPerGame": 143.9,
    "strength": 125.1,
    "projWins": 5.39,
    "playoff": 0.0,
@@ -530,7 +530,7 @@
     {
      "name": "DJ Moore",
      "pos": "WR",
-     "pts": 23.6
+     "pts": 23.7
     },
     {
      "name": "James Cook III",
@@ -588,7 +588,7 @@
     {
      "name": "Jordan Love",
      "pos": "QB",
-     "pts": 21.3
+     "pts": 21.4
     },
     {
      "name": "Jalen Coker",
@@ -598,7 +598,7 @@
     {
      "name": "KC Concepcion",
      "pos": "WR",
-     "pts": 12.8
+     "pts": 12.9
     },
     {
      "name": "Travis Etienne Jr.",
@@ -618,7 +618,7 @@
     {
      "name": "T.J. Hockenson",
      "pos": "TE",
-     "pts": 9.0
+     "pts": 9.1
     },
     {
      "name": "Cameron Dicker",
@@ -637,7 +637,7 @@
   {
    "home": 6,
    "away": 2,
-   "homeWin": 0.3751,
+   "homeWin": 0.3752,
    "homePts": 0.0,
    "awayPts": 38.7,
    "homeProj": 110.4,
@@ -646,7 +646,7 @@
   {
    "home": 12,
    "away": 5,
-   "homeWin": 0.2438,
+   "homeWin": 0.2437,
    "homePts": 6.0,
    "awayPts": 40.1,
    "homeProj": 104.3,
@@ -655,11 +655,11 @@
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.5148,
+   "homeWin": 0.5157,
    "homePts": 19.9,
    "awayPts": 8.0,
    "homeProj": 137.8,
-   "awayProj": 136.5
+   "awayProj": 136.4
   },
   {
    "home": 11,
@@ -673,12 +673,12 @@
   {
    "home": 1,
    "away": 9,
-   "homeWin": 0.3167,
+   "homeWin": 0.3179,
    "homePts": 22.6,
    "awayPts": 9.0,
    "homeProj": 123.3,
-   "awayProj": 140.6
+   "awayProj": 140.5
   }
  ],
- "generated": "2026-12-20T12:00+00:00"
+ "generated": "2026-12-20T17:11+00:00"
 }

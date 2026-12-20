@@ -21061,5 +21061,90 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4711533-2026-12-20T17:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T17:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-20T17:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T17:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-17372-2026-12-20T17:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T17:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Chris Boswell is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2074,
+    "after": 0.206
+   }
+  ]
+ },
+ {
+  "id": "injury-5081432-2026-12-20T17:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T17:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Antonio Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4429023-2026-12-20T17:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T17:00:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: MarShawn Lloyd is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
