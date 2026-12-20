@@ -20947,5 +20947,85 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-3929630-2026-12-20T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-20T00:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Saquon Barkley is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4426385-2026-12-20T00:30:00Z",
+  "kind": "I",
+  "at": "2026-12-20T00:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Zach Charbonnet is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-a637bc34-b16c-4c22-a14d-eabf3c567567",
+  "kind": "T",
+  "at": "2026-12-20T00:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Dropped Bears D/ST.",
+  "moves": [
+   {
+    "player": "Bears D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0261,
+    "after": 0.0544
+   }
+  ]
+ },
+ {
+  "id": "trade-78172e36-e891-4189-9e92-78f4ecf9360e",
+  "kind": "T",
+  "at": "2026-12-20T00:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Added Chiefs D/ST.",
+  "moves": [
+   {
+    "player": "Chiefs D/ST",
+    "position": "D/ST",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0261,
+    "after": 0.0544
+   }
+  ]
  }
 ]
