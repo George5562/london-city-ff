@@ -21146,5 +21146,56 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4426502-2026-12-20T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-20T20:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Drake London is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2422,
+    "after": 0.2208
+   }
+  ]
+ },
+ {
+  "id": "injury-4871023-2026-12-20T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-20T20:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Carnell Tate is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0508,
+    "after": 0.0027
+   }
+  ]
+ },
+ {
+  "id": "injury-4431459-2026-12-20T20:30:00Z",
+  "kind": "I",
+  "at": "2026-12-20T20:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tyler Warren is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3623,
+    "after": 0.3671
+   }
+  ]
  }
 ]
