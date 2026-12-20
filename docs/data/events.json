@@ -21027,5 +21027,39 @@
     "after": 0.0544
    }
   ]
+ },
+ {
+  "id": "injury-3929630-2026-12-20T06:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T06:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Saquon Barkley is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4426385-2026-12-20T06:00:00Z",
+  "kind": "I",
+  "at": "2026-12-20T06:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Zach Charbonnet is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
