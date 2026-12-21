@@ -21316,5 +21316,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4374302-2026-12-21T06:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T06:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Amon-Ra St. Brown is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3236,
+    "after": 0.2982
+   }
+  ]
  }
 ]

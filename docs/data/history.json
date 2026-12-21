@@ -74876,6 +74876,120 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Week 15 \u00b7 06:00 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.2982,
+     "playoff": 1.0,
+     "projWins": 11.95
+    },
+    "2": {
+     "champ": 0.2382,
+     "playoff": 1.0,
+     "projWins": 10.0
+    },
+    "13": {
+     "champ": 0.234,
+     "playoff": 0.9544,
+     "projWins": 9.0
+    },
+    "3": {
+     "champ": 0.2235,
+     "playoff": 1.0,
+     "projWins": 10.0
+    },
+    "1": {
+     "champ": 0.0061,
+     "playoff": 0.0456,
+     "projWins": 9.05
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.98
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.86
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.0
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.02
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.14
+    }
+   },
+   "at": "2026-12-21T06:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0254,
+     "text": "Amon-Ra St. Brown now has 6.4 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "injury: Amon-Ra St. Brown ACTIVE -> QUESTIONABLE",
+      "actual: Amon-Ra St. Brown None -> 6.4",
+      "actual: Wil Lutz 8.0 -> 9.0"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.026,
+     "text": "Jahmyr Gibbs now has 30.2 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Jahmyr Gibbs None -> 30.2",
+      "injury: Amon-Ra St. Brown ACTIVE -> QUESTIONABLE",
+      "actual: Vikings D/ST None -> 3.0",
+      "actual: Broncos D/ST 3.0 -> 5.0",
+      "actual: Aaron Jones Sr. None -> 9.3",
+      "actual: Kirk Cousins None -> 18.78",
+      "actual: Raiders D/ST 3.0 -> 2.0",
+      "injury: Mason Rudolph ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Amon-Ra St. Brown now has 6.4 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0254,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs now has 30.2 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.026,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    }
+   }
   }
  ]
 }
