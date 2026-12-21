@@ -74663,6 +74663,219 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Week 15 \u00b7 00:00 UTC",
+   "week": 15,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3236,
+     "playoff": 1.0,
+     "projWins": 11.95
+    },
+    "2": {
+     "champ": 0.2417,
+     "playoff": 1.0,
+     "projWins": 10.0
+    },
+    "13": {
+     "champ": 0.2304,
+     "playoff": 0.9512,
+     "projWins": 9.0
+    },
+    "3": {
+     "champ": 0.1975,
+     "playoff": 1.0,
+     "projWins": 10.0
+    },
+    "1": {
+     "champ": 0.0067,
+     "playoff": 0.0488,
+     "projWins": 9.05
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.97
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 3.88
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.0
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.03
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.12
+    }
+   },
+   "at": "2026-12-21T00:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0435,
+     "text": "CeeDee Lamb now has 4.1 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: CeeDee Lamb None -> 4.1",
+      "actual: Zay Flowers 9.0 -> 10.4",
+      "injury: Chase Brown ACTIVE -> QUESTIONABLE",
+      "actual: Parker Washington 3.6 -> 8.3",
+      "injury: Josh Jacobs ACTIVE -> QUESTIONABLE",
+      "actual: Jayden Daniels 15.78 -> 13.78",
+      "injury: Tyler Warren QUESTIONABLE -> ACTIVE",
+      "actual: Tyler Warren 5.8 -> 12.5"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0216,
+     "text": "Brock Bowers now has 18.3 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Brock Bowers None -> 18.3",
+      "actual: Garrett Wilson None -> 17.7",
+      "actual: Jonah Coleman None -> 18.2",
+      "injury: T.J. Hockenson QUESTIONABLE -> ACTIVE",
+      "actual: Davante Adams None -> 0.0",
+      "actual: Sean Tucker 20.0 -> 21.3",
+      "actual: Woody Marks 2.0 -> 4.6",
+      "actual: Omar Cooper Jr. None -> 2.4"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0096,
+     "text": "Joe Burrow now has 16.18 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "injury: Bijan Robinson ACTIVE -> QUESTIONABLE",
+      "actual: Joe Burrow 10.02 -> 16.18",
+      "injury: Drake London OUT -> QUESTIONABLE",
+      "actual: Malik Nabers 12.6 -> 21.4",
+      "actual: Derrick Henry 10.3 -> 13.4",
+      "actual: Zay Flowers 9.0 -> 10.4",
+      "injury: Chase Brown ACTIVE -> QUESTIONABLE",
+      "actual: Blake Corum None -> 23.5"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0083,
+     "text": "Ashton Jeanty now has 22.5 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "injury: Bijan Robinson ACTIVE -> QUESTIONABLE",
+      "injury: Drake London OUT -> QUESTIONABLE",
+      "actual: Ashton Jeanty None -> 22.5",
+      "actual: Tony Pollard 17.1 -> 17.8",
+      "injury: Carnell Tate OUT -> QUESTIONABLE",
+      "actual: Harold Fannin Jr. 15.0 -> 18.4",
+      "injury: T.J. Hockenson QUESTIONABLE -> ACTIVE",
+      "actual: Broncos D/ST None -> 3.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "CeeDee Lamb now has 4.1 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0435,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Bowers now has 18.3 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0216,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Joe Burrow now has 16.18 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0096,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Joe Burrow now has 16.18 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0259,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Ashton Jeanty now has 22.5 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0083,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0257,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.19,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.19,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

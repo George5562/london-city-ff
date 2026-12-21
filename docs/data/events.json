@@ -21197,5 +21197,124 @@
     "after": 0.3671
    }
   ]
+ },
+ {
+  "id": "injury-4430807-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Bijan Robinson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2208,
+    "after": 0.2304
+   }
+  ]
+ },
+ {
+  "id": "injury-4426502-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Drake London is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2208,
+    "after": 0.2304
+   }
+  ]
+ },
+ {
+  "id": "injury-4362238-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Chase Brown is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0027,
+    "after": 0.0067
+   }
+  ]
+ },
+ {
+  "id": "injury-4871023-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Carnell Tate is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0027,
+    "after": 0.0067
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3671,
+    "after": 0.3236
+   }
+  ]
+ },
+ {
+  "id": "injury-4431459-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Tyler Warren is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3671,
+    "after": 0.3236
+   }
+  ]
+ },
+ {
+  "id": "injury-4036133-2026-12-21T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-21T00:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: T.J. Hockenson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
