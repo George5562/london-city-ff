@@ -21333,5 +21333,22 @@
     "after": 0.2982
    }
   ]
+ },
+ {
+  "id": "injury-4429023-2026-12-21T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-21T22:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: MarShawn Lloyd is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
