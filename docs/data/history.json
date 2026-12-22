@@ -75257,6 +75257,315 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-22",
+   "label": "Week 16 \u00b7 11:00 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3376,
+     "playoff": 1.0,
+     "projWins": 12.59
+    },
+    "3": {
+     "champ": 0.31,
+     "playoff": 1.0,
+     "projWins": 10.55
+    },
+    "2": {
+     "champ": 0.2064,
+     "playoff": 1.0,
+     "projWins": 10.45
+    },
+    "13": {
+     "champ": 0.1316,
+     "playoff": 0.7303,
+     "projWins": 9.41
+    },
+    "1": {
+     "champ": 0.0143,
+     "playoff": 0.2697,
+     "projWins": 9.46
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.54
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.55
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.34
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.66
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.45
+    }
+   },
+   "at": "2026-12-22T11:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0105,
+     "text": "Kenneth Walker III\u2019s forecast moved from 22.5802 to 19.6024 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Kenneth Walker III 22.58018947 -> 19.60244529",
+      "actual: Kenneth Walker III 23.3 -> None",
+      "roster_move: Amon-Ra St. Brown 9 -> 9",
+      "projection: Amon-Ra St. Brown 17.5525895 -> 18.59913283",
+      "actual: Amon-Ra St. Brown 6.4 -> None",
+      "projection: CeeDee Lamb 20.51625377 -> 19.49339805",
+      "actual: CeeDee Lamb 4.1 -> None",
+      "roster_move: Chris Olave 9 -> 9"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.094,
+     "text": "Jahmyr Gibbs, Ashton Jeanty, and DeVonta Smith exceeded their initial projections, while Tetairoa McMillan also scored well above forecast. The score update supports stronger projected output for Gibbs, Jeanty, and Smith; the link to McMillan\u2019s lower projection is unclear.",
+     "facts": [
+      "projection: Jahmyr Gibbs 22.92285687 -> 26.48961807",
+      "actual: Jahmyr Gibbs 30.2 -> None",
+      "projection: Ashton Jeanty 15.11805436 -> 18.94116075",
+      "actual: Ashton Jeanty 22.5 -> None",
+      "projection: Tetairoa McMillan 14.74346201 -> 13.6477646",
+      "actual: Tetairoa McMillan 34.1 -> None",
+      "projection: DeVonta Smith 14.73234113 -> 15.05319652",
+      "actual: DeVonta Smith 19.9 -> None"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0233,
+     "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.0719 to 19.9998 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Jaxon Smith-Njigba 21.07192614 -> 19.99979853",
+      "actual: Jaxon Smith-Njigba 17.5 -> None",
+      "projection: Brock Bowers 13.39139237 -> 16.69244013",
+      "actual: Brock Bowers 20.0 -> None",
+      "projection: Garrett Wilson 13.26203226 -> 12.66109641",
+      "actual: Garrett Wilson 17.7 -> None",
+      "actual: Bucky Irving 0.0 -> None",
+      "projection: Jonah Coleman 18.25035586 -> 14.77490609"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0957,
+     "text": "A score update revised projections: Bijan Robinson rose slightly, while Joe Burrow",
+     "facts": [
+      "projection: Bijan Robinson 18.87432416 -> 19.08270622",
+      "actual: Bijan Robinson 11.5 -> None",
+      "projection: Joe Burrow 21.87692635 -> 19.47866236",
+      "actual: Joe Burrow 16.18 -> None",
+      "projection: Chuba Hubbard 21.96846694 -> 18.88559541",
+      "actual: Chuba Hubbard 26.0 -> None",
+      "projection: Drake London 14.98164129 -> 15.63873013",
+      "actual: Drake London 0.0 -> None"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0143,
+     "text": "Brock Purdy\u2019s forecast moved from 22.9904 to 18.9285 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Brock Purdy 22.99037121 -> 18.92851907",
+      "actual: Brock Purdy 22.58 -> None",
+      "projection: Javonte Williams 15.51384627 -> 16.25758973",
+      "actual: Javonte Williams 9.8 -> None",
+      "projection: Chase Brown 15.38752455 -> 15.07506567",
+      "actual: Chase Brown 11.1 -> None",
+      "projection: Sam LaPorta 9.54912042 -> 9.83286423",
+      "actual: Sam LaPorta 6.3 -> None"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Kenneth Walker III\u2019s forecast moved from 22.5802 to 19.6024 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0105,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Kenneth Walker III\u2019s forecast moved from 22.5802 to 19.6024 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.59,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs, Ashton Jeanty, and DeVonta Smith exceeded their initial projections, while Tetairoa McMillan also scored well above forecast. The score update supports stronger projected output for Gibbs, Jeanty, and Smith; the link to McMillan\u2019s lower projection is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.094,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs, Ashton Jeanty, and DeVonta Smith exceeded their initial projections, while Tetairoa McMillan also scored well above forecast. The score update supports stronger projected output for Gibbs, Jeanty, and Smith; the link to McMillan\u2019s lower projection is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.55,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.0719 to 19.9998 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0233,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.0719 to 19.9998 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.45,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "A score update revised projections: Bijan Robinson rose slightly, while Joe Burrow",
+      "confidence": "recorded explanation",
+      "delta": -0.0957,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "A score update revised projections: Bijan Robinson rose slightly, while Joe Burrow",
+      "confidence": "recorded explanation",
+      "delta": -0.2697,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "A score update revised projections: Bijan Robinson rose slightly, while Joe Burrow",
+      "confidence": "recorded explanation",
+      "delta": 0.41,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 22.9904 to 18.9285 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0143,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 22.9904 to 18.9285 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.2697,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 22.9904 to 18.9285 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.46,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.54,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.55,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.34,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.66,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.45,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

@@ -21367,5 +21367,61 @@
     "after": 0.216
    }
   ]
+ },
+ {
+  "id": "trade-9262d44a-95c0-4f33-913d-f1944324a637",
+  "kind": "T",
+  "at": "2026-12-22T11:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "Added Cam Ward; dropped Jayden Daniels.",
+  "moves": [
+   {
+    "player": "Cam Ward",
+    "position": "QB",
+    "action": "add"
+   },
+   {
+    "player": "Jayden Daniels",
+    "position": "QB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3271,
+    "after": 0.3376
+   }
+  ]
+ },
+ {
+  "id": "trade-43c30aff-5310-454c-ba6e-c026c42fe5d6",
+  "kind": "T",
+  "at": "2026-12-22T11:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "Added K Matt Gay; dropped K Tyler Bass.",
+  "moves": [
+   {
+    "player": "Matt Gay",
+    "position": "K",
+    "action": "add"
+   },
+   {
+    "player": "Tyler Bass",
+    "position": "K",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3271,
+    "after": 0.3376
+   }
+  ]
  }
 ]
