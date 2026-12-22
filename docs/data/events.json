@@ -21350,5 +21350,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4241478-2026-12-22T03:30:00Z",
+  "kind": "I",
+  "at": "2026-12-22T03:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2238,
+    "after": 0.216
+   }
+  ]
  }
 ]
