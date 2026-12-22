@@ -21525,5 +21525,107 @@
     "after": 0.2059
    }
   ]
+ },
+ {
+  "id": "injury-3915511-2026-12-22T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-22T23:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1309,
+    "after": 0.1305
+   }
+  ]
+ },
+ {
+  "id": "injury-4248528-2026-12-22T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-22T23:00:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4036133-2026-12-22T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-22T23:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: T.J. Hockenson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-2976212-2026-12-22T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-22T23:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Stefon Diggs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3042519-2026-12-22T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-22T23:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Aaron Jones Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3095,
+    "after": 0.3094
+   }
+  ]
+ },
+ {
+  "id": "injury-5081432-2026-12-22T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-22T23:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Antonio Williams is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]

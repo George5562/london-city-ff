@@ -10,12 +10,12 @@
    "wins": 12,
    "losses": 3,
    "pf": 2111.92,
-   "projPerGame": 133.3,
+   "projPerGame": 133.4,
    "strength": 138.2,
    "projWins": 12.59,
    "playoff": 1.0,
-   "final": 0.6444,
-   "champ": 0.3392,
+   "final": 0.646,
+   "champ": 0.3404,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -26,12 +26,12 @@
     {
      "name": "Tee Higgins",
      "pos": "WR",
-     "pts": 17.3
+     "pts": 17.2
     },
     {
      "name": "Cam Ward",
      "pos": "QB",
-     "pts": 16.5
+     "pts": 16.6
     },
     {
      "name": "Chris Olave",
@@ -56,7 +56,7 @@
     {
      "name": "Buccaneers D/ST",
      "pos": "D/ST",
-     "pts": 4.5
+     "pts": 4.7
     },
     {
      "name": "D'Andre Swift",
@@ -78,7 +78,7 @@
    "projWins": 10.55,
    "playoff": 1.0,
    "final": 0.572,
-   "champ": 0.3095,
+   "champ": 0.3094,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -140,8 +140,8 @@
    "strength": 131.7,
    "projWins": 10.45,
    "playoff": 1.0,
-   "final": 0.4299,
-   "champ": 0.2059,
+   "final": 0.4296,
+   "champ": 0.2061,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -199,12 +199,12 @@
    "wins": 9,
    "losses": 6,
    "pf": 1876.0,
-   "projPerGame": 136.5,
-   "strength": 129.1,
+   "projPerGame": 136.3,
+   "strength": 129.0,
    "projWins": 9.41,
-   "playoff": 0.7296,
-   "final": 0.2958,
-   "champ": 0.1309,
+   "playoff": 0.7328,
+   "final": 0.2963,
+   "champ": 0.1305,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -250,7 +250,7 @@
     {
      "name": "Bijan Robinson",
      "pos": "FLEX",
-     "pts": 13.0
+     "pts": 12.9
     }
    ]
   },
@@ -262,12 +262,12 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 94.5,
-   "strength": 108.1,
-   "projWins": 9.46,
-   "playoff": 0.2705,
-   "final": 0.0578,
-   "champ": 0.0143,
+   "projPerGame": 92.9,
+   "strength": 107.5,
+   "projWins": 9.45,
+   "playoff": 0.2672,
+   "final": 0.056,
+   "champ": 0.0136,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -286,9 +286,9 @@
      "pts": 11.5
     },
     {
-     "name": "Chase Brown",
+     "name": "RJ Harvey",
      "pos": "RB",
-     "pts": 11.2
+     "pts": 10.9
     },
     {
      "name": "Andre Szmyt",
@@ -311,9 +311,9 @@
      "pts": 5.8
     },
     {
-     "name": "RJ Harvey",
+     "name": "Chase Brown",
      "pos": "FLEX",
-     "pts": 10.9
+     "pts": 9.6
     }
    ]
   },
@@ -325,9 +325,9 @@
    "wins": 6,
    "losses": 9,
    "pf": 1726.92,
-   "projPerGame": 110.1,
+   "projPerGame": 110.0,
    "strength": 113.4,
-   "projWins": 6.54,
+   "projWins": 6.55,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -451,7 +451,7 @@
    "wins": 6,
    "losses": 9,
    "pf": 1568.8,
-   "projPerGame": 89.1,
+   "projPerGame": 89.0,
    "strength": 99.2,
    "projWins": 6.34,
    "playoff": 0.0,
@@ -497,7 +497,7 @@
     {
      "name": "Bengals D/ST",
      "pos": "D/ST",
-     "pts": -3.0
+     "pts": -3.1
     },
     {
      "name": "Breece Hall",
@@ -637,22 +637,22 @@
   {
    "home": 9,
    "away": 13,
-   "homeWin": 0.587
+   "homeWin": 0.5876
   },
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.5528
+   "homeWin": 0.5531
   },
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.4604
+   "homeWin": 0.4549
   },
   {
    "home": 6,
    "away": 11,
-   "homeWin": 0.3355
+   "homeWin": 0.3352
   },
   {
    "home": 5,
@@ -660,5 +660,5 @@
    "homeWin": 0.5503
   }
  ],
- "generated": "2026-12-22T18:12+00:00"
+ "generated": "2026-12-22T23:29+00:00"
 }
