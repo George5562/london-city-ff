@@ -21627,5 +21627,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4241478-2026-12-23T03:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T03:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3094,
+    "after": 0.3083
+   }
+  ]
+ },
+ {
+  "id": "injury-3121023-2026-12-23T03:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T03:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Dallas Goedert is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
