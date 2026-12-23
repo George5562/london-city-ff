@@ -75877,6 +75877,143 @@
    },
    "at": "2026-12-23T17:30:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-23",
+   "label": "Week 16 \u00b7 22:30 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.326,
+     "playoff": 1.0,
+     "projWins": 12.57
+    },
+    "3": {
+     "champ": 0.3036,
+     "playoff": 1.0,
+     "projWins": 10.55
+    },
+    "2": {
+     "champ": 0.2079,
+     "playoff": 1.0,
+     "projWins": 10.45
+    },
+    "13": {
+     "champ": 0.1474,
+     "playoff": 0.7384,
+     "projWins": 9.43
+    },
+    "1": {
+     "champ": 0.015,
+     "playoff": 0.2616,
+     "projWins": 9.46
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.54
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.54
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.33
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.67
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.46
+    }
+   },
+   "at": "2026-12-23T22:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0084,
+     "text": "CeeDee Lamb\u2019s forecast moved from 19.4948 to 19.6187 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: CeeDee Lamb 19.494807 -> 19.61866568",
+      "projection: Kenneth Walker III 19.52394484 -> 19.523991",
+      "projection: Amon-Ra St. Brown 18.60174776 -> 18.60183259",
+      "injury: Brock Bowers ACTIVE -> QUESTIONABLE",
+      "projection: D'Andre Swift 15.94829312 -> 15.90584076",
+      "projection: Parker Washington 16.71670625 -> 16.71679097",
+      "injury: Bhayshul Tuten ACTIVE -> QUESTIONABLE",
+      "projection: Josh Jacobs 15.86011519 -> 15.85962061"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "roster_move",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0158,
+     "text": "Bijan Robinson\u2019s forecast moved from 18.607 to 18.6146 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "roster_move: Bijan Robinson 13 -> 13",
+      "projection: Bijan Robinson 18.60704915 -> 18.61460449",
+      "projection: Joe Burrow 19.46290559 -> 19.46290689",
+      "projection: Chuba Hubbard 18.88395688 -> 18.88710163",
+      "roster_move: Malik Nabers 13 -> 13",
+      "roster_move: Drake London 13 -> 13",
+      "projection: Drake London 14.6502205 -> 14.66550384",
+      "injury: Bhayshul Tuten ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "CeeDee Lamb\u2019s forecast moved from 19.4948 to 19.6187 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0084,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "roster_move",
+      "text": "Bijan Robinson\u2019s forecast moved from 18.607 to 18.6146 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0158,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "roster_move",
+      "text": "Bijan Robinson\u2019s forecast moved from 18.607 to 18.6146 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0069,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.007,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

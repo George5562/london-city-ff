@@ -21678,5 +21678,186 @@
     "after": 0.2107
    }
   ]
+ },
+ {
+  "id": "injury-4432665-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Brock Bowers is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2107,
+    "after": 0.2079
+   }
+  ]
+ },
+ {
+  "id": "injury-4882093-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4036133-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: T.J. Hockenson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3929630-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Saquon Barkley is now listed as injury reserve.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4569173-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Rhamondre Stevenson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4723086-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Colston Loveland is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4870653-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: KC Concepcion is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4360248-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Kyle Pitts Sr. is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3084,
+    "after": 0.3036
+   }
+  ]
+ },
+ {
+  "id": "injury-4880281-2026-12-23T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Jordyn Tyson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2107,
+    "after": 0.2079
+   }
+  ]
+ },
+ {
+  "id": "trade-d027efb2-c816-49fc-a113-66a11c1eebf9",
+  "kind": "T",
+  "at": "2026-12-23T22:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Added Saints D/ST; dropped Browns D/ST.",
+  "moves": [
+   {
+    "player": "Saints D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Browns D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1316,
+    "after": 0.1474
+   }
+  ]
  }
 ]
