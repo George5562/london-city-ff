@@ -21661,5 +21661,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4596448-2026-12-23T17:30:00Z",
+  "kind": "I",
+  "at": "2026-12-23T17:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Bucky Irving is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2105,
+    "after": 0.2107
+   }
+  ]
  }
 ]

@@ -10,12 +10,12 @@
    "wins": 12,
    "losses": 3,
    "pf": 2111.92,
-   "projPerGame": 133.4,
+   "projPerGame": 133.5,
    "strength": 138.2,
    "projWins": 12.59,
    "playoff": 1.0,
-   "final": 0.6384,
-   "champ": 0.3348,
+   "final": 0.638,
+   "champ": 0.3344,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -26,7 +26,7 @@
     {
      "name": "Tee Higgins",
      "pos": "WR",
-     "pts": 17.2
+     "pts": 17.3
     },
     {
      "name": "Cam Ward",
@@ -36,7 +36,7 @@
     {
      "name": "Chris Olave",
      "pos": "WR",
-     "pts": 16.4
+     "pts": 16.5
     },
     {
      "name": "Josh Jacobs",
@@ -74,11 +74,11 @@
    "losses": 5,
    "pf": 1943.88,
    "projPerGame": 154.2,
-   "strength": 138.1,
+   "strength": 138.2,
    "projWins": 10.55,
    "playoff": 1.0,
-   "final": 0.5641,
-   "champ": 0.3083,
+   "final": 0.5643,
+   "champ": 0.3084,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -140,8 +140,8 @@
    "strength": 131.7,
    "projWins": 10.45,
    "playoff": 1.0,
-   "final": 0.4367,
-   "champ": 0.2105,
+   "final": 0.4365,
+   "champ": 0.2107,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -199,12 +199,12 @@
    "wins": 9,
    "losses": 6,
    "pf": 1876.0,
-   "projPerGame": 136.3,
+   "projPerGame": 136.4,
    "strength": 129.0,
    "projWins": 9.41,
-   "playoff": 0.7342,
-   "final": 0.3011,
-   "champ": 0.132,
+   "playoff": 0.7315,
+   "final": 0.3002,
+   "champ": 0.1316,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -262,12 +262,12 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 92.9,
-   "strength": 107.5,
-   "projWins": 9.45,
-   "playoff": 0.2657,
-   "final": 0.0597,
-   "champ": 0.0144,
+   "projPerGame": 94.6,
+   "strength": 108.1,
+   "projWins": 9.46,
+   "playoff": 0.2686,
+   "final": 0.0611,
+   "champ": 0.015,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -286,9 +286,9 @@
      "pts": 11.5
     },
     {
-     "name": "RJ Harvey",
+     "name": "Chase Brown",
      "pos": "RB",
-     "pts": 10.9
+     "pts": 11.2
     },
     {
      "name": "Andre Szmyt",
@@ -311,9 +311,9 @@
      "pts": 5.8
     },
     {
-     "name": "Chase Brown",
+     "name": "RJ Harvey",
      "pos": "FLEX",
-     "pts": 9.6
+     "pts": 10.9
     }
    ]
   },
@@ -325,9 +325,9 @@
    "wins": 6,
    "losses": 9,
    "pf": 1726.92,
-   "projPerGame": 110.0,
+   "projPerGame": 110.1,
    "strength": 113.4,
-   "projWins": 6.55,
+   "projWins": 6.54,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -341,7 +341,7 @@
     {
      "name": "Christian Watson",
      "pos": "WR",
-     "pts": 15.6
+     "pts": 15.7
     },
     {
      "name": "George Kittle",
@@ -388,7 +388,7 @@
    "wins": 4,
    "losses": 11,
    "pf": 1565.04,
-   "projPerGame": 113.6,
+   "projPerGame": 113.7,
    "strength": 107.6,
    "projWins": 4.54,
    "playoff": 0.0,
@@ -451,7 +451,7 @@
    "wins": 6,
    "losses": 9,
    "pf": 1568.8,
-   "projPerGame": 89.0,
+   "projPerGame": 89.2,
    "strength": 99.2,
    "projWins": 6.33,
    "playoff": 0.0,
@@ -487,7 +487,7 @@
     {
      "name": "Omarion Hampton",
      "pos": "RB",
-     "pts": 9.1
+     "pts": 9.2
     },
     {
      "name": "Trey Smack",
@@ -535,7 +535,7 @@
     {
      "name": "George Pickens",
      "pos": "WR",
-     "pts": 13.0
+     "pts": 13.1
     },
     {
      "name": "James Cook III",
@@ -642,23 +642,23 @@
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.552
+   "homeWin": 0.5517
   },
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.4504
+   "homeWin": 0.4551
   },
   {
    "home": 6,
    "away": 11,
-   "homeWin": 0.3287
+   "homeWin": 0.329
   },
   {
    "home": 5,
    "away": 12,
-   "homeWin": 0.5445
+   "homeWin": 0.5446
   }
  ],
- "generated": "2026-12-23T10:50+00:00"
+ "generated": "2026-12-23T17:50+00:00"
 }
