@@ -21859,5 +21859,33 @@
     "after": 0.1474
    }
   ]
+ },
+ {
+  "id": "trade-e71db67c-6791-430e-9792-59bca7df7df8",
+  "kind": "T",
+  "at": "2026-12-24T17:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Added QB Trevor Lawrence; dropped QB Matthew Stafford.",
+  "moves": [
+   {
+    "player": "Trevor Lawrence",
+    "position": "QB",
+    "action": "add"
+   },
+   {
+    "player": "Matthew Stafford",
+    "position": "QB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.3006,
+    "after": 0.2988
+   }
+  ]
  }
 ]

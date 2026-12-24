@@ -14,8 +14,8 @@
    "strength": 138.1,
    "projWins": 12.57,
    "playoff": 1.0,
-   "final": 0.6261,
-   "champ": 0.3321,
+   "final": 0.6262,
+   "champ": 0.3325,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -73,12 +73,12 @@
    "wins": 10,
    "losses": 5,
    "pf": 1943.88,
-   "projPerGame": 153.8,
-   "strength": 138.0,
+   "projPerGame": 153.2,
+   "strength": 137.8,
    "projWins": 10.56,
    "playoff": 1.0,
-   "final": 0.5606,
-   "champ": 0.3006,
+   "final": 0.5585,
+   "champ": 0.2988,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -99,7 +99,7 @@
     {
      "name": "DeVonta Smith",
      "pos": "WR",
-     "pts": 16.8
+     "pts": 16.7
     },
     {
      "name": "Kirk Cousins",
@@ -119,7 +119,7 @@
     {
      "name": "Ka'imi Fairbairn",
      "pos": "K",
-     "pts": 6.8
+     "pts": 6.7
     },
     {
      "name": "Tony Pollard",
@@ -140,8 +140,8 @@
    "strength": 131.5,
    "projWins": 10.44,
    "playoff": 1.0,
-   "final": 0.4351,
-   "champ": 0.2047,
+   "final": 0.4369,
+   "champ": 0.2054,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -202,9 +202,9 @@
    "projPerGame": 141.8,
    "strength": 130.9,
    "projWins": 9.43,
-   "playoff": 0.7388,
-   "final": 0.3209,
-   "champ": 0.1471,
+   "playoff": 0.7387,
+   "final": 0.3211,
+   "champ": 0.1478,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -262,12 +262,12 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 94.2,
+   "projPerGame": 94.3,
    "strength": 108.0,
    "projWins": 9.46,
-   "playoff": 0.2612,
+   "playoff": 0.2614,
    "final": 0.0573,
-   "champ": 0.0155,
+   "champ": 0.0156,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -514,7 +514,7 @@
    "wins": 5,
    "losses": 10,
    "pf": 1707.2,
-   "projPerGame": 114.7,
+   "projPerGame": 114.6,
    "strength": 114.1,
    "projWins": 5.67,
    "playoff": 0.0,
@@ -577,7 +577,7 @@
    "wins": 4,
    "losses": 11,
    "pf": 1507.54,
-   "projPerGame": 107.6,
+   "projPerGame": 107.8,
    "strength": 103.0,
    "projWins": 4.46,
    "playoff": 0.0,
@@ -608,7 +608,7 @@
     {
      "name": "Antonio Williams",
      "pos": "WR",
-     "pts": 11.7
+     "pts": 11.8
     },
     {
      "name": "KC Concepcion",
@@ -642,12 +642,12 @@
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.5614
+   "homeWin": 0.5638
   },
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.4561
+   "homeWin": 0.4563
   },
   {
    "home": 6,
@@ -657,8 +657,8 @@
   {
    "home": 5,
    "away": 12,
-   "homeWin": 0.5421
+   "homeWin": 0.5412
   }
  ],
- "generated": "2026-12-24T10:51+00:00"
+ "generated": "2026-12-24T17:38+00:00"
 }
