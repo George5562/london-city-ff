@@ -14,8 +14,8 @@
    "strength": 138.1,
    "projWins": 12.57,
    "playoff": 1.0,
-   "final": 0.6241,
-   "champ": 0.326,
+   "final": 0.6261,
+   "champ": 0.3321,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -75,10 +75,10 @@
    "pf": 1943.88,
    "projPerGame": 153.8,
    "strength": 138.0,
-   "projWins": 10.55,
+   "projWins": 10.56,
    "playoff": 1.0,
-   "final": 0.5613,
-   "champ": 0.3036,
+   "final": 0.5606,
+   "champ": 0.3006,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -138,10 +138,10 @@
    "pf": 1899.9,
    "projPerGame": 140.6,
    "strength": 131.5,
-   "projWins": 10.45,
+   "projWins": 10.44,
    "playoff": 1.0,
-   "final": 0.4363,
-   "champ": 0.2079,
+   "final": 0.4351,
+   "champ": 0.2047,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -202,9 +202,9 @@
    "projPerGame": 141.8,
    "strength": 130.9,
    "projWins": 9.43,
-   "playoff": 0.7384,
-   "final": 0.3186,
-   "champ": 0.1474,
+   "playoff": 0.7388,
+   "final": 0.3209,
+   "champ": 0.1471,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -265,9 +265,9 @@
    "projPerGame": 94.2,
    "strength": 108.0,
    "projWins": 9.46,
-   "playoff": 0.2616,
-   "final": 0.0596,
-   "champ": 0.015,
+   "playoff": 0.2612,
+   "final": 0.0573,
+   "champ": 0.0155,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -637,28 +637,28 @@
   {
    "home": 9,
    "away": 13,
-   "homeWin": 0.571
+   "homeWin": 0.5743
   },
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.552
+   "homeWin": 0.5614
   },
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.4577
+   "homeWin": 0.4561
   },
   {
    "home": 6,
    "away": 11,
-   "homeWin": 0.3291
+   "homeWin": 0.3273
   },
   {
    "home": 5,
    "away": 12,
-   "homeWin": 0.5443
+   "homeWin": 0.5421
   }
  ],
- "generated": "2026-12-23T22:48+00:00"
+ "generated": "2026-12-24T03:08+00:00"
 }

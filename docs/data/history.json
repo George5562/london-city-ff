@@ -76014,6 +76014,77 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-24",
+   "label": "Week 16 \u00b7 03:00 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3321,
+     "playoff": 1.0,
+     "projWins": 12.57
+    },
+    "3": {
+     "champ": 0.3006,
+     "playoff": 1.0,
+     "projWins": 10.56
+    },
+    "2": {
+     "champ": 0.2047,
+     "playoff": 1.0,
+     "projWins": 10.44
+    },
+    "13": {
+     "champ": 0.1471,
+     "playoff": 0.7388,
+     "projWins": 9.43
+    },
+    "1": {
+     "champ": 0.0155,
+     "playoff": 0.2612,
+     "projWins": 9.46
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.54
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.54
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.33
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.67
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.46
+    }
+   },
+   "at": "2026-12-24T03:00:00Z",
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0061,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
