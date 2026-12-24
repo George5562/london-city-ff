@@ -21887,5 +21887,254 @@
     "after": 0.2988
    }
   ]
+ },
+ {
+  "id": "injury-4432665-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Brock Bowers is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2054,
+    "after": 0.2053
+   }
+  ]
+ },
+ {
+  "id": "injury-3915511-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Joe Burrow is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1478,
+    "after": 0.1474
+   }
+  ]
+ },
+ {
+  "id": "injury-4248528-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Christian Watson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3325,
+    "after": 0.3328
+   }
+  ]
+ },
+ {
+  "id": "injury-4360310-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Trevor Lawrence is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2988,
+    "after": 0.2988
+   }
+  ]
+ },
+ {
+  "id": "injury-4426385-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Zach Charbonnet is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-2976212-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Stefon Diggs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3042519-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Aaron Jones Sr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2988,
+    "after": 0.2988
+   }
+  ]
+ },
+ {
+  "id": "injury-4695883-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Jalen Coker is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4870808-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Jeremiyah Love is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-17372-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Chris Boswell is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2054,
+    "after": 0.2053
+   }
+  ]
+ },
+ {
+  "id": "injury-4880281-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Jordyn Tyson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2054,
+    "after": 0.2053
+   }
+  ]
+ },
+ {
+  "id": "injury-5081432-2026-12-24T22:30:00Z",
+  "kind": "I",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Antonio Williams is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-47bac0ce-88a7-4b82-9534-86dae53e4882",
+  "kind": "T",
+  "at": "2026-12-24T22:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added Emanuel Wilson; dropped Rachaad White.",
+  "moves": [
+   {
+    "player": "Emanuel Wilson",
+    "position": "RB",
+    "action": "add"
+   },
+   {
+    "player": "Rachaad White",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
