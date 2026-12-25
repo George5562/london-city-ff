@@ -76265,6 +76265,115 @@
    },
    "at": "2026-12-24T22:30:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-25",
+   "label": "Week 16 \u00b7 02:30 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3334,
+     "playoff": 1.0,
+     "projWins": 12.58
+    },
+    "3": {
+     "champ": 0.294,
+     "playoff": 1.0,
+     "projWins": 10.47
+    },
+    "2": {
+     "champ": 0.2072,
+     "playoff": 1.0,
+     "projWins": 10.53
+    },
+    "13": {
+     "champ": 0.1543,
+     "playoff": 0.7806,
+     "projWins": 9.42
+    },
+    "1": {
+     "champ": 0.0111,
+     "playoff": 0.2193,
+     "projWins": 9.39
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.61
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.58
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.37
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.63
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.42
+    }
+   },
+   "at": "2026-12-25T02:30:00Z",
+   "changes": {
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0069,
+     "text": "Woody",
+     "facts": [
+      "projection: Bijan Robinson 18.61414745 -> 18.61413965",
+      "projection: Joe Burrow 19.46290689 -> 19.46346138",
+      "projection: Chuba Hubbard 18.88713958 -> 18.89684504",
+      "projection: Blake Corum 16.35857022 -> 16.35889474",
+      "projection: Khalil Shakir 11.87921458 -> 11.88557598",
+      "projection: Woody Marks 10.20998524 -> 12.1523896",
+      "actual: Woody Marks None -> 7.2",
+      "projection: Courtland Sutton 6.33019656 -> 6.32797224"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Woody",
+      "confidence": "recorded explanation",
+      "delta": 0.0069,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Woody",
+      "confidence": "recorded explanation",
+      "delta": 0.0437,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0438,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
