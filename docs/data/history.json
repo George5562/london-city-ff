@@ -76539,6 +76539,253 @@
    },
    "at": "2026-12-25T17:00:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-25",
+   "label": "Week 16 \u00b7 22:00 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3867,
+     "playoff": 1.0,
+     "projWins": 12.67
+    },
+    "3": {
+     "champ": 0.303,
+     "playoff": 1.0,
+     "projWins": 10.75
+    },
+    "2": {
+     "champ": 0.1905,
+     "playoff": 1.0,
+     "projWins": 10.25
+    },
+    "13": {
+     "champ": 0.1012,
+     "playoff": 0.577,
+     "projWins": 9.33
+    },
+    "1": {
+     "champ": 0.0186,
+     "playoff": 0.423,
+     "projWins": 9.64
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.36
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.74
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.83
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.17
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.26
+    }
+   },
+   "at": "2026-12-25T22:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0559,
+     "text": "D\u2019Andre Swift scored 22 fantasy points, while Josh Jacobs scored 5.6. Fantasy-team outlooks shifted with those updates, but the score change\u2019s direct link to any lineup edge is unclear.",
+     "facts": [
+      "projection: CeeDee Lamb 19.61790662 -> 19.61085541",
+      "projection: Kenneth Walker III 19.523991 -> 19.5241181",
+      "actual: D'Andre Swift None -> 22.0",
+      "projection: Travis Kelce 12.00483776 -> 12.00469989",
+      "injury: Bucky Irving DOUBTFUL -> OUT",
+      "projection: Josh Jacobs 15.86339 -> 15.85273761",
+      "actual: Josh Jacobs None -> 5.6",
+      "injury: Carnell Tate QUESTIONABLE -> OUT"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.05,
+     "text": "Bijan Robinson and Drake London were ruled out, dropping their projections to zero. Chuba Hubbard\u2019s projection rose slightly, while Derrick Henry and Zay Flowers barely changed; the link to the fantasy-team odds move is unclear.",
+     "facts": [
+      "injury: Bijan Robinson QUESTIONABLE -> OUT",
+      "projection: Bijan Robinson 18.61413965 -> 0.0",
+      "projection: Chuba Hubbard 18.89684504 -> 19.47518938",
+      "injury: Drake London QUESTIONABLE -> OUT",
+      "projection: Drake London 14.66598973 -> 0.0",
+      "projection: Derrick Henry 15.37506341 -> 15.37691453",
+      "projection: Zay Flowers 13.97353755 -> 13.97922317",
+      "actual: Khalil Shakir None -> 0.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "D\u2019Andre Swift scored 22 fantasy points, while Josh Jacobs scored 5.6. Fantasy-team outlooks shifted with those updates, but the score change\u2019s direct link to any lineup edge is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.0559,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "D\u2019Andre Swift scored 22 fantasy points, while Josh Jacobs scored 5.6. Fantasy-team outlooks shifted with those updates, but the score change\u2019s direct link to any lineup edge is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.1,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.22,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0119,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.22,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Bijan Robinson and Drake London were ruled out, dropping their projections to zero. Chuba Hubbard\u2019s projection rose slightly, while Derrick Henry and Zay Flowers barely changed; the link to the fantasy-team odds move is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.05,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Bijan Robinson and Drake London were ruled out, dropping their projections to zero. Chuba Hubbard\u2019s projection rose slightly, while Derrick Henry and Zay Flowers barely changed; the link to the fantasy-team odds move is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.1967,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Bijan Robinson and Drake London were ruled out, dropping their projections to zero. Chuba Hubbard\u2019s projection rose slightly, while Derrick Henry and Zay Flowers barely changed; the link to the fantasy-team odds move is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.1,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0075,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.1967,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.24,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.24,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.16,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.46,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.46,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.16,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
