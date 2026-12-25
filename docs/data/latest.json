@@ -10,33 +10,33 @@
    "wins": 12,
    "losses": 3,
    "pf": 2111.92,
-   "projPerGame": 132.8,
-   "strength": 138.0,
-   "projWins": 12.58,
+   "projPerGame": 132.9,
+   "strength": 138.1,
+   "projWins": 12.57,
    "playoff": 1.0,
-   "final": 0.623,
-   "champ": 0.3334,
+   "final": 0.6254,
+   "champ": 0.3308,
    "topSeed": 1.0,
    "lineup": [
     {
      "name": "Kenneth Walker III",
      "pos": "RB",
-     "pts": 21.8
+     "pts": 21.7
     },
     {
      "name": "Tee Higgins",
      "pos": "WR",
-     "pts": 17.2
+     "pts": 17.1
     },
     {
      "name": "Cam Ward",
      "pos": "QB",
-     "pts": 16.5
+     "pts": 16.4
     },
     {
      "name": "Chris Olave",
      "pos": "WR",
-     "pts": 16.4
+     "pts": 16.3
     },
     {
      "name": "Josh Jacobs",
@@ -46,7 +46,7 @@
     {
      "name": "Matt Gay",
      "pos": "K",
-     "pts": 11.5
+     "pts": 11.4
     },
     {
      "name": "Travis Kelce",
@@ -73,12 +73,12 @@
    "wins": 10,
    "losses": 5,
    "pf": 1943.88,
-   "projPerGame": 150.9,
-   "strength": 137.0,
-   "projWins": 10.47,
+   "projPerGame": 153.2,
+   "strength": 137.8,
+   "projWins": 10.53,
    "playoff": 1.0,
-   "final": 0.5527,
-   "champ": 0.294,
+   "final": 0.5629,
+   "champ": 0.3045,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -97,6 +97,11 @@
      "pts": 18.7
     },
     {
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "pts": 16.8
+    },
+    {
      "name": "Kirk Cousins",
      "pos": "QB",
      "pts": 15.7
@@ -105,11 +110,6 @@
      "name": "Harold Fannin Jr.",
      "pos": "TE",
      "pts": 14.5
-    },
-    {
-     "name": "DeVonta Smith",
-     "pos": "WR",
-     "pts": 14.2
     },
     {
      "name": "Steelers D/ST",
@@ -136,18 +136,18 @@
    "wins": 10,
    "losses": 5,
    "pf": 1899.9,
-   "projPerGame": 140.2,
-   "strength": 131.4,
-   "projWins": 10.53,
+   "projPerGame": 140.0,
+   "strength": 131.3,
+   "projWins": 10.47,
    "playoff": 1.0,
-   "final": 0.4404,
-   "champ": 0.2072,
+   "final": 0.4315,
+   "champ": 0.2024,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Caleb Williams",
      "pos": "QB",
-     "pts": 25.0
+     "pts": 24.9
     },
     {
      "name": "Jaxon Smith-Njigba",
@@ -157,12 +157,12 @@
     {
      "name": "Brock Bowers",
      "pos": "TE",
-     "pts": 16.7
+     "pts": 16.6
     },
     {
      "name": "Luther Burden III",
      "pos": "WR",
-     "pts": 16.6
+     "pts": 16.5
     },
     {
      "name": "Jonah Coleman",
@@ -177,7 +177,7 @@
     {
      "name": "Jason Myers",
      "pos": "K",
-     "pts": 11.8
+     "pts": 11.7
     },
     {
      "name": "Vikings D/ST",
@@ -199,28 +199,28 @@
    "wins": 9,
    "losses": 6,
    "pf": 1876.0,
-   "projPerGame": 141.7,
+   "projPerGame": 141.5,
    "strength": 130.8,
-   "projWins": 9.42,
-   "playoff": 0.7806,
-   "final": 0.3398,
-   "champ": 0.1543,
+   "projWins": 9.43,
+   "playoff": 0.7737,
+   "final": 0.3348,
+   "champ": 0.1512,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Chuba Hubbard",
      "pos": "RB",
-     "pts": 22.1
+     "pts": 22.0
     },
     {
      "name": "Blake Corum",
      "pos": "RB",
-     "pts": 19.4
+     "pts": 19.3
     },
     {
      "name": "Khalil Shakir",
      "pos": "WR",
-     "pts": 18.7
+     "pts": 18.6
     },
     {
      "name": "Malik Nabers",
@@ -235,7 +235,7 @@
     {
      "name": "Saints D/ST",
      "pos": "D/ST",
-     "pts": 10.7
+     "pts": 10.6
     },
     {
      "name": "Cam Little",
@@ -262,11 +262,11 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 94.0,
+   "projPerGame": 93.9,
    "strength": 107.9,
-   "projWins": 9.39,
-   "playoff": 0.2193,
-   "final": 0.0442,
+   "projWins": 9.4,
+   "playoff": 0.2263,
+   "final": 0.0454,
    "champ": 0.0111,
    "topSeed": 0.0,
    "lineup": [
@@ -325,9 +325,9 @@
    "wins": 6,
    "losses": 9,
    "pf": 1726.92,
-   "projPerGame": 110.1,
-   "strength": 113.4,
-   "projWins": 6.61,
+   "projPerGame": 109.4,
+   "strength": 113.2,
+   "projWins": 6.6,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -336,17 +336,17 @@
     {
      "name": "Ja'Marr Chase",
      "pos": "WR",
-     "pts": 22.5
+     "pts": 22.4
     },
     {
      "name": "Christian Watson",
      "pos": "WR",
-     "pts": 15.6
+     "pts": 15.5
     },
     {
      "name": "George Kittle",
      "pos": "TE",
-     "pts": 12.3
+     "pts": 12.2
     },
     {
      "name": "Kyren Williams",
@@ -354,14 +354,14 @@
      "pts": 11.3
     },
     {
-     "name": "Texans D/ST",
-     "pos": "D/ST",
-     "pts": 9.6
-    },
-    {
      "name": "Patrick Mahomes",
      "pos": "QB",
-     "pts": 9.3
+     "pts": 9.2
+    },
+    {
+     "name": "Texans D/ST",
+     "pos": "D/ST",
+     "pts": 9.1
     },
     {
      "name": "Will Reichard",
@@ -388,8 +388,8 @@
    "wins": 4,
    "losses": 11,
    "pf": 1565.04,
-   "projPerGame": 113.0,
-   "strength": 107.4,
+   "projPerGame": 112.8,
+   "strength": 107.3,
    "projWins": 4.58,
    "playoff": 0.0,
    "final": 0.0,
@@ -409,12 +409,12 @@
     {
      "name": "Jordan Addison",
      "pos": "WR",
-     "pts": 17.6
+     "pts": 17.5
     },
     {
      "name": "Bhayshul Tuten",
      "pos": "RB",
-     "pts": 13.4
+     "pts": 13.3
     },
     {
      "name": "Jared Goff",
@@ -424,7 +424,7 @@
     {
      "name": "Jason Sanders",
      "pos": "K",
-     "pts": 9.2
+     "pts": 9.1
     },
     {
      "name": "Isaiah Likely",
@@ -451,8 +451,8 @@
    "wins": 6,
    "losses": 9,
    "pf": 1568.8,
-   "projPerGame": 88.7,
-   "strength": 99.1,
+   "projPerGame": 88.6,
+   "strength": 99.0,
    "projWins": 6.37,
    "playoff": 0.0,
    "final": 0.0,
@@ -482,12 +482,12 @@
     {
      "name": "Jaylen Waddle",
      "pos": "WR",
-     "pts": 9.3
+     "pts": 9.2
     },
     {
      "name": "Omarion Hampton",
      "pos": "RB",
-     "pts": 9.2
+     "pts": 9.1
     },
     {
      "name": "Trey Smack",
@@ -514,8 +514,8 @@
    "wins": 5,
    "losses": 10,
    "pf": 1707.2,
-   "projPerGame": 117.2,
-   "strength": 115.0,
+   "projPerGame": 116.9,
+   "strength": 114.9,
    "projWins": 5.63,
    "playoff": 0.0,
    "final": 0.0,
@@ -577,8 +577,8 @@
    "wins": 4,
    "losses": 11,
    "pf": 1507.54,
-   "projPerGame": 107.7,
-   "strength": 103.0,
+   "projPerGame": 107.4,
+   "strength": 102.9,
    "projWins": 4.42,
    "playoff": 0.0,
    "final": 0.0,
@@ -588,7 +588,7 @@
     {
      "name": "Jordan Love",
      "pos": "QB",
-     "pts": 21.9
+     "pts": 21.8
     },
     {
      "name": "Cam Skattebo",
@@ -603,7 +603,7 @@
     {
      "name": "T.J. Hockenson",
      "pos": "TE",
-     "pts": 12.7
+     "pts": 12.6
     },
     {
      "name": "Antonio Williams",
@@ -646,20 +646,20 @@
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.472,
-   "homePts": 5.9,
+   "homeWin": 0.5329,
+   "homePts": 11.4,
    "awayPts": 0.0,
-   "homeProj": 124.4,
+   "homeProj": 129.9,
    "awayProj": 127.2
   },
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.3857,
+   "homeWin": 0.3967,
    "homePts": 0.0,
-   "awayPts": 11.0,
+   "awayPts": 10.0,
    "homeProj": 95.9,
-   "awayProj": 106.2
+   "awayProj": 105.2
   },
   {
    "home": 6,
@@ -673,12 +673,12 @@
   {
    "home": 5,
    "away": 12,
-   "homeWin": 0.5801,
+   "homeWin": 0.58,
    "homePts": 4.3,
    "awayPts": 0.0,
    "homeProj": 121.0,
    "awayProj": 113.7
   }
  ],
- "generated": "2026-12-25T02:58+00:00"
+ "generated": "2026-12-25T10:14+00:00"
 }
