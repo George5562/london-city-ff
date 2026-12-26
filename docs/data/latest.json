@@ -14,8 +14,8 @@
    "strength": 137.6,
    "projWins": 12.68,
    "playoff": 1.0,
-   "final": 0.6747,
-   "champ": 0.3669,
+   "final": 0.6746,
+   "champ": 0.3668,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -73,12 +73,12 @@
    "wins": 10,
    "losses": 5,
    "pf": 1943.88,
-   "projPerGame": 144.3,
+   "projPerGame": 144.4,
    "strength": 134.7,
-   "projWins": 10.64,
+   "projWins": 10.63,
    "playoff": 1.0,
-   "final": 0.5329,
-   "champ": 0.2728,
+   "final": 0.5336,
+   "champ": 0.273,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -136,12 +136,12 @@
    "wins": 10,
    "losses": 5,
    "pf": 1899.9,
-   "projPerGame": 141.6,
-   "strength": 131.8,
-   "projWins": 10.36,
+   "projPerGame": 141.7,
+   "strength": 131.9,
+   "projWins": 10.37,
    "playoff": 1.0,
-   "final": 0.4646,
-   "champ": 0.2224,
+   "final": 0.4636,
+   "champ": 0.2223,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -157,7 +157,7 @@
     {
      "name": "Brock Bowers",
      "pos": "TE",
-     "pts": 15.6
+     "pts": 15.7
     },
     {
      "name": "Jonah Coleman",
@@ -203,7 +203,7 @@
    "strength": 131.4,
    "projWins": 9.32,
    "playoff": 0.5191,
-   "final": 0.2316,
+   "final": 0.2319,
    "champ": 0.1128,
    "topSeed": 0.0,
    "lineup": [
@@ -262,11 +262,11 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 89.9,
+   "projPerGame": 90.0,
    "strength": 106.5,
    "projWins": 9.7,
    "playoff": 0.4809,
-   "final": 0.0963,
+   "final": 0.0964,
    "champ": 0.0252,
    "topSeed": 0.0,
    "lineup": [
@@ -453,7 +453,7 @@
    "pf": 1568.8,
    "projPerGame": 88.6,
    "strength": 99.0,
-   "projWins": 6.33,
+   "projWins": 6.34,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -514,9 +514,9 @@
    "wins": 5,
    "losses": 10,
    "pf": 1707.2,
-   "projPerGame": 138.8,
+   "projPerGame": 138.9,
    "strength": 122.5,
-   "projWins": 5.67,
+   "projWins": 5.66,
    "playoff": 0.0,
    "final": 0.0,
    "champ": 0.0,
@@ -637,37 +637,37 @@
   {
    "home": 9,
    "away": 13,
-   "homeWin": 0.6778,
+   "homeWin": 0.6787,
    "homePts": 5.6,
    "awayPts": 15.5,
    "homeProj": 127.8,
-   "awayProj": 112.2
+   "awayProj": 112.1
   },
   {
    "home": 3,
    "away": 2,
-   "homeWin": 0.6418,
+   "homeWin": 0.6331,
    "homePts": 11.4,
    "awayPts": 50.6,
-   "homeProj": 130.7,
-   "awayProj": 119.9
+   "homeProj": 130.8,
+   "awayProj": 120.6
   },
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.7047,
+   "homeWin": 0.7037,
    "homePts": 13.2,
    "awayPts": 30.7,
    "homeProj": 106.7,
-   "awayProj": 88.6
+   "awayProj": 88.7
   },
   {
    "home": 6,
    "away": 11,
-   "homeWin": 0.3342,
+   "homeWin": 0.3355,
    "homePts": 17.9,
    "awayPts": 103.2,
-   "homeProj": 115.1,
+   "homeProj": 115.2,
    "awayProj": 127.4
   },
   {
@@ -680,5 +680,5 @@
    "awayProj": 101.6
   }
  ],
- "generated": "2026-12-26T09:00+00:00"
+ "generated": "2026-12-26T15:38+00:00"
 }
