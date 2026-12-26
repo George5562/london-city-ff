@@ -22420,5 +22420,67 @@
     "after": 0.1881
    }
   ]
+ },
+ {
+  "id": "injury-3915416-2026-12-26T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-26T09:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: DJ Moore is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4385690-2026-12-26T09:00:00Z",
+  "kind": "I",
+  "at": "2026-12-26T09:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Dalton Kincaid is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-379867a1-ae0d-4ba9-883f-29b7e5bbaa5d",
+  "kind": "T",
+  "at": "2026-12-26T09:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Claimed K Chris Boswell off waivers; dropped RB Corey Kiner.",
+  "moves": [
+   {
+    "player": "Chris Boswell",
+    "position": "K",
+    "action": "claim"
+   },
+   {
+    "player": "Corey Kiner",
+    "position": "RB",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1881,
+    "after": 0.2224
+   }
+  ]
  }
 ]

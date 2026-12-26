@@ -77012,6 +77012,223 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-26",
+   "label": "Week 16 \u00b7 09:00 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3669,
+     "playoff": 1.0,
+     "projWins": 12.68
+    },
+    "3": {
+     "champ": 0.2728,
+     "playoff": 1.0,
+     "projWins": 10.64
+    },
+    "2": {
+     "champ": 0.2224,
+     "playoff": 1.0,
+     "projWins": 10.36
+    },
+    "13": {
+     "champ": 0.1128,
+     "playoff": 0.5191,
+     "projWins": 9.32
+    },
+    "1": {
+     "champ": 0.0252,
+     "playoff": 0.4809,
+     "projWins": 9.7
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.3
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.65
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.33
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.67
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.35
+    }
+   },
+   "at": "2026-12-26T09:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0267,
+     "text": "Brandon McManus climbed from 1 to 9 fantasy points, while Seahawks",
+     "facts": [
+      "actual: Seahawks D/ST 8.0 -> 9.0",
+      "actual: Brandon McManus 1.0 -> 9.0"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0343,
+     "text": "Jaxon Smith-Njigba surged to 27.2 fantasy points, while Sabre Raiders added kicker Chris Boswell and dropped Corey Kiner. The scoring update changed the matchup outlook; the roster moves\u2019 impact is unclear.",
+     "facts": [
+      "actual: Jaxon Smith-Njigba 4.7 -> 27.2",
+      "actual: Jason Myers 6.0 -> 10.0",
+      "roster_move: Chris Boswell 0 -> 2",
+      "actual: Rashid Shaheed 2.0 -> 4.0",
+      "roster_move: Corey Kiner 2 -> 0",
+      "Sabre Raiders added Chris Boswell.",
+      "Sabre Raiders dropped Corey Kiner."
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0217,
+     "text": "Blake Corum now has 15.5 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Blake Corum 10.8 -> 15.5",
+      "injury: DJ Moore ACTIVE -> QUESTIONABLE",
+      "injury: Dalton Kincaid ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0055,
+     "text": "Rams D/ST fell from 6.0 to",
+     "facts": [
+      "actual: Rams D/ST 6.0 -> 1.0",
+      "actual: Brandon McManus 1.0 -> 9.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brandon McManus climbed from 1 to 9 fantasy points, while Seahawks",
+      "confidence": "recorded explanation",
+      "delta": -0.0267,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0236,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.25,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba surged to 27.2 fantasy points, while Sabre Raiders added kicker Chris Boswell and dropped Corey Kiner. The scoring update changed the matchup outlook; the roster moves\u2019 impact is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.0343,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba surged to 27.2 fantasy points, while Sabre Raiders added kicker Chris Boswell and dropped Corey Kiner. The scoring update changed the matchup outlook; the roster moves\u2019 impact is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.25,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Blake Corum now has 15.5 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0217,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Blake Corum now has 15.5 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.1005,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Rams D/ST fell from 6.0 to",
+      "confidence": "recorded explanation",
+      "delta": -0.0055,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Rams D/ST fell from 6.0 to",
+      "confidence": "recorded explanation",
+      "delta": -0.1005,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Rams D/ST fell from 6.0 to",
+      "confidence": "recorded explanation",
+      "delta": -0.1,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.1,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
