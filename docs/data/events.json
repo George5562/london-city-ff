@@ -22499,5 +22499,22 @@
     "after": 0.2202
    }
   ]
+ },
+ {
+  "id": "injury-4362238-2026-12-26T23:30:00Z",
+  "kind": "I",
+  "at": "2026-12-26T23:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Chase Brown is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0187,
+    "after": 0.0181
+   }
+  ]
  }
 ]
