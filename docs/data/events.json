@@ -22357,5 +22357,68 @@
     "after": 0.1905
    }
   ]
+ },
+ {
+  "id": "injury-4882093-2026-12-26T02:30:00Z",
+  "kind": "I",
+  "at": "2026-12-26T02:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Bhayshul Tuten is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-31bf3e6e-9395-4009-ac4c-939b585344b4",
+  "kind": "T",
+  "at": "2026-12-26T02:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Added Brian Robinson Jr. (RB).",
+  "moves": [
+   {
+    "player": "Brian Robinson Jr.",
+    "position": "RB",
+    "action": "add"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1905,
+    "after": 0.1881
+   }
+  ]
+ },
+ {
+  "id": "trade-94fceccf-bd69-43fb-b796-5d01013a857e",
+  "kind": "T",
+  "at": "2026-12-26T02:30:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Dropped Chris Boswell.",
+  "moves": [
+   {
+    "player": "Chris Boswell",
+    "position": "K",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1905,
+    "after": 0.1881
+   }
+  ]
  }
 ]
