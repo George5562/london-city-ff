@@ -22482,5 +22482,22 @@
     "after": 0.2224
    }
   ]
+ },
+ {
+  "id": "injury-17372-2026-12-26T20:00:00Z",
+  "kind": "I",
+  "at": "2026-12-26T20:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Chris Boswell is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2223,
+    "after": 0.2202
+   }
+  ]
  }
 ]
