@@ -77493,6 +77493,193 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-27",
+   "label": "Week 16 \u00b7 02:30 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3544,
+     "playoff": 1.0,
+     "projWins": 12.48
+    },
+    "3": {
+     "champ": 0.254,
+     "playoff": 1.0,
+     "projWins": 10.6
+    },
+    "2": {
+     "champ": 0.229,
+     "playoff": 1.0,
+     "projWins": 10.4
+    },
+    "13": {
+     "champ": 0.1495,
+     "playoff": 0.6834,
+     "projWins": 9.52
+    },
+    "1": {
+     "champ": 0.0131,
+     "playoff": 0.3166,
+     "projWins": 9.66
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.34
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.59
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.21
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.79
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.41
+    }
+   },
+   "at": "2026-12-27T02:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0096,
+     "text": "Tee Higgins now has 7.3 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Tee Higgins 0.0 -> 7.3",
+      "actual: Tyler Warren 7.5 -> 21.3"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0189,
+     "text": "Aaron Jones Sr. now has 8 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Aaron Jones Sr. None -> 8.0",
+      "actual: Kirk Cousins None -> 8.94",
+      "actual: Terry McLaurin None -> 0.0",
+      "actual: Colts D/ST 3.0 -> 0.0",
+      "injury: Carson Wentz ACTIVE -> OUT",
+      "injury: Max Brosmer ACTIVE -> OUT",
+      "injury: Jeshaun Jones ACTIVE -> OUT",
+      "injury: Athan Kaliakmanis ACTIVE -> OUT"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0091,
+     "text": "Joe Burrow rose to 21.48 fantasy points and Evan McPherson to 13.0 after the scoring update, strengthening both players\u2019 fantasy performances; the matchup outlook and playoff implications also shifted.",
+     "facts": [
+      "actual: Joe Burrow 11.88 -> 21.48",
+      "actual: Evan McPherson 11.0 -> 13.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Tee Higgins now has 7.3 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0096,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Tee Higgins now has 7.3 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.11,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Aaron Jones Sr. now has 8 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0189,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0052,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Joe Burrow rose to 21.48 fantasy points and Evan McPherson to 13.0 after the scoring update, strengthening both players\u2019 fantasy performances; the matchup outlook and playoff implications also shifted.",
+      "confidence": "recorded explanation",
+      "delta": 0.0091,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Joe Burrow rose to 21.48 fantasy points and Evan McPherson to 13.0 after the scoring update, strengthening both players\u2019 fantasy performances; the matchup outlook and playoff implications also shifted.",
+      "confidence": "recorded explanation",
+      "delta": 0.0624,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Joe Burrow rose to 21.48 fantasy points and Evan McPherson to 13.0 after the scoring update, strengthening both players\u2019 fantasy performances; the matchup outlook and playoff implications also shifted.",
+      "confidence": "recorded explanation",
+      "delta": 0.11,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.005,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.0624,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
