@@ -22567,5 +22567,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4832800-2026-12-27T21:00:00Z",
+  "kind": "I",
+  "at": "2026-12-27T21:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]

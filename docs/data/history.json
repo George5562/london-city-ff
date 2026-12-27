@@ -77867,6 +77867,279 @@
    },
    "at": "2026-12-27T16:30:00Z",
    "explanations": {}
+  },
+  {
+   "date": "2026-12-27",
+   "label": "Week 16 \u00b7 21:00 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3169,
+     "playoff": 1.0,
+     "projWins": 12.28
+    },
+    "2": {
+     "champ": 0.2537,
+     "playoff": 1.0,
+     "projWins": 10.85
+    },
+    "3": {
+     "champ": 0.2475,
+     "playoff": 1.0,
+     "projWins": 10.15
+    },
+    "13": {
+     "champ": 0.1747,
+     "playoff": 0.8219,
+     "projWins": 9.72
+    },
+    "1": {
+     "champ": 0.0073,
+     "playoff": 0.1781,
+     "projWins": 9.65
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.35
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.79
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.0
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.0
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.21
+    }
+   },
+   "at": "2026-12-27T21:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0355,
+     "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.5939 to 15.3557 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Amon-Ra St. Brown 18.59394856 -> 15.35574627",
+      "projection: Chris Olave 15.44877886 -> 15.44851766",
+      "actual: Chris Olave None -> 16.9",
+      "actual: Zay Flowers None -> 9.0",
+      "projection: C.J. Stroud 17.3787043 -> 17.37870294",
+      "actual: Cam Ward None -> 0.16",
+      "actual: Buccaneers D/ST None -> 12.0",
+      "actual: Cameron Dicker None -> 9.0"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0166,
+     "text": "Jahmyr Gibbs\u2019s projection edged up to 26.5 fantasy points as Tetairoa McMillan posted 21.7 and Ashton Jeanty scored 5.3. The score update\u2019s link to the fantasy-team odds move is unclear.",
+     "facts": [
+      "projection: Jahmyr Gibbs 26.48325179 -> 26.51288442",
+      "projection: Ashton Jeanty 18.97554986 -> 18.97552984",
+      "actual: Ashton Jeanty None -> 5.3",
+      "projection: Tetairoa McMillan 14.54142925 -> 13.7054044",
+      "actual: Tetairoa McMillan None -> 21.7",
+      "actual: Tony Pollard None -> 0.0",
+      "projection: Harold Fannin Jr. 11.65050578 -> 11.65352626",
+      "actual: Harold Fannin Jr. None -> 10.9"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0253,
+     "text": "Bijan Robinson now has 0 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Bijan Robinson None -> 0.0",
+      "projection: Chuba Hubbard 19.49338299 -> 18.90795062",
+      "actual: Chuba Hubbard None -> 17.7",
+      "projection: Derrick Henry 15.37756237 -> 15.37971968",
+      "actual: Derrick Henry None -> 0.3",
+      "projection: Zay Flowers 13.9784544 -> 13.98487704",
+      "actual: Zay Flowers None -> 9.0",
+      "actual: Drake London None -> 0.0"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0074,
+     "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 19.1969 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Brock Purdy 19.19689548 -> 19.19689898",
+      "projection: Sam LaPorta 9.83030099 -> 9.83244948",
+      "projection: Jameson Williams 13.10066221 -> 14.43967593",
+      "actual: Carnell Tate None -> 0.0",
+      "projection: Quinshon Judkins 12.22715192 -> 12.22801495",
+      "actual: Quinshon Judkins None -> 5.0",
+      "projection: Jacory Croskey-Merritt 9.83202087 -> 9.83204103",
+      "injury: Denzel Boston ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.5939 to 15.3557 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0355,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.5939 to 15.3557 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.2,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0344,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.48,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs\u2019s projection edged up to 26.5 fantasy points as Tetairoa McMillan posted 21.7 and Ashton Jeanty scored 5.3. The score update\u2019s link to the fantasy-team odds move is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.0166,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs\u2019s projection edged up to 26.5 fantasy points as Tetairoa McMillan posted 21.7 and Ashton Jeanty scored 5.3. The score update\u2019s link to the fantasy-team odds move is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.48,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Bijan Robinson now has 0 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0253,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Bijan Robinson now has 0 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.1398,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Bijan Robinson now has 0 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.2,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 19.1969 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0074,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 19.1969 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.1399,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.33,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.21,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.21,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.33,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
