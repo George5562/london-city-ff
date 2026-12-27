@@ -77680,6 +77680,133 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-27",
+   "label": "Week 16 \u00b7 10:00 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3524,
+     "playoff": 1.0,
+     "projWins": 12.48
+    },
+    "3": {
+     "champ": 0.2641,
+     "playoff": 1.0,
+     "projWins": 10.63
+    },
+    "2": {
+     "champ": 0.2193,
+     "playoff": 1.0,
+     "projWins": 10.37
+    },
+    "13": {
+     "champ": 0.1494,
+     "playoff": 0.6821,
+     "projWins": 9.52
+    },
+    "1": {
+     "champ": 0.0147,
+     "playoff": 0.3179,
+     "projWins": 9.67
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.33
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.46
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.21
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.79
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.54
+    }
+   },
+   "at": "2026-12-27T10:00:00Z",
+   "changes": {
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0101,
+     "text": "Aaron Jones Sr. rose to 12.5 fantasy points and Kirk Cousins to 13.34 for their fantasy teams, updating the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Aaron Jones Sr. 8.0 -> 12.5",
+      "actual: Kirk Cousins 8.94 -> 13.34"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0097,
+     "text": "Vikings D/ST now has 7 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Vikings D/ST 10.0 -> 7.0",
+      "actual: Riley Patterson 2.0 -> 4.0"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Aaron Jones Sr. rose to 12.5 fantasy points and Kirk Cousins to 13.34 for their fantasy teams, updating the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0101,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Vikings D/ST now has 7 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0097,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.13,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.13,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
