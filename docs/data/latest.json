@@ -10,7 +10,7 @@
    "wins": 12,
    "losses": 3,
    "pf": 2111.92,
-   "projPerGame": 133.8,
+   "projPerGame": 133.9,
    "strength": 138.4,
    "projWins": 12.48,
    "playoff": 1.0,
@@ -41,7 +41,7 @@
     {
      "name": "Cam Ward",
      "pos": "QB",
-     "pts": 14.8
+     "pts": 14.9
     },
     {
      "name": "Chris Olave",
@@ -61,7 +61,7 @@
     {
      "name": "Josh Jacobs",
      "pos": "FLEX",
-     "pts": 13.4
+     "pts": 13.5
     }
    ]
   },
@@ -73,8 +73,8 @@
    "wins": 10,
    "losses": 5,
    "pf": 1943.88,
-   "projPerGame": 142.1,
-   "strength": 133.9,
+   "projPerGame": 142.3,
+   "strength": 134.0,
    "projWins": 10.63,
    "playoff": 1.0,
    "final": 0.5251,
@@ -136,8 +136,8 @@
    "wins": 10,
    "losses": 5,
    "pf": 1899.9,
-   "projPerGame": 138.6,
-   "strength": 130.8,
+   "projPerGame": 138.8,
+   "strength": 130.9,
    "projWins": 10.37,
    "playoff": 1.0,
    "final": 0.461,
@@ -199,8 +199,8 @@
    "wins": 9,
    "losses": 6,
    "pf": 1876.0,
-   "projPerGame": 144.1,
-   "strength": 131.7,
+   "projPerGame": 144.3,
+   "strength": 131.8,
    "projWins": 9.52,
    "playoff": 0.6821,
    "final": 0.3051,
@@ -220,7 +220,7 @@
     {
      "name": "Joe Burrow",
      "pos": "QB",
-     "pts": 20.5
+     "pts": 20.6
     },
     {
      "name": "Chuba Hubbard",
@@ -250,7 +250,7 @@
     {
      "name": "Derrick Henry",
      "pos": "FLEX",
-     "pts": 11.3
+     "pts": 11.4
     }
    ]
   },
@@ -262,10 +262,10 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 88.8,
+   "projPerGame": 88.9,
    "strength": 106.1,
    "projWins": 9.67,
-   "playoff": 0.3179,
+   "playoff": 0.318,
    "final": 0.0634,
    "champ": 0.0147,
    "topSeed": 0.0,
@@ -288,7 +288,7 @@
     {
      "name": "Jameson Williams",
      "pos": "WR",
-     "pts": 11.0
+     "pts": 11.1
     },
     {
      "name": "Andre Szmyt",
@@ -313,7 +313,7 @@
     {
      "name": "Javonte Williams",
      "pos": "FLEX",
-     "pts": 10.3
+     "pts": 10.4
     }
    ]
   },
@@ -325,8 +325,8 @@
    "wins": 6,
    "losses": 9,
    "pf": 1726.92,
-   "projPerGame": 100.7,
-   "strength": 110.1,
+   "projPerGame": 100.8,
+   "strength": 110.2,
    "projWins": 6.33,
    "playoff": 0.0,
    "final": 0.0,
@@ -341,7 +341,7 @@
     {
      "name": "Christian Watson",
      "pos": "WR",
-     "pts": 15.5
+     "pts": 15.6
     },
     {
      "name": "Kyren Williams",
@@ -366,7 +366,7 @@
     {
      "name": "Will Reichard",
      "pos": "K",
-     "pts": 7.6
+     "pts": 7.7
     },
     {
      "name": "Rico Dowdle",
@@ -388,8 +388,8 @@
    "wins": 4,
    "losses": 11,
    "pf": 1565.04,
-   "projPerGame": 105.7,
-   "strength": 104.8,
+   "projPerGame": 104.2,
+   "strength": 104.3,
    "projWins": 4.46,
    "playoff": 0.0,
    "final": 0.0,
@@ -439,7 +439,7 @@
     {
      "name": "Kyle Monangai",
      "pos": "FLEX",
-     "pts": 11.4
+     "pts": 9.7
     }
    ]
   },
@@ -451,8 +451,8 @@
    "wins": 6,
    "losses": 9,
    "pf": 1568.8,
-   "projPerGame": 92.7,
-   "strength": 100.4,
+   "projPerGame": 92.8,
+   "strength": 100.5,
    "projWins": 6.21,
    "playoff": 0.0,
    "final": 0.0,
@@ -514,8 +514,8 @@
    "wins": 5,
    "losses": 10,
    "pf": 1707.2,
-   "projPerGame": 133.9,
-   "strength": 120.8,
+   "projPerGame": 134.1,
+   "strength": 120.9,
    "projWins": 5.79,
    "playoff": 0.0,
    "final": 0.0,
@@ -560,7 +560,7 @@
     {
      "name": "Broncos D/ST",
      "pos": "D/ST",
-     "pts": 6.6
+     "pts": 6.7
     },
     {
      "name": "George Pickens",
@@ -577,8 +577,8 @@
    "wins": 4,
    "losses": 11,
    "pf": 1507.54,
-   "projPerGame": 111.2,
-   "strength": 104.2,
+   "projPerGame": 111.4,
+   "strength": 104.3,
    "projWins": 4.54,
    "playoff": 0.0,
    "final": 0.0,
@@ -598,7 +598,7 @@
     {
      "name": "Cam Skattebo",
      "pos": "RB",
-     "pts": 13.5
+     "pts": 13.6
     },
     {
      "name": "Rhamondre Stevenson",
@@ -655,7 +655,7 @@
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.6673,
+   "homeWin": 0.6675,
    "homePts": 13.2,
    "awayPts": 50.7,
    "homeProj": 91.6,
@@ -664,7 +664,7 @@
   {
    "home": 6,
    "away": 11,
-   "homeWin": 0.21,
+   "homeWin": 0.2099,
    "homePts": 43.1,
    "awayPts": 103.2,
    "homeProj": 107.6,
@@ -673,12 +673,12 @@
   {
    "home": 5,
    "away": 12,
-   "homeWin": 0.4554,
+   "homeWin": 0.4557,
    "homePts": 25.5,
    "awayPts": 33.6,
    "homeProj": 107.4,
    "awayProj": 110.7
   }
  ],
- "generated": "2026-12-27T10:02+00:00"
+ "generated": "2026-12-27T16:54+00:00"
 }

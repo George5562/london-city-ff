@@ -22516,5 +22516,56 @@
     "after": 0.0181
    }
   ]
+ },
+ {
+  "id": "injury-4569173-2026-12-27T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-27T16:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Rhamondre Stevenson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4608686-2026-12-27T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-27T16:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Kyle Monangai is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4695883-2026-12-27T16:30:00Z",
+  "kind": "I",
+  "at": "2026-12-27T16:30:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Jalen Coker is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
