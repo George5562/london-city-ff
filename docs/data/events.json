@@ -22601,5 +22601,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4241389-2026-12-28T08:30:00Z",
+  "kind": "I",
+  "at": "2026-12-28T08:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: CeeDee Lamb is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.318,
+    "after": 0.3051
+   }
+  ]
+ },
+ {
+  "id": "injury-4879194-2026-12-28T08:30:00Z",
+  "kind": "I",
+  "at": "2026-12-28T08:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Josh Cameron is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
