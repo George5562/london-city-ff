@@ -78140,6 +78140,245 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-28",
+   "label": "Week 16 \u00b7 01:30 UTC",
+   "week": 16,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.318,
+     "playoff": 1.0,
+     "projWins": 12.0
+    },
+    "3": {
+     "champ": 0.2725,
+     "playoff": 1.0,
+     "projWins": 10.19
+    },
+    "2": {
+     "champ": 0.2256,
+     "playoff": 1.0,
+     "projWins": 10.81
+    },
+    "13": {
+     "champ": 0.1839,
+     "playoff": 0.999,
+     "projWins": 10.0
+    },
+    "1": {
+     "champ": 0.0,
+     "playoff": 0.001,
+     "projWins": 9.42
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.58
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.47
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.0
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.0
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.53
+    }
+   },
+   "at": "2026-12-28T01:30:00Z",
+   "changes": {
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.025,
+     "text": "Ashton Jeanty now has 25.7 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Ashton Jeanty 5.3 -> 25.7",
+      "actual: Tony Pollard 0.0 -> 20.5",
+      "actual: Trevor Lawrence None -> 0.96",
+      "injury: Denzel Boston QUESTIONABLE -> ACTIVE",
+      "injury: Travis Hunter QUESTIONABLE -> OUT",
+      "injury: Mike Washington Jr. ACTIVE -> QUESTIONABLE",
+      "actual: Cyrus Allen None -> 3.0",
+      "injury: Ian Thomas ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0281,
+     "text": "Brock Bowers now has 19 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Brock Bowers 2.4 -> 19.0",
+      "injury: Mike Washington Jr. ACTIVE -> QUESTIONABLE",
+      "injury: Ian Thomas ACTIVE -> QUESTIONABLE"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0092,
+     "text": "Derrick Henry now has 0.4 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Derrick Henry 0.3 -> 0.4",
+      "actual: Zay Flowers 9.0 -> 10.9",
+      "actual: Cam Little None -> 1.0",
+      "injury: Travis Hunter QUESTIONABLE -> OUT",
+      "actual: Raiders D/ST 10.0 -> 13.0"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0073,
+     "text": "Brock Purdy now has 2.64 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+     "facts": [
+      "actual: Brock Purdy None -> 2.64",
+      "actual: Javonte Williams None -> 0.0",
+      "actual: Cam Little None -> 1.0",
+      "injury: Denzel Boston QUESTIONABLE -> ACTIVE",
+      "actual: Chiefs D/ST None -> 14.0",
+      "actual: J.K. Dobbins None -> 0.5",
+      "actual: Kaelon Black None -> 1.0",
+      "injury: Travis Hunter QUESTIONABLE -> OUT"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.28,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Ashton Jeanty now has 25.7 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.025,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Bowers now has 19 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0281,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Derrick Henry now has 0.4 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.0092,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Derrick Henry now has 0.4 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.1771,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Derrick Henry now has 0.4 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": 0.28,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Purdy now has 2.64 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.0073,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Brock Purdy now has 2.64 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.1771,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Brock Purdy now has 2.64 fantasy points; scoring on the field updates the matchup outlook and playoff race.",
+      "confidence": "recorded explanation",
+      "delta": -0.23,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.23,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.32,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.32,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
