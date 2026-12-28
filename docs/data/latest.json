@@ -10,12 +10,12 @@
    "wins": 12,
    "losses": 3,
    "pf": 2111.92,
-   "projPerGame": 133.3,
+   "projPerGame": 133.4,
    "strength": 138.2,
    "projWins": 12.0,
    "playoff": 1.0,
-   "final": 0.5628,
-   "champ": 0.3051,
+   "final": 0.5627,
+   "champ": 0.305,
    "topSeed": 1.0,
    "lineup": [
     {
@@ -73,11 +73,11 @@
    "wins": 10,
    "losses": 5,
    "pf": 1943.88,
-   "projPerGame": 147.3,
+   "projPerGame": 147.4,
    "strength": 135.8,
    "projWins": 10.61,
    "playoff": 1.0,
-   "final": 0.5283,
+   "final": 0.5281,
    "champ": 0.2621,
    "topSeed": 0.0,
    "lineup": [
@@ -136,11 +136,11 @@
    "wins": 10,
    "losses": 5,
    "pf": 1899.9,
-   "projPerGame": 146.4,
-   "strength": 133.5,
+   "projPerGame": 146.5,
+   "strength": 133.6,
    "projWins": 10.39,
    "playoff": 1.0,
-   "final": 0.4717,
+   "final": 0.4719,
    "champ": 0.2276,
    "topSeed": 0.0,
    "lineup": [
@@ -162,7 +162,7 @@
     {
      "name": "Garrett Wilson",
      "pos": "WR",
-     "pts": 19.6
+     "pts": 19.7
     },
     {
      "name": "Brock Bowers",
@@ -203,8 +203,8 @@
    "strength": 131.5,
    "projWins": 10.0,
    "playoff": 0.9999,
-   "final": 0.4372,
-   "champ": 0.2051,
+   "final": 0.4373,
+   "champ": 0.2053,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -220,7 +220,7 @@
     {
      "name": "Blake Corum",
      "pos": "RB",
-     "pts": 18.3
+     "pts": 18.4
     },
     {
      "name": "Joe Burrow",
@@ -230,12 +230,12 @@
     {
      "name": "Cam Little",
      "pos": "K",
-     "pts": 13.8
+     "pts": 13.9
     },
     {
      "name": "Malik Nabers",
      "pos": "WR",
-     "pts": 13.8
+     "pts": 13.7
     },
     {
      "name": "Saints D/ST",
@@ -262,8 +262,8 @@
    "wins": 9,
    "losses": 6,
    "pf": 1729.88,
-   "projPerGame": 82.1,
-   "strength": 103.8,
+   "projPerGame": 81.7,
+   "strength": 103.6,
    "projWins": 9.59,
    "playoff": 0.0001,
    "final": 0.0,
@@ -298,7 +298,7 @@
     {
      "name": "Andre Szmyt",
      "pos": "K",
-     "pts": 7.8
+     "pts": 7.9
     },
     {
      "name": "Sam LaPorta",
@@ -313,7 +313,7 @@
     {
      "name": "Javonte Williams",
      "pos": "FLEX",
-     "pts": 9.2
+     "pts": 8.7
     }
    ]
   },
@@ -325,7 +325,7 @@
    "wins": 6,
    "losses": 9,
    "pf": 1726.92,
-   "projPerGame": 104.4,
+   "projPerGame": 104.5,
    "strength": 111.4,
    "projWins": 6.41,
    "playoff": 0.0,
@@ -336,7 +336,7 @@
     {
      "name": "Ja'Marr Chase",
      "pos": "WR",
-     "pts": 19.8
+     "pts": 19.7
     },
     {
      "name": "Christian Watson",
@@ -346,7 +346,7 @@
     {
      "name": "Kyren Williams",
      "pos": "RB",
-     "pts": 11.4
+     "pts": 11.5
     },
     {
      "name": "Patrick Mahomes",
@@ -388,8 +388,8 @@
    "wins": 4,
    "losses": 11,
    "pf": 1565.04,
-   "projPerGame": 96.4,
-   "strength": 101.6,
+   "projPerGame": 96.0,
+   "strength": 101.4,
    "projWins": 4.55,
    "playoff": 0.0,
    "final": 0.0,
@@ -414,7 +414,7 @@
     {
      "name": "Bhayshul Tuten",
      "pos": "RB",
-     "pts": 12.7
+     "pts": 12.4
     },
     {
      "name": "Jason Sanders",
@@ -434,7 +434,7 @@
     {
      "name": "Bills D/ST",
      "pos": "D/ST",
-     "pts": 1.0
+     "pts": 0.9
     },
     {
      "name": "Rashee Rice",
@@ -514,8 +514,8 @@
    "wins": 5,
    "losses": 10,
    "pf": 1707.2,
-   "projPerGame": 129.6,
-   "strength": 119.3,
+   "projPerGame": 129.9,
+   "strength": 119.4,
    "projWins": 6.0,
    "playoff": 0.0,
    "final": 0.0,
@@ -530,7 +530,7 @@
     {
      "name": "George Pickens",
      "pos": "WR",
-     "pts": 20.7
+     "pts": 20.9
     },
     {
      "name": "DJ Moore",
@@ -545,7 +545,7 @@
     {
      "name": "Emanuel Wilson",
      "pos": "RB",
-     "pts": 11.5
+     "pts": 11.7
     },
     {
      "name": "Dalton Kincaid",
@@ -655,7 +655,7 @@
   {
    "home": 1,
    "away": 4,
-   "homeWin": 0.5888,
+   "homeWin": 0.5886,
    "homePts": 48.3,
    "awayPts": 69.2,
    "homeProj": 72.5,
@@ -673,12 +673,12 @@
   {
    "home": 5,
    "away": 12,
-   "homeWin": 0.553,
+   "homeWin": 0.5528,
    "homePts": 56.7,
    "awayPts": 86.2,
    "homeProj": 88.1,
    "awayProj": 86.2
   }
  ],
- "generated": "2026-12-28T08:49+00:00"
+ "generated": "2026-12-28T19:57+00:00"
 }
