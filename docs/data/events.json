@@ -22669,5 +22669,22 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-29T10:30:00Z",
+  "kind": "I",
+  "at": "2026-12-29T10:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2817,
+    "after": 0.2636
+   }
+  ]
  }
 ]

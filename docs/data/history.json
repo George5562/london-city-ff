@@ -78760,6 +78760,323 @@
      }
     }
    }
+  },
+  {
+   "date": "2026-12-29",
+   "label": "Week 17 \u00b7 10:30 UTC",
+   "week": 17,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3573,
+     "playoff": 1.0,
+     "projWins": 12.56
+    },
+    "3": {
+     "champ": 0.2636,
+     "playoff": 1.0,
+     "projWins": 11.53
+    },
+    "2": {
+     "champ": 0.2082,
+     "playoff": 0.901,
+     "projWins": 10.44
+    },
+    "13": {
+     "champ": 0.1534,
+     "playoff": 0.816,
+     "projWins": 10.47
+    },
+    "1": {
+     "champ": 0.0176,
+     "playoff": 0.283,
+     "projWins": 10.35
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.56
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.44
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.53
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.65
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.47
+    }
+   },
+   "at": "2026-12-29T10:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0562,
+     "text": "A score update",
+     "facts": [
+      "injury: Jahmyr Gibbs ACTIVE -> QUESTIONABLE",
+      "projection: CeeDee Lamb 19.61085541 -> 19.6497012",
+      "actual: CeeDee Lamb 11.2 -> None",
+      "projection: Kenneth Walker III 19.52254103 -> 21.21434022",
+      "actual: Kenneth Walker III 17.1 -> None",
+      "projection: Amon-Ra St. Brown 15.35574627 -> 18.2716959",
+      "actual: Amon-Ra St. Brown 10.0 -> None",
+      "projection: Chris Olave 15.44851766 -> 14.71941965"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0181,
+     "text": "Jahmyr Gibbs was downgraded from active to questionable, with his projection falling to 24.6 fantasy points. That makes him a riskier start for his fantasy team; the odds move\u2019s broader cause is unclear.",
+     "facts": [
+      "injury: Jahmyr Gibbs ACTIVE -> QUESTIONABLE",
+      "projection: Jahmyr Gibbs 26.51288442 -> 24.64516374",
+      "actual: Jahmyr Gibbs 20.7 -> None",
+      "projection: Ashton Jeanty 18.97552984 -> 19.37741997",
+      "actual: Ashton Jeanty 25.7 -> None",
+      "projection: Tetairoa McMillan 13.7054044 -> 14.95044619",
+      "actual: Tetairoa McMillan 21.7 -> None",
+      "projection: Tony Pollard 22.07852373 -> 16.0461501"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0116,
+     "text": "Jaxon Smith-Njigba\u2019s projection rose to 21.4 fantasy points, while Jonah Coleman\u2019s fell to 12.6. The update supports more expected production from Jaxon Smith-Njigba, but its link to the fantasy team\u2019s odds is unclear.",
+     "facts": [
+      "projection: Jaxon Smith-Njigba 19.95092383 -> 21.39549224",
+      "actual: Jaxon Smith-Njigba 27.2 -> None",
+      "projection: Brock Bowers 17.36965792 -> 16.74379136",
+      "actual: Brock Bowers 19.0 -> None",
+      "projection: Garrett Wilson 12.52545147 -> 12.80546028",
+      "actual: Garrett Wilson 25.6 -> None",
+      "projection: Jonah Coleman 14.77670341 -> 12.58977571",
+      "actual: Jonah Coleman 8.2 -> None"
+     ],
+     "showTooltip": true
+    },
+    "13": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0441,
+     "text": "Bijan Robinson\u2019s projection rose to 18.2 fantasy points, while Joe Burrow\u2019s increased modestly. Bijan\u2019s update supports a stronger outlook for Team Bijan; the connection to the overall score change is unclear.",
+     "facts": [
+      "projection: Bijan Robinson 0.0 -> 18.1615379",
+      "actual: Bijan Robinson 0.0 -> None",
+      "projection: Joe Burrow 19.24905414 -> 20.46834585",
+      "actual: Joe Burrow 21.48 -> None",
+      "projection: Chuba Hubbard 18.90795062 -> 18.97732164",
+      "actual: Chuba Hubbard 17.7 -> None",
+      "projection: Malik Nabers 14.97082458 -> 16.26359743",
+      "actual: Malik Nabers 5.5 -> None"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "score_update",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0176,
+     "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 21.9072 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "injury: Jahmyr Gibbs ACTIVE -> QUESTIONABLE",
+      "projection: Brock Purdy 19.19689898 -> 21.90717046",
+      "actual: Brock Purdy 2.64 -> None",
+      "projection: Javonte Williams 16.35248448 -> 17.13285653",
+      "actual: Javonte Williams 5.9 -> None",
+      "projection: Chase Brown 0.0 -> 13.04249859",
+      "actual: Chase Brown 0.0 -> None",
+      "projection: Sam LaPorta 9.83244948 -> 9.64546881"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "score_update",
+      "text": "A score update",
+      "confidence": "recorded explanation",
+      "delta": 0.0562,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "A score update",
+      "confidence": "recorded explanation",
+      "delta": 0.56,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs was downgraded from active to questionable, with his projection falling to 24.6 fantasy points. That makes him a riskier start for his fantasy team; the odds move\u2019s broader cause is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.0181,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jahmyr Gibbs was downgraded from active to questionable, with his projection falling to 24.6 fantasy points. That makes him a riskier start for his fantasy team; the odds move\u2019s broader cause is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 1.53,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s projection rose to 21.4 fantasy points, while Jonah Coleman\u2019s fell to 12.6. The update supports more expected production from Jaxon Smith-Njigba, but its link to the fantasy team\u2019s odds is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.0116,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s projection rose to 21.4 fantasy points, while Jonah Coleman\u2019s fell to 12.6. The update supports more expected production from Jaxon Smith-Njigba, but its link to the fantasy team\u2019s odds is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.099,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Jaxon Smith-Njigba\u2019s projection rose to 21.4 fantasy points, while Jonah Coleman\u2019s fell to 12.6. The update supports more expected production from Jaxon Smith-Njigba, but its link to the fantasy team\u2019s odds is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.56,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s projection rose to 18.2 fantasy points, while Joe Burrow\u2019s increased modestly. Bijan\u2019s update supports a stronger outlook for Team Bijan; the connection to the overall score change is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.0441,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s projection rose to 18.2 fantasy points, while Joe Burrow\u2019s increased modestly. Bijan\u2019s update supports a stronger outlook for Team Bijan; the connection to the overall score change is unclear.",
+      "confidence": "recorded explanation",
+      "delta": -0.184,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Bijan Robinson\u2019s projection rose to 18.2 fantasy points, while Joe Burrow\u2019s increased modestly. Bijan\u2019s update supports a stronger outlook for Team Bijan; the connection to the overall score change is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.47,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 21.9072 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0176,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 21.9072 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.283,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "score_update",
+      "text": "Brock Purdy\u2019s forecast moved from 19.1969 to 21.9072 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 1.35,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "4": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.44,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "5": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 1.44,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "6": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.53,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.65,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "12": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.53,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
