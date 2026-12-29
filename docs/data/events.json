@@ -22635,5 +22635,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4374302-2026-12-29T02:30:00Z",
+  "kind": "I",
+  "at": "2026-12-29T02:30:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Amon-Ra St. Brown is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.305,
+    "after": 0.3011
+   }
+  ]
+ },
+ {
+  "id": "injury-4362238-2026-12-29T02:30:00Z",
+  "kind": "I",
+  "at": "2026-12-29T02:30:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Chase Brown is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
