@@ -10,18 +10,18 @@
    "wins": 12,
    "losses": 4,
    "pf": 2206.62,
-   "projPerGame": 133.7,
+   "projPerGame": 133.6,
    "strength": 136.5,
-   "projWins": 12.56,
+   "projWins": 12.57,
    "playoff": 1.0,
-   "final": 0.6318,
-   "champ": 0.3572,
-   "topSeed": 0.9998,
+   "final": 0.629,
+   "champ": 0.358,
+   "topSeed": 0.9994,
    "lineup": [
     {
      "name": "D'Andre Swift",
      "pos": "RB",
-     "pts": 19.6
+     "pts": 19.5
     },
     {
      "name": "Kenneth Walker III",
@@ -73,18 +73,18 @@
    "wins": 11,
    "losses": 5,
    "pf": 2082.12,
-   "projPerGame": 133.7,
+   "projPerGame": 133.6,
    "strength": 131.3,
-   "projWins": 11.54,
+   "projWins": 11.53,
    "playoff": 1.0,
-   "final": 0.542,
-   "champ": 0.2632,
-   "topSeed": 0.0003,
+   "final": 0.5466,
+   "champ": 0.268,
+   "topSeed": 0.0006,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
      "pos": "RB",
-     "pts": 22.8
+     "pts": 22.7
     },
     {
      "name": "Ashton Jeanty",
@@ -136,12 +136,12 @@
    "wins": 10,
    "losses": 6,
    "pf": 2037.28,
-   "projPerGame": 134.8,
+   "projPerGame": 134.7,
    "strength": 129.8,
-   "projWins": 10.44,
-   "playoff": 0.9017,
-   "final": 0.4207,
-   "champ": 0.2081,
+   "projWins": 10.43,
+   "playoff": 0.8998,
+   "final": 0.4143,
+   "champ": 0.2056,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -162,12 +162,12 @@
     {
      "name": "Brock Bowers",
      "pos": "TE",
-     "pts": 16.7
+     "pts": 16.8
     },
     {
      "name": "Bryce Young",
      "pos": "QB",
-     "pts": 13.5
+     "pts": 13.4
     },
     {
      "name": "Jason Myers",
@@ -201,10 +201,10 @@
    "pf": 1990.78,
    "projPerGame": 129.3,
    "strength": 126.0,
-   "projWins": 10.46,
-   "playoff": 0.8153,
-   "final": 0.3397,
-   "champ": 0.1539,
+   "projWins": 10.47,
+   "playoff": 0.819,
+   "final": 0.3443,
+   "champ": 0.1516,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -265,9 +265,9 @@
    "projPerGame": 92.2,
    "strength": 105.7,
    "projWins": 10.35,
-   "playoff": 0.2831,
+   "playoff": 0.2812,
    "final": 0.0658,
-   "champ": 0.0176,
+   "champ": 0.0167,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -283,7 +283,7 @@
     {
      "name": "RJ Harvey",
      "pos": "RB",
-     "pts": 12.5
+     "pts": 12.4
     },
     {
      "name": "Chiefs D/ST",
@@ -361,7 +361,7 @@
     {
      "name": "Texans D/ST",
      "pos": "D/ST",
-     "pts": 8.2
+     "pts": 8.3
     },
     {
      "name": "George Kittle",
@@ -388,8 +388,8 @@
    "wins": 5,
    "losses": 11,
    "pf": 1657.34,
-   "projPerGame": 106.2,
-   "strength": 104.5,
+   "projPerGame": 106.1,
+   "strength": 104.4,
    "projWins": 5.44,
    "playoff": 0.0,
    "final": 0.0,
@@ -399,7 +399,7 @@
     {
      "name": "Isaiah Likely",
      "pos": "TE",
-     "pts": 19.0
+     "pts": 19.2
     },
     {
      "name": "Rashee Rice",
@@ -409,17 +409,17 @@
     {
      "name": "Jared Goff",
      "pos": "QB",
-     "pts": 12.9
+     "pts": 12.8
     },
     {
      "name": "Justin Jefferson",
      "pos": "WR",
-     "pts": 12.6
+     "pts": 12.7
     },
     {
      "name": "Christian McCaffrey",
      "pos": "RB",
-     "pts": 12.2
+     "pts": 12.0
     },
     {
      "name": "Bhayshul Tuten",
@@ -451,8 +451,8 @@
    "wins": 6,
    "losses": 10,
    "pf": 1653.94,
-   "projPerGame": 111.3,
-   "strength": 106.0,
+   "projPerGame": 111.6,
+   "strength": 106.1,
    "projWins": 6.53,
    "playoff": 0.0,
    "final": 0.0,
@@ -472,7 +472,7 @@
     {
      "name": "Ollie Gordon II",
      "pos": "RB",
-     "pts": 13.8
+     "pts": 14.1
     },
     {
      "name": "Jonathan Taylor",
@@ -577,7 +577,7 @@
    "wins": 4,
    "losses": 12,
    "pf": 1593.74,
-   "projPerGame": 106.3,
+   "projPerGame": 106.1,
    "strength": 101.8,
    "projWins": 4.47,
    "playoff": 0.0,
@@ -637,28 +637,28 @@
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.5353
+   "homeWin": 0.5282
   },
   {
    "home": 9,
    "away": 2,
-   "homeWin": 0.5637
+   "homeWin": 0.5664
   },
   {
    "home": 1,
    "away": 11,
-   "homeWin": 0.354
+   "homeWin": 0.3528
   },
   {
    "home": 4,
    "away": 5,
-   "homeWin": 0.5556
+   "homeWin": 0.5576
   },
   {
    "home": 6,
    "away": 12,
-   "homeWin": 0.5297
+   "homeWin": 0.5256
   }
  ],
- "generated": "2026-12-29T18:43+00:00"
+ "generated": "2026-12-30T00:23+00:00"
 }

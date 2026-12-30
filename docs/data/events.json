@@ -22788,5 +22788,39 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-2976212-2026-12-30T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-30T00:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Stefon Diggs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4608686-2026-12-30T00:00:00Z",
+  "kind": "I",
+  "at": "2026-12-30T00:00:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Kyle Monangai is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
