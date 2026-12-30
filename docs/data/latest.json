@@ -14,8 +14,8 @@
    "strength": 136.5,
    "projWins": 12.57,
    "playoff": 1.0,
-   "final": 0.629,
-   "champ": 0.358,
+   "final": 0.6289,
+   "champ": 0.3579,
    "topSeed": 0.9994,
    "lineup": [
     {
@@ -77,8 +77,8 @@
    "strength": 131.3,
    "projWins": 11.53,
    "playoff": 1.0,
-   "final": 0.5466,
-   "champ": 0.268,
+   "final": 0.5461,
+   "champ": 0.2676,
    "topSeed": 0.0006,
    "lineup": [
     {
@@ -136,12 +136,12 @@
    "wins": 10,
    "losses": 6,
    "pf": 2037.28,
-   "projPerGame": 134.7,
+   "projPerGame": 134.9,
    "strength": 129.8,
    "projWins": 10.43,
-   "playoff": 0.8998,
-   "final": 0.4143,
-   "champ": 0.2056,
+   "playoff": 0.8999,
+   "final": 0.4149,
+   "champ": 0.2062,
    "topSeed": 0.0,
    "lineup": [
     {
@@ -162,7 +162,7 @@
     {
      "name": "Brock Bowers",
      "pos": "TE",
-     "pts": 16.8
+     "pts": 16.9
     },
     {
      "name": "Bryce Young",
@@ -177,7 +177,7 @@
     {
      "name": "Jonah Coleman",
      "pos": "RB",
-     "pts": 8.8
+     "pts": 8.7
     },
     {
      "name": "Vikings D/ST",
@@ -199,18 +199,18 @@
    "wins": 10,
    "losses": 6,
    "pf": 1990.78,
-   "projPerGame": 129.3,
+   "projPerGame": 129.2,
    "strength": 126.0,
    "projWins": 10.47,
-   "playoff": 0.819,
-   "final": 0.3443,
+   "playoff": 0.8188,
+   "final": 0.3444,
    "champ": 0.1516,
    "topSeed": 0.0,
    "lineup": [
     {
      "name": "Joe Burrow",
      "pos": "QB",
-     "pts": 19.6
+     "pts": 19.5
     },
     {
      "name": "Khalil Shakir",
@@ -220,7 +220,7 @@
     {
      "name": "Chuba Hubbard",
      "pos": "RB",
-     "pts": 17.5
+     "pts": 17.4
     },
     {
      "name": "Cam Little",
@@ -265,8 +265,8 @@
    "projPerGame": 92.2,
    "strength": 105.7,
    "projWins": 10.35,
-   "playoff": 0.2812,
-   "final": 0.0658,
+   "playoff": 0.2813,
+   "final": 0.0657,
    "champ": 0.0167,
    "topSeed": 0.0,
    "lineup": [
@@ -399,7 +399,7 @@
     {
      "name": "Isaiah Likely",
      "pos": "TE",
-     "pts": 19.2
+     "pts": 19.1
     },
     {
      "name": "Rashee Rice",
@@ -451,7 +451,7 @@
    "wins": 6,
    "losses": 10,
    "pf": 1653.94,
-   "projPerGame": 111.6,
+   "projPerGame": 111.5,
    "strength": 106.1,
    "projWins": 6.53,
    "playoff": 0.0,
@@ -514,7 +514,7 @@
    "wins": 6,
    "losses": 10,
    "pf": 1845.74,
-   "projPerGame": 130.7,
+   "projPerGame": 130.6,
    "strength": 120.5,
    "projWins": 6.65,
    "playoff": 0.0,
@@ -637,17 +637,17 @@
   {
    "home": 3,
    "away": 13,
-   "homeWin": 0.5282
+   "homeWin": 0.5285
   },
   {
    "home": 9,
    "away": 2,
-   "homeWin": 0.5664
+   "homeWin": 0.5655
   },
   {
    "home": 1,
    "away": 11,
-   "homeWin": 0.3528
+   "homeWin": 0.3529
   },
   {
    "home": 4,
@@ -660,5 +660,5 @@
    "homeWin": 0.5256
   }
  ],
- "generated": "2026-12-30T00:23+00:00"
+ "generated": "2026-12-30T07:07+00:00"
 }
