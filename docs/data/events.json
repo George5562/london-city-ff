@@ -23003,5 +23003,124 @@
     "after": 0.1429
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2688,
+    "after": 0.2688
+   }
+  ]
+ },
+ {
+  "id": "injury-3117251-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Christian McCaffrey is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4047365-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: Josh Jacobs is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3589,
+    "after": 0.3589
+   }
+  ]
+ },
+ {
+  "id": "injury-4711533-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Ollie Gordon II is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4429059-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Woody Marks is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1429,
+    "after": 0.1429
+   }
+  ]
+ },
+ {
+  "id": "injury-4879194-2026-12-31T23:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T23:00:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Josh Cameron is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0184,
+    "after": 0.0184
+   }
+  ]
  }
 ]
