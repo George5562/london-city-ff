@@ -15,7 +15,7 @@
    "projWins": 12.57,
    "playoff": 1.0,
    "final": 0.6341,
-   "champ": 0.3588,
+   "champ": 0.3589,
    "topSeed": 0.9999,
    "lineup": [
     {
@@ -41,7 +41,7 @@
     {
      "name": "Amon-Ra St. Brown",
      "pos": "WR",
-     "pts": 15.0
+     "pts": 15.1
     },
     {
      "name": "C.J. Stroud",
@@ -451,7 +451,7 @@
    "wins": 6,
    "losses": 10,
    "pf": 1653.94,
-   "projPerGame": 112.0,
+   "projPerGame": 111.9,
    "strength": 106.2,
    "projWins": 6.53,
    "playoff": 0.0,
@@ -657,8 +657,8 @@
   {
    "home": 6,
    "away": 12,
-   "homeWin": 0.5321
+   "homeWin": 0.532
   }
  ],
- "generated": "2026-12-31T09:47+00:00"
+ "generated": "2026-12-31T17:48+00:00"
 }
