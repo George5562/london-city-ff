@@ -22890,5 +22890,118 @@
     "after": 0.2676
    }
   ]
+ },
+ {
+  "id": "injury-4429795-2026-12-31T02:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T02:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Jahmyr Gibbs is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2676,
+    "after": 0.2688
+   }
+  ]
+ },
+ {
+  "id": "injury-4361307-2026-12-31T02:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T02:00:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Trey McBride is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4241478-2026-12-31T02:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T02:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2676,
+    "after": 0.2688
+   }
+  ]
+ },
+ {
+  "id": "injury-4887558-2026-12-31T02:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T02:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Emanuel Wilson is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-17372-2026-12-31T02:00:00Z",
+  "kind": "I",
+  "at": "2026-12-31T02:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Chris Boswell is now listed as questionable.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.2062,
+    "after": 0.2111
+   }
+  ]
+ },
+ {
+  "id": "trade-80b40ff8-ba7f-429e-a947-22c0701500bb",
+  "kind": "T",
+  "at": "2026-12-31T02:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Added 49ers D/ST; Dropped Saints D/ST.",
+  "moves": [
+   {
+    "player": "49ers D/ST",
+    "position": "D/ST",
+    "action": "add"
+   },
+   {
+    "player": "Saints D/ST",
+    "position": "D/ST",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.1516,
+    "after": 0.1429
+   }
+  ]
  }
 ]
