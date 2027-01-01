@@ -23122,5 +23122,78 @@
     "after": 0.0184
    }
   ]
+ },
+ {
+  "id": "injury-4887558-2027-01-01T03:30:00Z",
+  "kind": "I",
+  "at": "2027-01-01T03:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Emanuel Wilson is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-39e10574-2f2f-49e6-9daf-2add797c9d67",
+  "kind": "T",
+  "at": "2027-01-01T03:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added Justice Hill (RB); dropped Malachi Fields (WR).",
+  "moves": [
+   {
+    "player": "Justice Hill",
+    "position": "RB",
+    "action": "add"
+   },
+   {
+    "player": "Malachi Fields",
+    "position": "WR",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "trade-05c1af66-ce00-4e55-a2d3-6b2a9d343561",
+  "kind": "T",
+  "at": "2027-01-01T03:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Added Tyler Bass; Dropped Brenton Strange.",
+  "moves": [
+   {
+    "player": "Tyler Bass",
+    "position": "K",
+    "action": "add"
+   },
+   {
+    "player": "Brenton Strange",
+    "position": "TE",
+    "action": "drop"
+   }
+  ],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
