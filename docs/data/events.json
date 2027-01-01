@@ -23195,5 +23195,124 @@
     "after": 0.0
    }
   ]
+ },
+ {
+  "id": "injury-4241389-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   9
+  ],
+  "text": "GiantPunt: CeeDee Lamb is now listed as doubtful.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 9,
+    "before": 0.3408,
+    "after": 0.327
+   }
+  ]
+ },
+ {
+  "id": "injury-4426502-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   13
+  ],
+  "text": "Salisbury Screamers: Drake London is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 13,
+    "before": 0.2397,
+    "after": 0.2487
+   }
+  ]
+ },
+ {
+  "id": "injury-3915416-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: DJ Moore is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4871023-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   1
+  ],
+  "text": "Knights who say Ni: Carnell Tate is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 1,
+    "before": 0.0138,
+    "after": 0.0075
+   }
+  ]
+ },
+ {
+  "id": "injury-4360248-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: Kyle Pitts Sr. is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2368,
+    "after": 0.2344
+   }
+  ]
+ },
+ {
+  "id": "injury-4832800-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   12
+  ],
+  "text": "Cardigan's Boys: Denzel Boston is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 12,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-17372-2027-01-01T20:00:00Z",
+  "kind": "I",
+  "at": "2027-01-01T20:00:00Z",
+  "teams": [
+   2
+  ],
+  "text": "Sabre Raiders: Chris Boswell is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 2,
+    "before": 0.1689,
+    "after": 0.1825
+   }
+  ]
  }
 ]

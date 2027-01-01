@@ -79965,6 +79965,205 @@
      }
     }
    }
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Week 17 \u00b7 20:00 UTC",
+   "week": 17,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.327,
+     "playoff": 1.0,
+     "projWins": 12.59
+    },
+    "13": {
+     "champ": 0.2487,
+     "playoff": 0.9438,
+     "projWins": 10.7
+    },
+    "3": {
+     "champ": 0.2344,
+     "playoff": 1.0,
+     "projWins": 11.3
+    },
+    "2": {
+     "champ": 0.1825,
+     "playoff": 0.8999,
+     "projWins": 10.41
+    },
+    "1": {
+     "champ": 0.0075,
+     "playoff": 0.1563,
+     "projWins": 10.22
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.92
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.08
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.42
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.78
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.58
+    }
+   },
+   "at": "2027-01-01T20:00:00Z",
+   "changes": {
+    "9": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0138,
+     "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.2515 to 18.2515 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Amon-Ra St. Brown 18.25149541 -> 18.25149534",
+      "injury: CeeDee Lamb QUESTIONABLE -> DOUBTFUL",
+      "projection: CeeDee Lamb 19.51291512 -> 0.0",
+      "projection: Tee Higgins 14.27239502 -> 14.27540633",
+      "projection: D'Andre Swift 19.16490223 -> 19.15986449",
+      "projection: Parker Washington 15.0774816 -> 15.06455715",
+      "injury: Carnell Tate QUESTIONABLE -> OUT",
+      "injury: Harrison Butker ACTIVE -> OUT"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": 0.0136,
+     "text": "Brock Bowers\u2019s forecast moved from 17.4621 to 17.4621 fantasy points, raising their expected scoring contribution.",
+     "facts": [
+      "projection: Brock Bowers 17.46208783 -> 17.46209081",
+      "injury: Drake London QUESTIONABLE -> ACTIVE",
+      "projection: Garrett Wilson 12.81234451 -> 14.0186885",
+      "projection: Caleb Williams 18.33691462 -> 18.3369195",
+      "projection: Luther Burden III 12.69623736 -> 12.68395098",
+      "projection: Jonah Coleman 12.60103118 -> 12.60107715",
+      "projection: Vikings D/ST 6.61753554 -> 4.97012949",
+      "injury: Kyle Pitts Sr. QUESTIONABLE -> ACTIVE"
+     ],
+     "showTooltip": true
+    },
+    "1": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0063,
+     "text": "Brock Purdy\u2019s forecast moved from 22.2414 to 22.1734 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "injury: CeeDee Lamb QUESTIONABLE -> DOUBTFUL",
+      "projection: Brock Purdy 22.24141698 -> 22.17336241",
+      "projection: Javonte Williams 17.17083017 -> 17.70142963",
+      "projection: Chase Brown 13.04957533 -> 13.0512747",
+      "injury: Carnell Tate QUESTIONABLE -> OUT",
+      "projection: Carnell Tate 14.71357053 -> 0.0",
+      "injury: Denzel Boston QUESTIONABLE -> ACTIVE",
+      "projection: J.K. Dobbins 6.82686136 -> 6.82642899"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Amon-Ra St. Brown\u2019s forecast moved from 18.2515 to 18.2515 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0138,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.009,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0418,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Brock Bowers\u2019s forecast moved from 17.4621 to 17.4621 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0136,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "roster_availability",
+      "text": "Brock Bowers\u2019s forecast moved from 17.4621 to 17.4621 fantasy points, raising their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": 0.0782,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "Brock Purdy\u2019s forecast moved from 22.2414 to 22.1734 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0063,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "roster_availability",
+      "text": "Brock Purdy\u2019s forecast moved from 22.2414 to 22.1734 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.1199,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "roster_availability",
+      "text": "Brock Purdy\u2019s forecast moved from 22.2414 to 22.1734 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.17,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.17,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }
