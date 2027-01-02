@@ -80164,6 +80164,215 @@
      }
     }
    }
+  },
+  {
+   "date": "2027-01-02",
+   "label": "Week 17 \u00b7 01:30 UTC",
+   "week": 17,
+   "backfilled": false,
+   "teams": {
+    "9": {
+     "champ": 0.3323,
+     "playoff": 1.0,
+     "projWins": 12.59
+    },
+    "13": {
+     "champ": 0.2509,
+     "playoff": 0.9431,
+     "projWins": 10.81
+    },
+    "3": {
+     "champ": 0.2286,
+     "playoff": 1.0,
+     "projWins": 11.19
+    },
+    "2": {
+     "champ": 0.1749,
+     "playoff": 0.8264,
+     "projWins": 10.41
+    },
+    "1": {
+     "champ": 0.0132,
+     "playoff": 0.2306,
+     "projWins": 10.34
+    },
+    "4": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.87
+    },
+    "5": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 5.13
+    },
+    "6": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.41
+    },
+    "11": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 6.66
+    },
+    "12": {
+     "champ": 0.0,
+     "playoff": 0.0,
+     "projWins": 4.59
+    }
+   },
+   "at": "2027-01-02T01:30:00Z",
+   "changes": {
+    "9": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": 0.0053,
+     "text": "J.J. McCarthy moved to injured reserve, while Chris Olave\u2019s, D\u2019Andre Swift\u2019s, Josh Jacobs\u2019s, Tyler Warren\u2019s, C.J. Stroud\u2019s, Matt Gay\u2019s, and Buccaneers D/ST\u2019s projections shifted slightly. The fantasy impact is mixed, and the link between these changes is unclear.",
+     "facts": [
+      "projection: Chris Olave 14.72350774 -> 14.71337862",
+      "projection: D'Andre Swift 19.15986449 -> 19.15838214",
+      "projection: Josh Jacobs 15.29804647 -> 15.29702328",
+      "projection: Tyler Warren 9.9004552 -> 9.90046116",
+      "projection: C.J. Stroud 16.37147598 -> 16.37108175",
+      "projection: Matt Gay 10.84006321 -> 10.83836024",
+      "projection: Buccaneers D/ST 4.8981072 -> 4.78791006",
+      "injury: J.J. McCarthy OUT -> INJURY_RESERVE"
+     ],
+     "showTooltip": true
+    },
+    "3": {
+     "cause": "roster_availability",
+     "classifiedBy": "deterministic",
+     "writtenBy": "model",
+     "delta": -0.0058,
+     "text": "DeVonta Smith was ruled out, dropping his projection to 0.00 fantasy points. Ashton Jeanty\u2019s projection rose,",
+     "facts": [
+      "projection: Jahmyr Gibbs 24.55398819 -> 24.55394195",
+      "projection: Ashton Jeanty 19.44125144 -> 22.26970569",
+      "projection: Tetairoa McMillan 14.94678065 -> 14.98684275",
+      "injury: DeVonta Smith QUESTIONABLE -> OUT",
+      "projection: DeVonta Smith 14.4817838 -> 0.0",
+      "projection: Harold Fannin Jr. 12.15588563 -> 12.15596882",
+      "projection: Rome Odunze 11.62743187 -> 11.62514254",
+      "projection: Trevor Lawrence 15.96563006 -> 15.96562014"
+     ],
+     "showTooltip": true
+    },
+    "2": {
+     "cause": "external_opportunity",
+     "classifiedBy": "deterministic",
+     "writtenBy": "template",
+     "delta": -0.0076,
+     "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.4022 to 21.4022 fantasy points, lowering their expected scoring contribution.",
+     "facts": [
+      "projection: Jaxon Smith-Njigba 21.40218929 -> 21.40218864",
+      "projection: Brock Bowers 17.46209081 -> 18.12738394",
+      "projection: Garrett Wilson 14.0186885 -> 14.02765236",
+      "projection: Caleb Williams 18.3369195 -> 18.34496846",
+      "projection: Luther Burden III 12.68395098 -> 12.68128273",
+      "projection: Jonah Coleman 12.60107715 -> 12.60099292",
+      "projection: Vikings D/ST 4.97012949 -> 4.94527799",
+      "injury: Zach Charbonnet QUESTIONABLE -> ACTIVE"
+     ],
+     "showTooltip": true
+    }
+   },
+   "explanations": {
+    "9": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "J.J. McCarthy moved to injured reserve, while Chris Olave\u2019s, D\u2019Andre Swift\u2019s, Josh Jacobs\u2019s, Tyler Warren\u2019s, C.J. Stroud\u2019s, Matt Gay\u2019s, and Buccaneers D/ST\u2019s projections shifted slightly. The fantasy impact is mixed, and the link between these changes is unclear.",
+      "confidence": "recorded explanation",
+      "delta": 0.0053,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "13": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.11,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "3": {
+     "champ": {
+      "cause": "roster_availability",
+      "text": "DeVonta Smith was ruled out, dropping his projection to 0.00 fantasy points. Ashton Jeanty\u2019s projection rose,",
+      "confidence": "recorded explanation",
+      "delta": -0.0058,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "projWins": {
+      "cause": "roster_availability",
+      "text": "DeVonta Smith was ruled out, dropping his projection to 0.00 fantasy points. Ashton Jeanty\u2019s projection rose,",
+      "confidence": "recorded explanation",
+      "delta": -0.11,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "2": {
+     "champ": {
+      "cause": "external_opportunity",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.4022 to 21.4022 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0076,
+      "auditVersion": 4,
+      "showTooltip": true
+     },
+     "playoff": {
+      "cause": "external_opportunity",
+      "text": "Jaxon Smith-Njigba\u2019s forecast moved from 21.4022 to 21.4022 fantasy points, lowering their expected scoring contribution.",
+      "confidence": "recorded explanation",
+      "delta": -0.0735,
+      "auditVersion": 4,
+      "showTooltip": true
+     }
+    },
+    "1": {
+     "champ": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0057,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "playoff": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.0743,
+      "auditVersion": 4,
+      "showTooltip": false
+     },
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": 0.12,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    },
+    "11": {
+     "projWins": {
+      "cause": "unresolved",
+      "text": "No confirmed roster move, injury update or result explains this change.",
+      "confidence": "cause unverified",
+      "delta": -0.12,
+      "auditVersion": 4,
+      "showTooltip": false
+     }
+    }
+   }
   }
  ]
 }

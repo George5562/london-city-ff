@@ -23314,5 +23314,107 @@
     "after": 0.1825
    }
   ]
+ },
+ {
+  "id": "injury-3117251-2027-01-02T01:30:00Z",
+  "kind": "I",
+  "at": "2027-01-02T01:30:00Z",
+  "teams": [
+   5
+  ],
+  "text": "Love hurts: Christian McCaffrey is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 5,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4361307-2027-01-02T01:30:00Z",
+  "kind": "I",
+  "at": "2027-01-02T01:30:00Z",
+  "teams": [
+   6
+  ],
+  "text": "The Le Chable Dolphins: Trey McBride is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 6,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4241478-2027-01-02T01:30:00Z",
+  "kind": "I",
+  "at": "2027-01-02T01:30:00Z",
+  "teams": [
+   3
+  ],
+  "text": "Goats: DeVonta Smith is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 3,
+    "before": 0.2344,
+    "after": 0.2286
+   }
+  ]
+ },
+ {
+  "id": "injury-16737-2027-01-02T01:30:00Z",
+  "kind": "I",
+  "at": "2027-01-02T01:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Mike Evans is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-4426385-2027-01-02T01:30:00Z",
+  "kind": "I",
+  "at": "2027-01-02T01:30:00Z",
+  "teams": [
+   4
+  ],
+  "text": "Wiltshire Warriors: Zach Charbonnet is now listed as active.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 4,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
+ },
+ {
+  "id": "injury-3126486-2027-01-02T01:30:00Z",
+  "kind": "I",
+  "at": "2027-01-02T01:30:00Z",
+  "teams": [
+   11
+  ],
+  "text": "Barnow Bills: Deebo Samuel Sr. is now listed as out.",
+  "moves": [],
+  "changes": [
+   {
+    "team": 11,
+    "before": 0.0,
+    "after": 0.0
+   }
+  ]
  }
 ]
